@@ -15,6 +15,9 @@ tags:
 >
 > Os dois autores se conhecem e **discordam**. O que precisa de decisão do grupo está em [[Conflitos entre Fontes]]; dúvidas abertas, em [[Pontas Soltas]].
 
+> [!tip] Primeira vez aqui?
+> Siga a [[Ordem de Leitura.canvas|📖 Ordem de leitura]], um quadro com o caminho recomendado.
+
 ![[carta-da-terra-que-respira.jpg]]
 
 ## 🗺️ Mundo
