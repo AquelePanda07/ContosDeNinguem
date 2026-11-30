@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "kind": "calendar",
+  "id": "calendario-de-noxus",
+  "name": "Calendário de Noxus",
+  "definition": {
+    "id": "calendario-de-noxus",
+    "name": "Calendário de Noxus",
+    "eraLabel": "AR",
+    "weekdays": [
+      "Guarda",
+      "Lar",
+      "Livre",
+      "Fome",
+      "Soleira"
+    ],
+    "months": [
+      {
+        "id": "noxar",
+        "name": "Noxar",
+        "days": 20,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "tannar",
+        "name": "Tannar",
+        "days": 20,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "khalmar",
+        "name": "Khalmar",
+        "days": 20,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "oceanis",
+        "name": "Oceânis",
+        "days": 20,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "linwen",
+        "name": "Linwen",
+        "days": 20,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "marael",
+        "name": "Marael",
+        "days": 20,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "lenária",
+        "name": "Lenária",
+        "days": 20,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "azghar",
+        "name": "Azghar",
+        "days": 20,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "valkar",
+        "name": "Valkar",
+        "days": 20,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "thayan",
+        "name": "Thayan",
+        "days": 20,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "wynnar",
+        "name": "Wynnar",
+        "days": 20,
+        "color": "#b38be0"
+      },
+      {
+        "id": "nimbar",
+        "name": "Nimbar",
+        "days": 20,
+        "color": "#b38be0"
+      },
+      {
+        "id": "hyninar",
+        "name": "Hyninar",
+        "days": 20,
+        "color": "#b38be0"
+      },
+      {
+        "id": "tenebril",
+        "name": "Tenebril",
+        "days": 20,
+        "color": "#b38be0"
+      },
+      {
+        "id": "arsenor",
+        "name": "Arsenor",
+        "days": 20,
+        "color": "#d98859"
+      },
+      {
+        "id": "kallyar",
+        "name": "Kallyar",
+        "days": 20,
+        "color": "#d98859"
+      },
+      {
+        "id": "sszzar",
+        "name": "Sszzar",
+        "days": 20,
+        "color": "#d98859"
+      },
+      {
+        "id": "megalar",
+        "name": "Megalar",
+        "days": 20,
+        "color": "#d98859"
+      },
+      {
+        "id": "allihar",
+        "name": "Allihar",
+        "days": 20,
+        "color": "#9e9e9e"
+      },
+      {
+        "id": "thwornar",
+        "name": "Thwornar",
+        "days": 20,
+        "color": "#9e9e9e"
+      }
+    ],
+    "leapMonths": [],
+    "leapDays": [],
+    "intercalaryDays": [],
+    "weatherProfile": {
+      "mode": "calendar",
+      "climateYearLength": 400,
+      "baseOffsetDays": 0,
+      "cycleReset": "intercalation-cycle"
+    },
+    "eras": [
+      {
+        "id": "ar",
+        "name": "Após os Registros",
+        "shortName": "AR",
+        "description": "A contagem começa com a chegada dos anões (0 AR).",
+        "startYear": 0,
+        "startMonthIndex": 0,
+        "startDay": 1
+      }
+    ],
+    "moons": [
+      {
+        "id": "lua",
+        "name": "A Lua",
+        "cycleDays": 20,
+        "offsetDays": 0,
+        "cycleAnchor": "absolute",
+        "color": "#e8e6f0",
+        "phaseCount": 8,
+        "size": 28,
+        "phaseImages": [],
+        "phaseLabels": []
+      }
+    ],
+    "yearNames": [],
+    "namedWeeks": [],
+    "monthWeekdayMode": "continuous",
+    "startWeekdayIndex": 0,
+    "yearDisplay": {
+      "negativeYearsMode": "signed",
+      "largeYearFormat": "plain",
+      "eraYearMode": "absolute"
+    },
+    "seasons": [
+      {
+        "id": "inverno",
+        "name": "Inverno (Guardiões)",
+        "startDay": 1,
+        "endDay": 100,
+        "color": "#7fa8d8"
+      },
+      {
+        "id": "primavera",
+        "name": "Primavera (Lar)",
+        "startDay": 101,
+        "endDay": 200,
+        "color": "#a7d36d"
+      },
+      {
+        "id": "verao",
+        "name": "Verão (Livres)",
+        "startDay": 201,
+        "endDay": 300,
+        "color": "#e2b35d"
+      },
+      {
+        "id": "outono",
+        "name": "Outono (Famintos)",
+        "startDay": 301,
+        "endDay": 400,
+        "color": "#d98859"
+      }
+    ],
+    "time": {
+      "enabled": false,
+      "hoursPerDay": 24,
+      "minutesPerHour": 60
+    }
+  },
+  "state": {
+    "activeView": "year",
+    "todayDate": {
+      "year": 1167,
+      "monthIndex": 0,
+      "day": 1
+    },
+    "cursorDate": {
+      "year": 1167,
+      "monthIndex": 0,
+      "day": 2
+    },
+    "showEraDescription": false
+  },
+  "linkedTagPackIds": [],
+  "linkedCalendarIds": [],
+  "linkedWeatherPackIds": [],
+  "weatherEnabled": true,
+  "frontmatterImportValues": [],
+  "defaultWeatherPackId": "general",
+  "autoGenerateLinkedWeatherReferences": false,
+  "markers": [],
+  "description": "Calendário de Karn-Velum: 20 meses (um por arauto), semanas de 5 dias, 400 dias por ano. Anos contados em AR (após os Registros)."
+}

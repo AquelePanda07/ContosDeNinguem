@@ -1,0 +1,14 @@
+{
+  "commitMessage": "Atualiza\u00e7\u00e3o: {{date}}",
+  "autoCommitMessage": "Atualiza\u00e7\u00e3o autom\u00e1tica: {{date}}",
+  "autoSaveInterval": 10,
+  "autoPushInterval": 0,
+  "autoPullInterval": 10,
+  "autoPullOnBoot": true,
+  "differentIntervalCommitAndPush": false,
+  "disablePush": false,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "showStatusBar": true,
+  "disablePopups": false
+}
