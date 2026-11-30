@@ -20,6 +20,7 @@ up: "[[Panteão]]"
 | **Corrente no Salão** | Os Guardiões |
 
 ## O que se sabe
+- Rege o [[Calendário de Noxus]], o calendário dos anões: cada um dos 20 meses leva o nome de um arauto.
 - Foi o **primeiro arauto** a se mostrar. O Salão das Horas fica dentro da torre onde ele fez *o último risco*.
 - Marca no seu livro o momento exato de cada decisão do Panteão; assina as leis junto com [[Tanna-Toh]].
 
