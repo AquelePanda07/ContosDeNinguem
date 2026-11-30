@@ -7,9 +7,10 @@ aliases:
   - Drows
   - drow
   - elfo do Breu
+divindade: "[[Tenebra]]"
 tags:
   - povo/vindo-das-estrelas
-fonte: "O Céu que nos Trouxe, Livros I, II, IV, V"
+fonte: "O Céu que nos Trouxe, Livros I, II, IV, V; Panteão de Opertum"
 ---
 
 # Elfos do Breu
@@ -35,3 +36,6 @@ No navio, eram os que tiravam das profundezas a magia que o movia. Nas ilhas, **
 
 ## Personagens
 [[Nhyra Vel'tharn]] · [[Vaelor Vel'tharn]] · [[Sereth Nhal'ven]] · [[Bri'kan Caelum]] (meio)
+
+## Fé
+Segue [[Tenebra]]. Ver [[Panteão]].

@@ -41,14 +41,25 @@ tags:
 - [x] ~~Ythrax ainda vive?~~ → **Sim**: devora planetas até adormecer de novo ([[Ythrax, o Adormecido]]).
 - [ ] Onde foi parar o **pedaço** de Ythrax arrancado por Aelindra?
 - [x] ~~O Véu de Aster pode voar de novo?~~ → **Não**: um deus proíbe o conhecimento da peça, porque os deuses têm planos para os elfos ([[Véu de Aster]], [[Panteão]]).
-- [ ] **Qual** deus esconde esse conhecimento, e **que planos** os deuses têm para os elfos?
+- [ ] **Qual dos vinte arautos** esconde esse conhecimento, **que planos** o Panteão tem para os elfos, e ele age com o voto do Salão ou **quebrando o Pacto do Véu**? ([[Panteão]])
 - [x] ~~O caminho entre as estrelas existe?~~ → **Sim**, mas foi pouco explorado.
-- [x] ~~O nome certo da estrela~~ → a [[Deusa Criança]] dá às estrelas **nomes de deuses gregos**.
+- [ ] O **nome certo** da estrela, do conto da [[Deusa Criança]]. *(A resposta "deuses gregos" foi retirada da nota pelo Breno — reaberta.)*
 - [x] ~~Quem são a Guerra e a Vida?~~ → deuses deste mundo; cada cultura cultua uma divindade com vários domínios ([[Panteão]]). **Detalhes dos deuses: o Breno vai trazer depois.**
 - [x] ~~As outras seis ilhas~~ → Nhaleth, Corvanna, Mirelle, Ithyra, Sorvhal e Lunessa, cada uma com um líder ([[Faroleiros]]).
 - [x] ~~De onde veio o arquivista anão?~~ → provavelmente da [[Biblioteca-Fortaleza de Karn-Velum]], talvez o próprio Dunrik (hipótese).
 - [ ] Por que o rei do Breu se chama "avarento"?
 - [ ] O deus que esconde o conhecimento do Véu tem relação com a morte do príncipe, que *estava perto de alguma descoberta*?
+
+## Panteão de Opertum
+- [ ] **Opertum** é o nome do mundo inteiro (do qual Karn-Velum é um continente)?
+- [ ] O **Véu** do Pacto e do "além do Véu" tem relação com o nome do [[Véu de Aster]]?
+- [ ] Onde ficava **Saltaria**, afogada por [[Oceano]]? Quais foram os **três reinos** queimados por [[Kallyadranoch]]?
+- [ ] O que foram os **Dentes Partidos** (Lin-wu contra Kallyadranoch) e a **Peste Cinzenta** (salva por Thwor)?
+- [ ] Qual foi a **perda** que [[Allihana]] e [[Megalokk]] sofreram juntos?
+- [ ] O que é **"o último risco"** de [[Noxus]], na torre do Salão das Horas?
+- [ ] **Goblins** (povo de [[Thwor]]) ainda não aparecem nos documentos. São parentes dos [[Hobgoblins]]?
+- [ ] Qual divindade seguem os **[[Elfos das Estrelas]]**, os **[[Humanos]]** em geral, os **[[Qareen]]** e os **[[Felis]]**? Qual povo vai seguir [[Nimb]]?
+- [ ] Os **Velocis** seguem o Ódio da natureza ([[Megalokk]]). Por quê?
 
 ## Mistérios do Codex
 - [ ] O que guarda **a galeria selada** da [[Biblioteca-Fortaleza de Karn-Velum]]?

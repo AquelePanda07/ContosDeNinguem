@@ -2,9 +2,10 @@
 tipo: povo
 origem: vindo pelo mar
 chegada: 0 AR
+divindade: "[[Tanna-Toh]]"
 tags:
   - povo/vindo-pelo-mar
-fonte: "Codex de Karn-Velum, Folha 9; Crônicas de Ferro, Livros III, VIII"
+fonte: "Codex de Karn-Velum, Folha 9; Crônicas de Ferro, Livros III, VIII; Panteão de Opertum"
 ---
 
 # Anões
@@ -45,3 +46,6 @@ A [[Grande Armada]] marchou sobre as estradas deles. Há uma galeria em [[Biblio
 
 > [!quote] Nota de margem — D. P.
 > Toda placa em Karn-Velum tem duas assinaturas: quem escreveu e quem conferiu. Nenhum anão confia na própria memória sozinho.
+
+## Fé
+Segue [[Tanna-Toh]], o Conhecimento. O **calendário dos anões** é de [[Noxus]], o Tempo. Ver [[Panteão]].

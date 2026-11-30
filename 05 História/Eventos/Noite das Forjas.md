@@ -3,7 +3,7 @@ tipo: evento
 data: 1141 AR
 tags:
   - evento
-fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI"
+fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI; Panteão de Opertum"
 ---
 
 # Noite das Forjas
@@ -18,3 +18,6 @@ fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI"
 
 > [!warning] O que diz Lysara (📘 Crônicas)
 > Calamesh foi *"varrida da face da terra"*, mas **a causa exata e a data não estão documentadas**. Lysara aceita o relato do Codex como tradição importante, mas diz que a data de 1141 AR *não pode ser aceita sem ressalvas*, já que a [[Casa Alashamar]] teria governado quase mil anos. → [[Conflitos entre Fontes]]
+
+> [!note] No Panteão (Panteão de Opertum)
+> As minas do Império, cujo povo seguia [[Arsenal]], **furaram o ninho de [[Kallyadranoch]]**, a Fúria dos dragões. Desde então, Arsenal e Kallyadranoch são inimigos no Salão das Horas.

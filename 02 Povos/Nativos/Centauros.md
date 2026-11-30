@@ -2,9 +2,10 @@
 tipo: povo
 origem: nativo
 perigo: 2/5 · 4/5 para quem ergue cercas
+divindade: "[[Lin-wu]]"
 tags:
   - povo/nativo
-fonte: "Codex de Karn-Velum, Folha 8; Crônicas de Ferro, Livros IV, V, VIII"
+fonte: "Codex de Karn-Velum, Folha 8; Crônicas de Ferro, Livros IV, V, VIII; Panteão de Opertum"
 ---
 
 # Centauros
@@ -39,3 +40,6 @@ Os clãs guardam **a memória das distâncias**: sabem quantos dias se leva de q
 
 > [!quote] Nota de margem — D. P.
 > Pergunte a um centauro a distância de algum lugar e ele responderá em dias e em estrelas. As duas respostas estarão certas.
+
+## Fé
+Segue [[Lin-wu]]. Ver [[Panteão]].

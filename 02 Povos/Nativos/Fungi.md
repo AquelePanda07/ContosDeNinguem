@@ -4,9 +4,10 @@ origem: nativo
 aliases:
   - povo-cogumelo
 perigo: 1/5 (se não portar fogo)
+divindade: "[[Allihana]]"
 tags:
   - povo/nativo
-fonte: "Codex de Karn-Velum, Folha 4; Crônicas de Ferro, Livros II, VIII"
+fonte: "Codex de Karn-Velum, Folha 4; Crônicas de Ferro, Livros II, VIII; Panteão de Opertum"
 ---
 
 # Fungi
@@ -42,3 +43,6 @@ Não falam com a boca: falam pelo **micélio**, uma rede de fios finíssimos sob
 
 > [!quote] Nota de margem — D. P.
 > Apaguei o cachimbo ao entrar na mata dos Fungi. Recomendo ao leitor o mesmo — e que não o reacenda antes de sair dela.
+
+## Fé
+Segue [[Allihana]]. Ver [[Panteão]].

@@ -5,9 +5,10 @@ aliases:
   - Fadas
   - Feéricos
 perigo: 2/5
+divindade: "[[Hyninn]]"
 tags:
   - povo/nativo
-fonte: "Codex de Karn-Velum, Folha 3; Crônicas de Ferro, Livros II, III, VIII"
+fonte: "Codex de Karn-Velum, Folha 3; Crônicas de Ferro, Livros II, III, VIII; Panteão de Opertum"
 ---
 
 # Fadas e Feéricos
@@ -45,3 +46,6 @@ Cobram favores com memória melhor que a dos anões. Quem lhes deve algo descobr
 
 > [!quote] Nota de margem — D. P.
 > Nunca agradeça uma fada. Agradecer é admitir dívida. Diga apenas: "Vejo o que fizeste."
+
+## Fé
+Segue [[Hyninn]]. Ver [[Panteão]].

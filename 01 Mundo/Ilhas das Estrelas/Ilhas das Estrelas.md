@@ -4,11 +4,12 @@ aliases:
   - Lunára
   - arquipélago de Lunára
 governo: "[[Reino das Estrelas]]"
+divindade: "[[Deusa Criança]]"
 tags:
   - lugar
   - regiao
   - ilhas-das-estrelas
-fonte: "O Céu que nos Trouxe, Livros III, VII e Conto; Decisão do Breno (25/11/2026)"
+fonte: "O Céu que nos Trouxe, Livros III, VII e Conto; Decisão do Breno (25/11/2026); Panteão de Opertum"
 ---
 
 # Ilhas das Estrelas
@@ -43,3 +44,6 @@ Em todo o resto do mundo as nuvens vêm e vão. Aqui, **toda noite**, desde que 
 
 ## Hoje
 Os portões da Cidade Alta estão **fechados** desde a [[Morte do Príncipe Elarion]].
+
+## Fé
+Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[Panteão]].

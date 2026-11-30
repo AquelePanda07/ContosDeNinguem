@@ -5,10 +5,11 @@ capital: "[[Calamesh]]"
 aliases:
   - o Império
   - Era do Império de Ferro
+divindade: "[[Arsenal]]"
 tags:
   - faccao
   - era
-fonte: "Codex de Karn-Velum, Folhas 15, 16; Crônicas de Ferro"
+fonte: "Codex de Karn-Velum, Folhas 15, 16; Crônicas de Ferro; Panteão de Opertum"
 ---
 
 # Império de Ferro
@@ -61,3 +62,6 @@ Da [[Liga da Vigília]] (860 AR), criada a partir de uma ameaça hobgoblin — r
 - Legiões que ainda marcham sem saber que o Império caiu.
 - Estradas, moedas, academias e a língua administrativa (📘).
 - Os [[Herdeiros de Ferro]].
+
+## Fé
+Segue [[Arsenal]]. Ver [[Panteão]].

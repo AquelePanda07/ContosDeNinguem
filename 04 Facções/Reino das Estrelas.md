@@ -3,10 +3,11 @@ tipo: faccao
 lider: "[[Bri'kan Caelum]]"
 sede: "Cidade Alta, ilha de Aster"
 fundacao: 880 AR
+divindade: "[[Deusa Criança]]"
 tags:
   - faccao
   - ilhas-das-estrelas
-fonte: "O Céu que nos Trouxe, Livros II, III, IV; Decisão do Breno (25/11/2026)"
+fonte: "O Céu que nos Trouxe, Livros II, III, IV; Decisão do Breno (25/11/2026); Panteão de Opertum"
 ---
 
 # Reino das Estrelas
@@ -31,3 +32,6 @@ O Rei vê o reino como **um porto de passagem, não uma conquista**: não deseja
 
 ## Objetivo
 Voltar para [[Aeltharis]].
+
+## Fé
+Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[Panteão]].

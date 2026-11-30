@@ -1,0 +1,32 @@
+---
+tipo: divindade
+subtipo: arauto
+conceito: "O Tempo"
+corrente: "Os Guardiões"
+tags:
+  - divindade
+  - arauto
+fonte: "Panteão de Opertum"
+---
+
+# Noxus
+*arauto do Tempo*
+
+| | |
+|---|---|
+| **Conceito** | O Tempo |
+| **Quem segue** | Cronistas e sineiros; o calendário dos anões |
+| **Corrente no Salão** | Os Guardiões |
+
+## O que se sabe
+- Foi o **primeiro arauto** a se mostrar. O Salão das Horas fica dentro da torre onde ele fez *o último risco*.
+- Marca no seu livro o momento exato de cada decisão do Panteão; assina as leis junto com [[Tanna-Toh]].
+
+## Laços e rivalidades
+- [[Nimb]] — mestre e aprendiz. Nimb o chama de pai, e Noxus sabe que, sem querer, criou os dois.
+- [[Tanna-Toh]] — assinam juntos as leis do Panteão.
+
+> [!info] Em construção
+> Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
+
+Ver: [[Panteão]]

@@ -3,9 +3,10 @@ tipo: povo
 origem: vindo pelo mar
 chegada: 340 AR
 perigo: 2/5
+divindade: "[[Marah]]"
 tags:
   - povo/vindo-pelo-mar
-fonte: "Codex de Karn-Velum, Folha 11; Crônicas de Ferro, Livro V"
+fonte: "Codex de Karn-Velum, Folha 11; Crônicas de Ferro, Livro V; Panteão de Opertum"
 ---
 
 # Elfos
@@ -37,3 +38,6 @@ Chegaram cansados, com orgulho ferido e nada a perder. **Lembram de tudo, como o
 
 > [!quote] Nota de margem — D. P.
 > Quando um elfo e um arquivo discordam, o elfo geralmente estava lá. Isso me irrita profundamente.
+
+## Fé
+Segue [[Marah]]. Ver [[Panteão]].

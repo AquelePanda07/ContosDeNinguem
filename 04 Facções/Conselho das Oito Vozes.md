@@ -3,9 +3,10 @@ tipo: faccao
 aliases:
   - Oito Vozes
   - a Roda
+divindade: "[[Khalmyr]]"
 tags:
   - faccao
-fonte: "Codex de Karn-Velum, Folhas 10, 13, 16"
+fonte: "Codex de Karn-Velum, Folhas 10, 13, 16; Panteão de Opertum"
 ---
 
 # Conselho das Oito Vozes
@@ -25,3 +26,6 @@ Conselho entre os povos do continente.
 
 ## Hoje
 Quer **o Pacto de volta** ([[Dias de Agora]]).
+
+## Fé
+Segue [[Khalmyr]]. Ver [[Panteão]].

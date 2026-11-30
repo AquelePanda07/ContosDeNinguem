@@ -2,9 +2,10 @@
 tipo: povo
 origem: nativo
 perigo: 1/5 · 5/5 se portar o selo de Calamesh
+divindade: "[[Thayatis]]"
 tags:
   - povo/nativo
-fonte: "Codex de Karn-Velum, Folha 6; Crônicas de Ferro, Livros IV, VIII"
+fonte: "Codex de Karn-Velum, Folha 6; Crônicas de Ferro, Livros IV, VIII; Panteão de Opertum"
 ---
 
 # Ceratops
@@ -39,3 +40,6 @@ Lentos para falar e mais lentos ainda para esquecer. O [[Vale de Ithren]] é pas
 
 > [!quote] Nota de margem — D. P.
 > O Vale de Ithren é pastagem deles há quase mil anos. Isto está gravado. Ninguém mais precisa brigar por ele.
+
+## Fé
+Segue [[Thayatis]]. Ver [[Panteão]].

@@ -2,9 +2,10 @@
 tipo: povo
 origem: nativo
 perigo: 2/5 · 4/5 se mentir a eles
+divindade: "[[Oceano]]"
 tags:
   - povo/nativo
-fonte: "Codex de Karn-Velum, Folha 5; Crônicas de Ferro, Livros V, VIII"
+fonte: "Codex de Karn-Velum, Folha 5; Crônicas de Ferro, Livros V, VIII; Panteão de Opertum"
 aliases:
   - Povo-Sapo
 ---
@@ -42,3 +43,6 @@ Vivem em aldeias sobre palafitas e folhas gigantes e conhecem cada canal seguro 
 
 > [!quote] Nota de margem — D. P.
 > Num pântano, o chão que parece firme é o que mais mente. Siga o guia, não os próprios olhos.
+
+## Fé
+Segue [[Oceano]]. Ver [[Panteão]].

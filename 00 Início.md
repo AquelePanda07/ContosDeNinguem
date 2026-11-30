@@ -32,8 +32,14 @@ tags:
 - **História:** [[Queda de Aeltharis]] · [[Morte do Príncipe Elarion]]
 - **Criatura:** [[Ythrax, o Adormecido]]
 
-## ✨ Divindades
-[[Panteão]] · [[Deusa Criança]] · [[Vaurath]]
+## ✨ Divindades — o Panteão de Opertum
+- [[Panteão]] — arautos, Salão das Horas, Pacto do Véu, correntes
+- **Os Guardiões:** [[Noxus]] · [[Khalmyr]] · [[Tanna-Toh]] · [[Oceano]] · [[Lin-wu]]
+- **O Lar:** [[Marah]] · [[Deusa Criança|Lena]] · [[Azgher]] · [[Valkaria]] · [[Thayatis]]
+- **Os Livres:** [[Wynna]] · [[Nimb]] · [[Hyninn]] · [[Tenebra]]
+- **Os Famintos:** [[Arsenal]] · [[Kallyadranoch]] · [[Sszzaas]] · [[Megalokk]]
+- **Sem corrente:** [[Allihana]] · [[Thwor]]
+- **A cadeira vazia:** [[Vaurath]]
 
 ## 🌿 Povos nativos
 [[Fadas e Feéricos]] · [[Fungi]] · [[Povos-Sapo]] · [[Ceratops]] · [[Velocis]] · [[Centauros]]
@@ -71,7 +77,7 @@ Momentos-chave: [[Pacto da Sétima Voz]] · [[Juramento de Vhorak]] · [[Guerra 
 [[Dragões Rubros]] · [[Serpes Esmeralda]] · [[Autômatos de Ferro]] · [[Fogos-de-Cinza]]
 
 ## 📚 Fontes e trabalho do grupo
-- [[Codex de Karn-Velum]] (Artur) · [[Crônicas de Ferro]] (Guilherme) · [[O Céu que nos Trouxe]] (Breno) — PDFs inclusos
+- [[Codex de Karn-Velum]] (Artur) · [[Crônicas de Ferro]] (Guilherme) · [[O Céu que nos Trouxe]] (Breno) · [[Panteão de Opertum]] (Breno) — PDFs inclusos
 - [[Conflitos entre Fontes]] — **decisões pendentes do grupo**
 - [[Pontas Soltas]] — perguntas em aberto
 - Modelos para novas notas: pasta `Modelos`

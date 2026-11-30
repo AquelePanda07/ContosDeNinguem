@@ -6,7 +6,7 @@ tags:
   - império
   - instituicao
   - magia
-fonte: "Crônicas de Ferro, Livros III, VI, IX"
+fonte: "Crônicas de Ferro, Livros III, VI, IX; Panteão de Opertum"
 ---
 
 # Magia no Império
@@ -24,5 +24,8 @@ A regulamentação virou **monopólio** — contradição evidente, já que a [[
 ## Antes disso
 - [[Naramel]] tinha uma academia arcana de prestígio e *formou os conjuradores* do Império.
 - A Imperatriz [[Jesamym Octaviam]] usou a magia como arma contra os [[Anões]] — e perdeu.
+
+## No Panteão
+Os clérigos de [[Arsenal]] **apoiaram** o controle da magia no Império; os de [[Wynna]], o Fluxo da magia, passaram gerações **ensinando escondidos**.
 
 > [!question] Como é a magia neste mundo? Quem nasce com ela? → [[Pontas Soltas]]
