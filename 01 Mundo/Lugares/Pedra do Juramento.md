@@ -4,6 +4,7 @@ regiao: Oeste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folha 12"
+up: "[[Karn-Velum]]"
 ---
 
 # Pedra do Juramento

@@ -5,6 +5,7 @@ estado: morto
 tags:
   - personagem
 fonte: "O Céu que nos Trouxe, Prefácio, Livros V, VI"
+up: "[[Bri'kan Caelum]]"
 ---
 
 # Elarion Caelum

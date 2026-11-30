@@ -4,6 +4,7 @@ regiao: Sudeste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 16"
+up: "[[Karn-Velum]]"
 ---
 
 # Ermo Gelado

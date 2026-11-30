@@ -10,6 +10,7 @@ tags:
   - povo/vindo-pelo-mar
   - invasores
 fonte: "Codex de Karn-Velum, Folha 12"
+up: "[[Karn-Velum]]"
 ---
 
 # Hobgoblins

@@ -5,6 +5,7 @@ tags:
   - mundo
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II, V; Decisão do Breno (25/11/2026)"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Aeltharis

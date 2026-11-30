@@ -7,6 +7,7 @@ tags:
   - instituicao
   - magia
 fonte: "Crônicas de Ferro, Livros III, VI, IX; Panteão de Opertum"
+up: "[[Império de Ferro]]"
 ---
 
 # Magia no Império

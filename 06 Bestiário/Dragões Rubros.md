@@ -6,6 +6,7 @@ divindade: "[[Kallyadranoch]]"
 tags:
   - criatura
 fonte: "Codex de Karn-Velum, Folha 17; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Dragões Rubros

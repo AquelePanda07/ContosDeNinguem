@@ -5,6 +5,7 @@ tags:
   - lugar
   - regiao
 fonte: "Crônicas de Ferro, Livro I"
+up: "[[Karn-Velum]]"
 ---
 
 # Costa de Ferro

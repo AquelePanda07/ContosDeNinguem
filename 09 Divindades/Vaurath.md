@@ -8,6 +8,7 @@ aliases:
 tags:
   - divindade
 fonte: "O Céu que nos Trouxe, Prefácio, Livros VI, VII; Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Vaurath

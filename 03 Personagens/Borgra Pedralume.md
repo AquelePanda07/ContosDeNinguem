@@ -6,6 +6,7 @@ epoca: 0 AR
 tags:
   - personagem
 fonte: "Codex de Karn-Velum, Folhas 1, 4, 7, 9"
+up: "[[Anões]]"
 ---
 
 # Borgra Pedralume

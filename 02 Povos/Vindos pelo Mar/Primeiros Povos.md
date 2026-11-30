@@ -5,6 +5,7 @@ divindade: "[[Valkaria]]"
 tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folhas 10, 11, 13; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Primeiros Povos

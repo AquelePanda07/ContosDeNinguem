@@ -7,6 +7,7 @@ tags:
   - divindade
   - arauto
 fonte: "Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Tenebra
@@ -20,6 +21,11 @@ fonte: "Panteão de Opertum"
 
 ## Laços e rivalidades
 - [[Azgher]] — amantes que só se encontram no crepúsculo e na aurora.
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```
 
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.

@@ -8,6 +8,7 @@ tags:
   - evento
   - guerra
 fonte: "Crônicas de Ferro, Livros V, VI"
+up: "[[Império de Ferro]]"
 ---
 
 # Guerra Civil Imperial

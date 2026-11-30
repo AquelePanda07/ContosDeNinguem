@@ -7,6 +7,7 @@ divindade: "[[Khalmyr]]"
 tags:
   - faccao
 fonte: "Codex de Karn-Velum, Folhas 10, 13, 16; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Conselho das Oito Vozes

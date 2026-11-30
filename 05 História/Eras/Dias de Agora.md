@@ -6,6 +6,8 @@ aliases:
 tags:
   - era
 fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI, Epílogo"
+up: "[[Linha do Tempo]]"
+prev: "[[Império de Ferro]]"
 ---
 
 # Dias de Agora

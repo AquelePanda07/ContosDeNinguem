@@ -4,6 +4,7 @@ regiao: Noroeste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 9, 13"
+up: "[[Karn-Velum]]"
 ---
 
 # Bibliotecas-Fortalezas

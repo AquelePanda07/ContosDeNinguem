@@ -4,6 +4,7 @@ tags:
   - império
   - instituicao
 fonte: "Crônicas de Ferro, Livro VII"
+up: "[[Império de Ferro]]"
 ---
 
 # Hierarquia Imperial

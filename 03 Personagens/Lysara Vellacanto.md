@@ -8,6 +8,7 @@ tags:
   - personagem
   - narrador
 fonte: Crônicas de Ferro
+up: "[[Crônicas de Ferro]]"
 ---
 
 # Lysara Vellacanto

@@ -6,6 +6,7 @@ tags:
   - faccao
   - invasores
 fonte: "Codex de Karn-Velum, Folhas 12, 14"
+up: "[[Karn-Velum]]"
 ---
 
 # Grande Armada

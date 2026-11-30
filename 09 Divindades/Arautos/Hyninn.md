@@ -7,6 +7,7 @@ tags:
   - divindade
   - arauto
 fonte: "Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Hyninn
@@ -25,6 +26,11 @@ fonte: "Panteão de Opertum"
 
 ## Laços e rivalidades
 - [[Sszzaas]] — rivais na trapaça: um engana para revelar, o outro para vencer.
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```
 
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.

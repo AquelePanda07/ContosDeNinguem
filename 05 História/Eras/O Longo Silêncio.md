@@ -4,6 +4,9 @@ periodo: 600–712 AR
 tags:
   - era
 fonte: "Codex de Karn-Velum, Folhas 15, 16"
+up: "[[Linha do Tempo]]"
+prev: "[[Guerra das 100 Cinzas]]"
+next: "[[A Grande Primavera]]"
 ---
 
 # O Longo Silêncio

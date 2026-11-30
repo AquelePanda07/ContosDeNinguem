@@ -9,6 +9,7 @@ tags:
   - personagem
   - narrador
 fonte: "Codex de Karn-Velum, todas as folhas"
+up: "[[Anões]]"
 ---
 
 # Dunrik Pedralume

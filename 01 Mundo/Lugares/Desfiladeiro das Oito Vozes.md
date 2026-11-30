@@ -5,6 +5,7 @@ tags:
   - batalha
 data: 600 AR
 fonte: "Codex de Karn-Velum, Folhas 6, 10, 14"
+up: "[[Karn-Velum]]"
 ---
 
 # Desfiladeiro das Oito Vozes

@@ -7,6 +7,7 @@ tags:
   - lugar
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros II, III, V; Decisão do Breno (25/11/2026)"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Véu de Aster

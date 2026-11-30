@@ -6,6 +6,7 @@ estado: morto
 tags:
   - personagem
 fonte: "Decisão do Breno (25/11/2026)"
+up: "[[Queda de Aeltharis]]"
 ---
 
 # Avarún

@@ -5,6 +5,7 @@ data_no_mundo: 1167 AR
 tags:
   - fonte
 responsavel: Artur
+up: "[[00 Início]]"
 ---
 
 # Codex de Karn-Velum

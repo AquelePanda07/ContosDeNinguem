@@ -4,6 +4,7 @@ regiao: Oeste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 12, 17"
+up: "[[Karn-Velum]]"
 ---
 
 # Ermos de Cinza

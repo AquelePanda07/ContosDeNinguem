@@ -7,6 +7,7 @@ tags:
   - divindade
   - arauto
 fonte: "Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Noxus
@@ -25,6 +26,11 @@ fonte: "Panteão de Opertum"
 ## Laços e rivalidades
 - [[Nimb]] — mestre e aprendiz. Nimb o chama de pai, e Noxus sabe que, sem querer, criou os dois.
 - [[Tanna-Toh]] — assinam juntos as leis do Panteão.
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```
 
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.

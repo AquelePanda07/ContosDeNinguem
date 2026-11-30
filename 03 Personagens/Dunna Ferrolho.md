@@ -6,6 +6,7 @@ epoca: 351 AR
 tags:
   - personagem
 fonte: "Codex de Karn-Velum, Folha 11"
+up: "[[Anões]]"
 ---
 
 # Dunna Ferrolho

@@ -6,6 +6,7 @@ estado: morta
 tags:
   - personagem
 fonte: "O Céu que nos Trouxe, Livros I, II; Decisão do Breno (25/11/2026)"
+up: "[[Queda de Aeltharis]]"
 ---
 
 # Nhyra Vel'tharn

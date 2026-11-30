@@ -9,6 +9,7 @@ tags:
   - faccao
   - casa-imperial
 fonte: "Crônicas de Ferro, Livros I, VI–XI"
+up: "[[Império de Ferro]]"
 ---
 
 # Casa Alashamar

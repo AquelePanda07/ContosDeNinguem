@@ -3,6 +3,7 @@ tipo: lugar
 tags:
   - lugar
 fonte: "Crônicas de Ferro, Livro III"
+up: "[[Karn-Velum]]"
 ---
 
 # Elaria

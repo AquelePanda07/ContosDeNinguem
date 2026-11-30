@@ -9,6 +9,7 @@ tags:
   - lugar
   - império
 fonte: "Codex de Karn-Velum, Folhas 2, 15, 16, 17; Crônicas de Ferro, Livros I, XI"
+up: "[[Karn-Velum]]"
 ---
 
 # Calamesh

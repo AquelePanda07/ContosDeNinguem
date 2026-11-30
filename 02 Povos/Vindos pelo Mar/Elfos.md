@@ -7,6 +7,7 @@ divindade: "[[Marah]]"
 tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folha 11; Crônicas de Ferro, Livro V; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Elfos

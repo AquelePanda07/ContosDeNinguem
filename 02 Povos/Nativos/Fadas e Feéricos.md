@@ -9,6 +9,7 @@ divindade: "[[Hyninn]]"
 tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 3; Crônicas de Ferro, Livros II, III, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Fadas e Feéricos

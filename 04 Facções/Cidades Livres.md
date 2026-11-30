@@ -3,6 +3,7 @@ tipo: faccao
 tags:
   - faccao
 fonte: "Codex de Karn-Velum, Folhas 2, 10, 15, 16"
+up: "[[Karn-Velum]]"
 ---
 
 # Cidades Livres

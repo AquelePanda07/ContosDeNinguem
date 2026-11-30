@@ -4,6 +4,7 @@ autor_no_mundo: "[[Lysara Vellacanto]]"
 responsavel: Guilherme
 tags:
   - fonte
+up: "[[00 Início]]"
 ---
 
 # Crônicas de Ferro

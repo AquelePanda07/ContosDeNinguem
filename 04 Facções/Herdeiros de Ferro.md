@@ -3,6 +3,7 @@ tipo: faccao
 tags:
   - faccao
 fonte: "Codex de Karn-Velum, Folhas 5, 16"
+up: "[[Império de Ferro]]"
 ---
 
 # Herdeiros de Ferro

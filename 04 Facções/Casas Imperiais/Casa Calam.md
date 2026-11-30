@@ -9,6 +9,7 @@ tags:
   - faccao
   - casa-imperial
 fonte: "Crônicas de Ferro, Livros I, II, V, VI"
+up: "[[Império de Ferro]]"
 ---
 
 # Casa Calam

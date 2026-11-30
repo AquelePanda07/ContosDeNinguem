@@ -6,6 +6,7 @@ aliases:
 tags:
   - evento
 fonte: "Codex de Karn-Velum, Folhas 12, 15, 19"
+up: "[[Guerra das 100 Cinzas]]"
 ---
 
 # Juramento de Vhorak

@@ -7,6 +7,7 @@ aliases:
 tags:
   - divindade
 fonte: "Panteão de Opertum; Decisão do Breno (25/11/2026)"
+up: "[[00 Início]]"
 ---
 
 # Panteão de Opertum

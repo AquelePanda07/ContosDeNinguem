@@ -11,6 +11,7 @@ aliases:
 tags:
   - divindade
 fonte: "O Céu que nos Trouxe, Livro VII e Conto; Decisão do Breno (25/11/2026); Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Deusa Criança
@@ -43,3 +44,8 @@ As canções dizem que foi o céu aberto dela que guiou o [[Véu de Aster]]: *as
 ## No Panteão de Opertum
 Para os sábios, a Deusa Criança é **Lena**, a arauto da **Inocência**, uma das vinte vozes do [[Panteão]], na corrente do **Lar**. O povo das ilhas não faz essa distinção.
 - **Rival:** [[Vaurath]] — *ela perdoa as dívidas que ele cobra*; a [[Morte do Príncipe Elarion]] foi vista como um recado entre os dois.
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```

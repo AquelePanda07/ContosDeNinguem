@@ -7,6 +7,7 @@ tags:
   - divindade
   - arauto
 fonte: "Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Arsenal
@@ -26,6 +27,11 @@ fonte: "Panteão de Opertum"
 - [[Marah]] e [[Deusa Criança|Lena]] — a Inocência seria filha da Guerra com a Vida; nenhum dos três confirmou.
 - [[Kallyadranoch]] — inimizade recente: as minas do Império furaram o ninho dele na [[Noite das Forjas]].
 - [[Wynna]] — os clérigos de Arsenal apoiaram o controle da magia no Império ([[Magia no Império]]).
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```
 
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.

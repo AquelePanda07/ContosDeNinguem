@@ -7,6 +7,7 @@ tags:
   - evento
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Queda de Aeltharis

@@ -4,6 +4,7 @@ tags:
   - império
   - instituicao
 fonte: "Crônicas de Ferro, Livros VII, IX, XI"
+up: "[[Império de Ferro]]"
 ---
 
 # Economia e Infraestrutura Imperial

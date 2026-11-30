@@ -10,6 +10,9 @@ tags:
   - faccao
   - era
 fonte: "Codex de Karn-Velum, Folhas 15, 16; Crônicas de Ferro; Panteão de Opertum"
+up: "[[Linha do Tempo]]"
+prev: "[[A Grande Primavera]]"
+next: "[[Dias de Agora]]"
 ---
 
 # Império de Ferro

@@ -8,6 +8,7 @@ tags:
 fonte: "Codex de Karn-Velum, Folha 5; Crônicas de Ferro, Livros V, VIII; Panteão de Opertum"
 aliases:
   - Povo-Sapo
+up: "[[Karn-Velum]]"
 ---
 
 # Povos-Sapo

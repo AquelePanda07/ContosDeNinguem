@@ -7,6 +7,7 @@ aliases:
 tags:
   - mundo
 fonte: "Codex de Karn-Velum, Folha 2; Crônicas de Ferro"
+up: "[[00 Início]]"
 ---
 
 # Karn-Velum
@@ -15,6 +16,36 @@ fonte: "Codex de Karn-Velum, Folha 2; Crônicas de Ferro"
 O continente onde se passa o RPG. O 📜 Codex o chama de *a Terra Que Respira* e copia a sua carta **sem os nomes**, *"pois os nomes mudam a cada império, e a terra não"*. As 📘 Crônicas o chamam de **Karn-Velum**.
 
 ![[carta-da-terra-que-respira.jpg]]
+
+## Mapa interativo
+*Arraste e use a roda do mouse para dar zoom. Clique num marcador para abrir a nota. As posições são aproximadas; dá para arrastar os marcadores para ajustá-los.*
+
+```leaflet
+id: karn-velum-mapa
+image: [[carta-da-terra-que-respira.jpg]]
+bounds: [[0,0], [1536,2048]]
+height: 650px
+lat: 768
+long: 1024
+minZoom: -2
+maxZoom: 1
+defaultZoom: -1
+zoomDelta: 0.5
+marker: default, 1206, 700, [[Grande Cordilheira]], Grande Cordilheira
+marker: default, 1441, 820, [[Biblioteca-Fortaleza de Karn-Velum]], Biblioteca-Fortaleza de Karn-Velum
+marker: default, 1066, 480, [[Matas dos Velocis]], Matas dos Velocis
+marker: default, 1016, 250, [[Ermos de Cinza]], Ermos de Cinza
+marker: default, 936, 160, [[Pedra do Juramento]], Pedra do Juramento
+marker: default, 416, 520, [[Pântanos do Sudoeste]], Pântanos do Sudoeste
+marker: default, 896, 1060, [[Vulcão Central]], Vulcão Central
+marker: default, 676, 1225, [[Calamesh]], Calamesh
+marker: default, 496, 980, [[Vale de Ithren]], Vale de Ithren
+marker: default, 776, 860, [[Desfiladeiro das Oito Vozes]], Desfiladeiro das Oito Vozes
+marker: default, 976, 1660, [[Estepes do Leste]], Estepes do Leste
+marker: default, 206, 1820, [[Ermo Gelado]], Ermo Gelado
+marker: default, 716, 380, [[Costa de Ferro]], Costa de Ferro
+marker: default, 606, 300, [[Naramel]], Naramel
+```
 
 ## Regiões
 | Direção | Região | Quem vive / o que há |

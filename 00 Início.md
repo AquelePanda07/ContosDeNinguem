@@ -17,6 +17,8 @@ tags:
 
 > [!tip] Primeira vez aqui?
 > Siga a [[Ordem de Leitura.canvas|📖 Ordem de leitura]], um quadro com o caminho recomendado.
+> Tabelas de povos, deuses, personagens e criaturas: [[Painel do Mundo]].
+> Mapa interativo: [[Karn-Velum#Mapa interativo]].
 
 ![[carta-da-terra-que-respira.jpg]]
 

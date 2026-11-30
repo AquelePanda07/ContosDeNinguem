@@ -6,6 +6,7 @@ aliases:
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 5"
+up: "[[Karn-Velum]]"
 ---
 
 # Pântanos do Sudoeste

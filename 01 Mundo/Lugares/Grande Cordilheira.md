@@ -6,6 +6,7 @@ aliases:
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folha 2; Crônicas de Ferro, Livro III"
+up: "[[Karn-Velum]]"
 ---
 
 # Grande Cordilheira

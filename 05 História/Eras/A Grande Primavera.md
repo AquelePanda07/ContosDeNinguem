@@ -6,6 +6,9 @@ aliases:
 tags:
   - era
 fonte: "Codex de Karn-Velum, Folhas 8, 10, 15; Crônicas de Ferro, Livro I"
+up: "[[Linha do Tempo]]"
+prev: "[[O Longo Silêncio]]"
+next: "[[Império de Ferro]]"
 ---
 
 # A Grande Primavera

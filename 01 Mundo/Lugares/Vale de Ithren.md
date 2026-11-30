@@ -4,6 +4,7 @@ regiao: Centro-sul
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 6, 11, 13"
+up: "[[Karn-Velum]]"
 ---
 
 # Vale de Ithren

@@ -8,6 +8,7 @@ tags:
   - personagem
   - titulo
 fonte: "Codex de Karn-Velum, Folhas 15, 16; Crônicas de Ferro"
+up: "[[Império de Ferro]]"
 ---
 
 # Imperador de Ferro

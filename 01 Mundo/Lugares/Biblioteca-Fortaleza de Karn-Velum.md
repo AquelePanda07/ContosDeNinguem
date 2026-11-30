@@ -6,6 +6,7 @@ aliases:
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 1, 9, 12"
+up: "[[Karn-Velum]]"
 ---
 
 # Biblioteca-Fortaleza de Karn-Velum

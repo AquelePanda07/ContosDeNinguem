@@ -6,6 +6,7 @@ divindade: "[[Lin-wu]]"
 tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 8; Crônicas de Ferro, Livros IV, V, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Centauros

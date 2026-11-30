@@ -6,6 +6,7 @@ estado: morta
 tags:
   - personagem
 fonte: "O Céu que nos Trouxe, Livros I, II"
+up: "[[Queda de Aeltharis]]"
 ---
 
 # Aelindra Caelum

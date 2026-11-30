@@ -9,6 +9,7 @@ tags:
   - faccao
   - casa-imperial
 fonte: "Crônicas de Ferro, Livros V, VI"
+up: "[[Império de Ferro]]"
 ---
 
 # Casa Navarrel

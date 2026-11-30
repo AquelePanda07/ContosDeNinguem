@@ -6,6 +6,7 @@ epoca: 902 AR
 tags:
   - personagem
 fonte: "Crônicas de Ferro, Livro II"
+up: "[[Casa Calam]]"
 ---
 
 # Dastan Calam

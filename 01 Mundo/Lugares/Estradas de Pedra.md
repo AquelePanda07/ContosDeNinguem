@@ -4,6 +4,7 @@ tags:
   - lugar
   - infraestrutura
 fonte: "Codex de Karn-Velum, Folhas 6, 9, 12, 13"
+up: "[[Karn-Velum]]"
 ---
 
 # Estradas de Pedra

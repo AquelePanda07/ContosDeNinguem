@@ -9,6 +9,7 @@ tags:
   - criatura
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II, V; Decisão do Breno (25/11/2026)"
+up: "[[Aeltharis]]"
 ---
 
 # Ythrax, o Adormecido

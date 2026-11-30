@@ -4,6 +4,7 @@ fundacao: 860 AR
 tags:
   - faccao
 fonte: "Codex de Karn-Velum, Folha 15; Crônicas de Ferro, Livro II"
+up: "[[Império de Ferro]]"
 ---
 
 # Liga da Vigília

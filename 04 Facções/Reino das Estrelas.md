@@ -8,6 +8,7 @@ tags:
   - faccao
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros II, III, IV; Decisão do Breno (25/11/2026); Panteão de Opertum"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Reino das Estrelas

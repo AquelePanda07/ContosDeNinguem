@@ -4,6 +4,7 @@ regiao: Centro
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 16, 17; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Vulcão Central

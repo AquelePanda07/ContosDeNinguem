@@ -4,6 +4,7 @@ lider: "[[Casa Alashamar]]"
 tags:
   - faccao
 fonte: "Crônicas de Ferro, Livro VI"
+up: "[[Império de Ferro]]"
 ---
 
 # Coalizão Alash

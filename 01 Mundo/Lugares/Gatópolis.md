@@ -4,6 +4,7 @@ tags:
   - lugar
   - cidade
 fonte: "Crônicas de Ferro, Livros IV, VIII"
+up: "[[Karn-Velum]]"
 ---
 
 # Gatópolis

@@ -4,6 +4,7 @@ regiao: Noroeste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 7"
+up: "[[Karn-Velum]]"
 ---
 
 # Matas dos Velocis

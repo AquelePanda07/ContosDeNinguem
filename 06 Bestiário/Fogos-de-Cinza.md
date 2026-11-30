@@ -5,6 +5,7 @@ habitat: "Ermos de Cinza, no oeste"
 tags:
   - criatura
 fonte: "Codex de Karn-Velum, Folha 17"
+up: "[[Karn-Velum]]"
 ---
 
 # Fogos-de-Cinza

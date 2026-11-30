@@ -4,6 +4,8 @@ periodo: 0–310 AR
 tags:
   - era
 fonte: "Codex de Karn-Velum, Folha 13"
+up: "[[Linha do Tempo]]"
+next: "[[Era dos Primeiros Povos]]"
 ---
 
 # Era dos Registros

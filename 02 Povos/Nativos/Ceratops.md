@@ -6,6 +6,7 @@ divindade: "[[Thayatis]]"
 tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 6; Crônicas de Ferro, Livros IV, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Ceratops

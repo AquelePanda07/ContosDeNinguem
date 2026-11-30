@@ -6,6 +6,7 @@ estado: morto
 tags:
   - personagem
 fonte: "O Céu que nos Trouxe, Livros I, II"
+up: "[[Queda de Aeltharis]]"
 ---
 
 # Vaelor Vel'tharn

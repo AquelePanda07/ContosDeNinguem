@@ -7,6 +7,7 @@ tags:
   - personagem
   - antagonista
 fonte: "Codex de Karn-Velum, Folhas 12, 15"
+up: "[[Grande Armada]]"
 ---
 
 # Vhorak Dente-de-Cinza

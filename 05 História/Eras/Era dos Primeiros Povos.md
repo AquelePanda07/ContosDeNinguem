@@ -4,6 +4,9 @@ periodo: 310–588 AR
 tags:
   - era
 fonte: "Codex de Karn-Velum, Folha 13"
+up: "[[Linha do Tempo]]"
+prev: "[[Era dos Registros]]"
+next: "[[Guerra das 100 Cinzas]]"
 ---
 
 # Era dos Primeiros Povos

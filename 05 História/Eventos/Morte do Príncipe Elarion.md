@@ -5,6 +5,7 @@ tags:
   - evento
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Prefácio, Livros V, VI, VII"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Morte do Príncipe Elarion

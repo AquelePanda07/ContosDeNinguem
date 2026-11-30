@@ -4,6 +4,7 @@ data: 1141 AR
 tags:
   - evento
 fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI; Panteão de Opertum"
+up: "[[Império de Ferro]]"
 ---
 
 # Noite das Forjas

@@ -9,6 +9,7 @@ tags:
   - faccao
   - casa-imperial
 fonte: "Crônicas de Ferro, Livro III"
+up: "[[Império de Ferro]]"
 ---
 
 # Casa Octaviam

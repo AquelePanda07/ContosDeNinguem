@@ -9,6 +9,7 @@ tags:
   - faccao
   - casa-imperial
 fonte: "Crônicas de Ferro, Livros IV, VIII"
+up: "[[Império de Ferro]]"
 ---
 
 # Casa Pluma

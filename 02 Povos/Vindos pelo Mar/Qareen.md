@@ -4,6 +4,7 @@ origem: vindo pelo mar
 tags:
   - povo/vindo-pelo-mar
 fonte: "Crônicas de Ferro, Livros I, III, VIII"
+up: "[[Karn-Velum]]"
 ---
 
 # Qareen

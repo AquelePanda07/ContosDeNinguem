@@ -6,6 +6,7 @@ epoca: 860 AR
 tags:
   - personagem
 fonte: "Codex de Karn-Velum, Folha 15; Crônicas de Ferro, Livro II"
+up: "[[Casa Calam]]"
 ---
 
 # Ozar Calam

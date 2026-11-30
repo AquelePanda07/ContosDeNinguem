@@ -7,6 +7,7 @@ tags:
   - divindade
   - arauto
 fonte: "Panteão de Opertum"
+up: "[[Panteão]]"
 ---
 
 # Kallyadranoch
@@ -25,6 +26,11 @@ fonte: "Panteão de Opertum"
 ## Laços e rivalidades
 - [[Lin-wu]] — irmãos dragões. Lin-wu venceu e poupou o irmão nos **Dentes Partidos**, e Kallyadranoch nunca o perdoou.
 - [[Arsenal]] — inimigo recente, por causa da Noite das Forjas.
+
+## Quem segue (automático)
+```dataview
+LIST FROM "" WHERE contains(divindade, this.file.link)
+```
 
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.

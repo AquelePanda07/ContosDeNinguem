@@ -5,6 +5,7 @@ tags:
   - faccao
   - ilhas-das-estrelas
 fonte: "Decisão do Breno (25/11/2026)"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Faroleiros

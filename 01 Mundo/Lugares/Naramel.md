@@ -5,6 +5,7 @@ tags:
   - lugar
   - cidade
 fonte: "Crônicas de Ferro, Prefácio, Livros I, VI"
+up: "[[Karn-Velum]]"
 ---
 
 # Naramel

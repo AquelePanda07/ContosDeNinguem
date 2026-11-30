@@ -6,6 +6,7 @@ divindade: "[[Tanna-Toh]]"
 tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folha 9; Crônicas de Ferro, Livros III, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Anões

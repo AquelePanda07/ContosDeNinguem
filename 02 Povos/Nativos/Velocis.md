@@ -6,6 +6,7 @@ divindade: "[[Megalokk]]"
 tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 7; Crônicas de Ferro, Livros IV, V, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Velocis

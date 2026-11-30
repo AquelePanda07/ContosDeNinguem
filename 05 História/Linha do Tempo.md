@@ -3,6 +3,7 @@ tipo: indice
 tags:
   - historia
 fonte: Codex de Karn-Velum; Crônicas de Ferro
+up: "[[00 Início]]"
 ---
 
 # Linha do Tempo

@@ -5,6 +5,7 @@ habitat: Vulcão central e pinheirais do sudeste
 tags:
   - criatura
 fonte: "Codex de Karn-Velum, Folha 17"
+up: "[[Karn-Velum]]"
 ---
 
 # Serpes Esmeralda

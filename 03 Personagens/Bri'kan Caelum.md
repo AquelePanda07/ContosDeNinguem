@@ -9,6 +9,7 @@ aliases:
 tags:
   - personagem
 fonte: "O Céu que nos Trouxe, Livros II, IV, V, VI"
+up: "[[Reino das Estrelas]]"
 ---
 
 # Bri'kan Caelum

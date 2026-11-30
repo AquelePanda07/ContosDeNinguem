@@ -8,6 +8,7 @@ divindade: "[[Allihana]]"
 tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 4; Crônicas de Ferro, Livros II, VIII; Panteão de Opertum"
+up: "[[Karn-Velum]]"
 ---
 
 # Fungi

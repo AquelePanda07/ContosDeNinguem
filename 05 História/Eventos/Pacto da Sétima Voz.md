@@ -4,6 +4,7 @@ data: Era dos Registros (0–310 AR)
 tags:
   - evento
 fonte: "Codex de Karn-Velum, Folhas 9, 13"
+up: "[[Era dos Registros]]"
 ---
 
 # Pacto da Sétima Voz

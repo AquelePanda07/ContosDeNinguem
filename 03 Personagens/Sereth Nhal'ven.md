@@ -8,6 +8,7 @@ tags:
   - personagem
   - narrador
 fonte: O Céu que nos Trouxe
+up: "[[O Céu que nos Trouxe]]"
 ---
 
 # Sereth Nhal'ven

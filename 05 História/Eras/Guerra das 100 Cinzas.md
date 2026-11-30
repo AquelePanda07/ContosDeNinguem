@@ -8,6 +8,9 @@ tags:
   - era
   - guerra
 fonte: "Codex de Karn-Velum, Folhas 12, 14"
+up: "[[Linha do Tempo]]"
+prev: "[[Era dos Primeiros Povos]]"
+next: "[[O Longo Silêncio]]"
 ---
 
 # Guerra das 100 Cinzas

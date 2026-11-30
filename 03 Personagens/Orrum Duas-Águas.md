@@ -6,6 +6,7 @@ epoca: Era dos Registros
 tags:
   - personagem
 fonte: "Codex de Karn-Velum, Folha 5"
+up: "[[Povos-Sapo]]"
 ---
 
 # Orrum Duas-Águas

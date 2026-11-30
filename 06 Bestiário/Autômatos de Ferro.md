@@ -6,6 +6,7 @@ tags:
   - criatura
   - império
 fonte: "Codex de Karn-Velum, Folha 17"
+up: "[[Karn-Velum]]"
 ---
 
 # Autômatos de Ferro

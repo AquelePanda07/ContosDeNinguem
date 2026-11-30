@@ -6,6 +6,7 @@ perigo: depende inteiramente do humano
 tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folhas 10, 15; Crônicas de Ferro, Livros I, VIII"
+up: "[[Karn-Velum]]"
 ---
 
 # Humanos

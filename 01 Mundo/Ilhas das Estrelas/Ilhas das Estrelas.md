@@ -10,6 +10,7 @@ tags:
   - regiao
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros III, VII e Conto; Decisão do Breno (25/11/2026); Panteão de Opertum"
+up: "[[00 Início]]"
 ---
 
 # Ilhas das Estrelas

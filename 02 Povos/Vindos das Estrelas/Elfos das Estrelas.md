@@ -6,6 +6,7 @@ terra_natal: "[[Aeltharis]]"
 tags:
   - povo/vindo-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II, IV, V"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Elfos das Estrelas

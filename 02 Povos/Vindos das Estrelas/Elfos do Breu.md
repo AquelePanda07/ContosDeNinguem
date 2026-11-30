@@ -11,6 +11,7 @@ divindade: "[[Tenebra]]"
 tags:
   - povo/vindo-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II, IV, V; Panteão de Opertum"
+up: "[[Ilhas das Estrelas]]"
 ---
 
 # Elfos do Breu

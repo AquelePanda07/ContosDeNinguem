@@ -4,6 +4,7 @@ regiao: Leste
 tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 8, 15"
+up: "[[Karn-Velum]]"
 ---
 
 # Estepes do Leste
