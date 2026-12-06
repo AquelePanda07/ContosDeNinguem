@@ -15,6 +15,13 @@
       }
     },
     {
+      "query": "path:\"11 Pranchas\"",
+      "color": {
+        "a": 1,
+        "rgb": 15483002
+      }
+    },
+    {
       "query": "path:\"02 Povos\"",
       "color": {
         "a": 1,
