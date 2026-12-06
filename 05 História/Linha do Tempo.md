@@ -9,6 +9,7 @@ up: "[[00 Início]]"
 # Linha do Tempo
 *AR = após os Registros — a contagem começa com a chegada dos [[Anões]].*
 *Meses, semanas e estações: [[Calendário de Noxus]].*
+*Versão visual: [[Linha do Tempo.canvas|⏳ Linha do Tempo (canvas)]].*
 📜 = [[Codex de Karn-Velum]] · 📘 = [[Crônicas de Ferro]] · 🌟 = [[O Céu que nos Trouxe]]
 
 > [!warning] Cronologia imperial em disputa

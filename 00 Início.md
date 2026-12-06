@@ -19,6 +19,7 @@ tags:
 > Siga a [[Ordem de Leitura.canvas|📖 Ordem de leitura]], um quadro com o caminho recomendado.
 > Tabelas de povos, deuses, personagens e criaturas: [[Painel do Mundo]].
 > Mapa interativo: [[Karn-Velum#Mapa interativo]].
+> Linha do tempo visual: [[Linha do Tempo.canvas|⏳ Linha do Tempo]].
 
 ![[carta-da-terra-que-respira.jpg]]
 
