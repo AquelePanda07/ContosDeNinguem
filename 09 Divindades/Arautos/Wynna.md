@@ -6,7 +6,7 @@ corrente: Os Livres
 tags:
   - divindade
   - arauto
-fonte: Panteão de Opertum
+fonte: "Panteão de Opertum; Sob a Macieira e sob a Espada"
 up: "[[00 Panteão]]"
 ---
 
@@ -25,6 +25,9 @@ up: "[[00 Panteão]]"
 ## Laços e rivalidades
 - [[Nimb]] — gosta de tê-lo por perto.
 - [[Arsenal]] — os clérigos dele apoiaram o controle da magia.
+
+## A fé organizada
+As [[Damas de Wynna]], nascidas entre os [[Peregrinos]], com sede no [[Zigurate do Fluxo]] (Naramel). Ver [[Sob a Macieira e sob a Espada]].
 
 ## Quem segue (automático)
 ```dataview

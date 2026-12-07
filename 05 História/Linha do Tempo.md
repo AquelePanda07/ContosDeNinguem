@@ -10,7 +10,7 @@ up: "[[00 Início]]"
 *AR = após os Registros — a contagem começa com a chegada dos [[Anões]].*
 *Meses, semanas e estações: [[Calendário de Noxus]].*
 *Versão visual: [[Linha do Tempo.canvas|⏳ Linha do Tempo (canvas)]].*
-📜 = [[Codex de Karn-Velum]] · 📘 = [[Crônicas de Ferro]] · 🌟 = [[O Céu que nos Trouxe]]
+📜 = [[Codex de Karn-Velum]] · 📘 = [[Crônicas de Ferro]] · 🌟 = [[O Céu que nos Trouxe]] · 🍎 = [[Sob a Macieira e sob a Espada]]
 
 > [!warning] Cronologia imperial em disputa
 > As datas depois de 902 AR **não fecham** entre as duas fontes. Abaixo, as datas do Codex e, sem datas, a ordem das dinastias das Crônicas. → [[Conflitos entre Fontes]]
@@ -47,11 +47,17 @@ up: "[[00 Início]]"
 | — | **A Lança** — [[Casa Octaviam]]: tratado com as Fadas; expedição de [[Jesamym Octaviam]] | 📘 |
 | **1004 AR** | Um oficial de Calamesh arranca a Prancha IV dos arquivos anões | 📜 |
 | — | **A Balança** — casas instáveis; [[Casa Pluma]]: escravidão dos Ceratops | 📘 |
+| — | [[Prova do Trigo]]: [[Amora Borboleta]] vira Altíssima e ajuda a eleger os Pluma | 🍎 |
 | — | **A Coroa Partida** — [[Casa Navarrel]]; [[Guerra Civil Imperial]] | 📘 |
+| — | [[Batalha de Elaria]]: um Senescal gnomo tira os Cavaleiros do Arsenal da guerra | 🍎 |
 | — | [[Coalizão Alash]] toma Calamesh | 📘 |
 | — | **A Nova Ordem** — [[Casa Alashamar]] governa *quase mil anos* | 📘 |
 | **1141 AR** (📜) / ⚠️ (📘) | Queda de Calamesh — [[Noite das Forjas]] | 📜📘 |
 | depois da queda | Surgem as [[Serpes Esmeralda]] | 📜 |
+| logo após a queda | [[Astoria Ashwhisper]] é eleita Altíssima em Naramel | 🍎 |
+| queda + 10 anos | Os Castros dos [[Cavaleiros do Arsenal]] conseguem se reunir | 🍎 |
+| queda + 15 anos (1156 AR pelo Codex) | [[Edwin Gaspar]] é eleito Alto Condestável; nasce o [[Solar da Aurora]] | 🍎 |
+| ? | [[Maelis Vellacanto]] escreve [[Sob a Macieira e sob a Espada]] | 🍎 |
 | **1167 AR** | [[Dunrik Pedralume]] compila o [[Codex de Karn-Velum]] | 📜 |
 | ? | [[Lysara Vellacanto]] escreve as [[Crônicas de Ferro]] | 📘 |
 | **c. 1160 AR** (*quase três séculos* depois de 880) | [[Morte do Príncipe Elarion]]; [[Sereth Nhal'ven]] escreve [[O Céu que nos Trouxe]] | 🌟 |

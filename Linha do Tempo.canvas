@@ -3,7 +3,7 @@
 		{
 			"id": "t001",
 			"type": "text",
-			"text": "# ⏳ Linha do Tempo de Karn-Velum\nDa chegada dos anões (0 AR) ao presente (1167 AR). Cada faixa colorida é uma era.\n**Faixa de cima:** Karn-Velum (📜 Codex) · **meio:** as dinastias do Império (📘 Crônicas, sem datas) · **baixo:** Ilhas das Estrelas (🌟).\nVeja também [[Linha do Tempo]] e [[Calendário de Noxus]].",
+			"text": "# ⏳ Linha do Tempo de Karn-Velum\nDa chegada dos anões (0 AR) ao presente (1167 AR). Cada faixa colorida é uma era.\n**Faixa de cima:** Karn-Velum (📜 Codex, com 📘 e 🍎) · **meio:** as dinastias do Império (📘 Crônicas, sem datas) · **baixo:** Ilhas das Estrelas (🌟).\nVeja também [[Linha do Tempo]] e [[Calendário de Noxus]].",
 			"x": 0,
 			"y": -420,
 			"width": 1500,
@@ -378,15 +378,35 @@
 		{
 			"id": "t040",
 			"type": "text",
+			"text": "**c. 1151 AR** 🍎\nOs Castros dos [[Cavaleiros do Arsenal]] voltam a se reunir",
+			"x": 5274,
+			"y": 380,
+			"width": 280,
+			"height": 130,
+			"color": "2"
+		},
+		{
+			"id": "t041",
+			"type": "text",
+			"text": "**c. 1156 AR** 🍎\n[[Edwin Gaspar]] eleito; nasce o [[Solar da Aurora]]",
+			"x": 5297,
+			"y": 530,
+			"width": 280,
+			"height": 130,
+			"color": "2"
+		},
+		{
+			"id": "t042",
+			"type": "text",
 			"text": "**1167 AR — hoje**\n[[Dunrik Pedralume]] compila o [[Codex de Karn-Velum]]",
 			"x": 5348,
-			"y": 380,
+			"y": 530,
 			"width": 280,
 			"height": 130,
 			"color": "6"
 		},
 		{
-			"id": "t056",
+			"id": "t060",
 			"type": "text",
 			"text": "**O Punhal**\n[[Casa Calam]] — expansão, guerra contra as Fadas",
 			"x": 4149,
@@ -396,7 +416,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t057",
+			"id": "t061",
 			"type": "text",
 			"text": "**A Lança**\n[[Casa Octaviam]] — tratado com as Fadas; [[Jesamym Octaviam]]",
 			"x": 4449,
@@ -406,7 +426,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t058",
+			"id": "t062",
 			"type": "text",
 			"text": "**A Balança**\nCasas instáveis; [[Casa Pluma]] escraviza os Ceratops",
 			"x": 4749,
@@ -416,9 +436,9 @@
 			"color": "2"
 		},
 		{
-			"id": "t059",
+			"id": "t063",
 			"type": "text",
-			"text": "**A Coroa Partida**\n[[Casa Navarrel]]; [[Guerra Civil Imperial]]",
+			"text": "🍎 **[[Prova do Trigo]]**\n[[Amora Borboleta]] vira Altíssima e ajuda a eleger os Pluma",
 			"x": 5049,
 			"y": 910,
 			"width": 280,
@@ -426,9 +446,9 @@
 			"color": "2"
 		},
 		{
-			"id": "t060",
+			"id": "t064",
 			"type": "text",
-			"text": "**A Coalizão**\n[[Coalizão Alash]] toma Calamesh",
+			"text": "**A Coroa Partida**\n[[Casa Navarrel]]; [[Guerra Civil Imperial]]",
 			"x": 5349,
 			"y": 760,
 			"width": 280,
@@ -436,9 +456,9 @@
 			"color": "2"
 		},
 		{
-			"id": "t061",
+			"id": "t065",
 			"type": "text",
-			"text": "**A Nova Ordem**\n[[Casa Alashamar]] — *quase mil anos* ⚠️",
+			"text": "🍎 **[[Batalha de Elaria]]**\nUm Senescal gnomo tira o Arsenal da guerra",
 			"x": 5649,
 			"y": 910,
 			"width": 280,
@@ -446,7 +466,27 @@
 			"color": "2"
 		},
 		{
+			"id": "t066",
+			"type": "text",
+			"text": "**A Coalizão**\n[[Coalizão Alash]] toma Calamesh",
+			"x": 5949,
+			"y": 760,
+			"width": 280,
+			"height": 130,
+			"color": "2"
+		},
+		{
 			"id": "t067",
+			"type": "text",
+			"text": "**A Nova Ordem**\n[[Casa Alashamar]] — *quase mil anos* ⚠️",
+			"x": 6249,
+			"y": 910,
+			"width": 280,
+			"height": 130,
+			"color": "2"
+		},
+		{
+			"id": "t075",
 			"type": "text",
 			"text": "⚠️ **Cronologia em disputa**\nPelas Crônicas, a Nova Ordem sozinha durou quase mil anos, o que não cabe entre 902 e 1141 AR.\n→ [[Conflitos entre Fontes]]",
 			"x": 4149,
@@ -456,7 +496,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t069",
+			"id": "t077",
 			"type": "text",
 			"text": "**880 AR**\nO [[Véu de Aster]] cai nas [[Ilhas das Estrelas]] ([[Queda de Aeltharis]])",
 			"x": 4027,
@@ -466,7 +506,7 @@
 			"color": "6"
 		},
 		{
-			"id": "t070",
+			"id": "t078",
 			"type": "text",
 			"text": "**c. 883 AR**\n[[Bri'kan Caelum]] aniquila a frota das Ilhas Rasas",
 			"x": 4041,
@@ -476,7 +516,7 @@
 			"color": "6"
 		},
 		{
-			"id": "t071",
+			"id": "t079",
 			"type": "text",
 			"text": "**c. 1160 AR**\n[[Morte do Príncipe Elarion]]; [[Sereth Nhal'ven]] escreve",
 			"x": 5316,
@@ -488,144 +528,126 @@
 	],
 	"edges": [
 		{
-			"id": "e041",
+			"id": "e043",
 			"fromNode": "t025",
 			"fromSide": "right",
 			"toNode": "t026",
 			"toSide": "left"
 		},
 		{
-			"id": "e042",
+			"id": "e044",
 			"fromNode": "t026",
 			"fromSide": "right",
 			"toNode": "t027",
 			"toSide": "left"
 		},
 		{
-			"id": "e043",
+			"id": "e045",
 			"fromNode": "t027",
 			"fromSide": "right",
 			"toNode": "t028",
 			"toSide": "left"
 		},
 		{
-			"id": "e044",
+			"id": "e046",
 			"fromNode": "t028",
 			"fromSide": "right",
 			"toNode": "t029",
 			"toSide": "left"
 		},
 		{
-			"id": "e045",
+			"id": "e047",
 			"fromNode": "t029",
 			"fromSide": "right",
 			"toNode": "t030",
 			"toSide": "left"
 		},
 		{
-			"id": "e046",
+			"id": "e048",
 			"fromNode": "t030",
 			"fromSide": "right",
 			"toNode": "t031",
 			"toSide": "left"
 		},
 		{
-			"id": "e047",
+			"id": "e049",
 			"fromNode": "t031",
 			"fromSide": "right",
 			"toNode": "t032",
 			"toSide": "left"
 		},
 		{
-			"id": "e048",
+			"id": "e050",
 			"fromNode": "t032",
 			"fromSide": "right",
 			"toNode": "t033",
 			"toSide": "left"
 		},
 		{
-			"id": "e049",
+			"id": "e051",
 			"fromNode": "t033",
 			"fromSide": "right",
 			"toNode": "t034",
 			"toSide": "left"
 		},
 		{
-			"id": "e050",
+			"id": "e052",
 			"fromNode": "t034",
 			"fromSide": "right",
 			"toNode": "t035",
 			"toSide": "left"
 		},
 		{
-			"id": "e051",
+			"id": "e053",
 			"fromNode": "t035",
 			"fromSide": "right",
 			"toNode": "t036",
 			"toSide": "left"
 		},
 		{
-			"id": "e052",
+			"id": "e054",
 			"fromNode": "t036",
 			"fromSide": "right",
 			"toNode": "t037",
 			"toSide": "left"
 		},
 		{
-			"id": "e053",
+			"id": "e055",
 			"fromNode": "t037",
 			"fromSide": "right",
 			"toNode": "t038",
 			"toSide": "left"
 		},
 		{
-			"id": "e054",
+			"id": "e056",
 			"fromNode": "t038",
 			"fromSide": "right",
 			"toNode": "t039",
 			"toSide": "left"
 		},
 		{
-			"id": "e055",
+			"id": "e057",
 			"fromNode": "t039",
 			"fromSide": "right",
 			"toNode": "t040",
 			"toSide": "left"
 		},
 		{
-			"id": "e062",
-			"fromNode": "t056",
+			"id": "e058",
+			"fromNode": "t040",
 			"fromSide": "right",
-			"toNode": "t057",
-			"toSide": "left",
-			"color": "2"
+			"toNode": "t041",
+			"toSide": "left"
 		},
 		{
-			"id": "e063",
-			"fromNode": "t057",
+			"id": "e059",
+			"fromNode": "t041",
 			"fromSide": "right",
-			"toNode": "t058",
-			"toSide": "left",
-			"color": "2"
+			"toNode": "t042",
+			"toSide": "left"
 		},
 		{
-			"id": "e064",
-			"fromNode": "t058",
-			"fromSide": "right",
-			"toNode": "t059",
-			"toSide": "left",
-			"color": "2"
-		},
-		{
-			"id": "e065",
-			"fromNode": "t059",
-			"fromSide": "right",
-			"toNode": "t060",
-			"toSide": "left",
-			"color": "2"
-		},
-		{
-			"id": "e066",
+			"id": "e068",
 			"fromNode": "t060",
 			"fromSide": "right",
 			"toNode": "t061",
@@ -633,26 +655,74 @@
 			"color": "2"
 		},
 		{
-			"id": "e068",
+			"id": "e069",
 			"fromNode": "t061",
-			"fromSide": "bottom",
+			"fromSide": "right",
+			"toNode": "t062",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e070",
+			"fromNode": "t062",
+			"fromSide": "right",
+			"toNode": "t063",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e071",
+			"fromNode": "t063",
+			"fromSide": "right",
+			"toNode": "t064",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e072",
+			"fromNode": "t064",
+			"fromSide": "right",
+			"toNode": "t065",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e073",
+			"fromNode": "t065",
+			"fromSide": "right",
+			"toNode": "t066",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e074",
+			"fromNode": "t066",
+			"fromSide": "right",
 			"toNode": "t067",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "e076",
+			"fromNode": "t067",
+			"fromSide": "bottom",
+			"toNode": "t075",
 			"toSide": "top",
 			"color": "1"
 		},
 		{
-			"id": "e072",
-			"fromNode": "t069",
+			"id": "e080",
+			"fromNode": "t077",
 			"fromSide": "right",
-			"toNode": "t070",
+			"toNode": "t078",
 			"toSide": "left",
 			"color": "6"
 		},
 		{
-			"id": "e073",
-			"fromNode": "t070",
+			"id": "e081",
+			"fromNode": "t078",
 			"fromSide": "right",
-			"toNode": "t071",
+			"toNode": "t079",
 			"toSide": "left",
 			"color": "6"
 		}

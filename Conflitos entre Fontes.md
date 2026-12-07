@@ -45,6 +45,8 @@ tags:
 |---|---|
 | Os colonos da Grande Primavera fundaram cidades livres **no leste e no arquipélago**. O **oeste nunca mais voltou a ser verde**. Calamesh fica no centro, junto ao vulcão. | O êxodo chegou ao **centro-oeste** e formou a [[Costa de Ferro]], com [[Naramel]] na foz de um rio. A terra devastada *começava a se recuperar*. |
 
+> 🍎 **Sob a Macieira e sob a Espada** traz uma terceira versão: os [[Peregrinos]] atravessaram meses de mar até a **costa oriental** e se fixaram ao longo do rio Naramel.
+
 **A decidir:** onde ficam a Costa de Ferro e Naramel no mapa; se são duas ondas de colonos diferentes (centro-oeste e leste) ou a mesma.
 **Decisão:** _____
 
@@ -53,7 +55,9 @@ tags:
 |---|---|
 | Os "vindos pelo mar" são só anões, humanos, elfos e hobgoblins. | Vieram também **[[Qareen]]**, **[[Felis]]** e *indivíduos de outras raças*. Duas casas imperiais são Qareen e Felis. |
 
-**A decidir:** se o Codex ganha capítulos sobre Qareen e Felis, ou se a ausência é proposital (Dunrik não os conhece bem? Não os considera?). E, de qualquer forma, **como são esses povos**.
+> 🍎 **Sob a Macieira e sob a Espada** acrescenta os **[[Gnomos]]** à lista e chama o conjunto de [[Peregrinos]].
+
+**A decidir:** se o Codex ganha capítulos sobre Qareen, Felis e gnomos, ou se a ausência é proposital (Dunrik não os conhece bem? Não os considera?). E, de qualquer forma, **como são esses povos**.
 **Decisão:** _____
 
 ## 5. O primeiro Imperador se coroou ou foi eleito?

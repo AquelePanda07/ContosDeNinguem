@@ -61,6 +61,16 @@ tags:
 - [ ] Qual divindade seguem os **[[Elfos das Estrelas]]**, os **[[Humanos]]** em geral, os **[[Qareen]]** e os **[[Felis]]**? Qual povo vai seguir [[Nimb]]?
 - [ ] Os **Velocis** seguem o Ódio da natureza ([[Megalokk]]). Por quê?
 
+## Sob a Macieira e sob a Espada (🍎)
+- [ ] Qual o parentesco entre [[Maelis Vellacanto]] e [[Lysara Vellacanto]]?
+- [ ] Por que os [[Peregrinos]] deixaram a terra natal? É a mesma "guerra além-mar" dos humanos?
+- [ ] Como são os [[Gnomos]]? Qual o nome do **Senescal gnomo** que tirou o Arsenal da guerra?
+- [ ] Onde está a [[Espada do Clamor]]?
+- [ ] O [[Grimório das Altíssimas]] sobreviveu à queda do Zigurate de Jade?
+- [ ] Que **artefato do Zigurate de Jade** teria ampliado a [[Noite das Forjas]]? (E o ninho de Kallyadranoch, do Panteão?)
+- [ ] Quem era a **bardisa** da macieira, e quem eram os cinco viajantes?
+- [ ] A [[Casa Pluma]] tinha um plano, da eleição de Amora até a doação do Solar da Aurora?
+
 ## Mistérios do Codex
 - [ ] O que guarda **a galeria selada** da [[Biblioteca-Fortaleza de Karn-Velum]]?
 - [ ] Quem são os **[[Herdeiros de Ferro]]**? Por que os [[Povos-Sapo]] negociam com eles?

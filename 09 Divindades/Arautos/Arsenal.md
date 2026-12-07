@@ -6,7 +6,7 @@ corrente: Os Famintos
 tags:
   - divindade
   - arauto
-fonte: Panteão de Opertum
+fonte: "Panteão de Opertum; Sob a Macieira e sob a Espada"
 up: "[[00 Panteão]]"
 ---
 
@@ -27,6 +27,9 @@ up: "[[00 Panteão]]"
 - [[Marah]] e [[Deusa Criança|Lena]] — a Inocência seria filha da Guerra com a Vida; nenhum dos três confirmou.
 - [[Kallyadranoch]] — inimizade recente: as minas do Império furaram o ninho dele na [[Noite das Forjas]].
 - [[Wynna]] — os clérigos de Arsenal apoiaram o controle da magia no Império ([[Magia no Império]]).
+
+## A fé organizada
+Os [[Cavaleiros do Arsenal]], nascidos entre os [[Peregrinos]]; antes na [[Cidadela]] (Calamesh), hoje no [[Solar da Aurora]]. Ver [[Sob a Macieira e sob a Espada]].
 
 ## Quem segue (automático)
 ```dataview

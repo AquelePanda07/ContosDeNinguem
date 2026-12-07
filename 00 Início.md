@@ -12,6 +12,7 @@ tags:
 > - 📜 **Codex** — [[Codex de Karn-Velum]], escrito no mundo por [[Dunrik Pedralume]] (arquivista anão)
 > - 📘 **Crônicas** — [[Crônicas de Ferro]], escrito no mundo por [[Lysara Vellacanto]] (historiadora de Naramel)
 > - 🌟 **Céu** — [[O Céu que nos Trouxe]], escrito no mundo por [[Sereth Nhal'ven]] (escriba do Reino das Estrelas)
+> - 🍎 **Macieira** — [[Sob a Macieira e sob a Espada]], escrito no mundo por [[Maelis Vellacanto]] (estudante de Gatópolis)
 >
 > Os dois autores se conhecem e **discordam**. O que precisa de decisão do grupo está em [[Conflitos entre Fontes]]; dúvidas abertas, em [[Pontas Soltas]].
 
@@ -52,16 +53,19 @@ tags:
 [[Fadas e Feéricos]] · [[Fungi]] · [[Povos-Sapo]] · [[Ceratops]] · [[Velocis]] · [[Centauros]]
 
 ## ⛵ Os que vieram pelo mar
-[[Anões]] · [[Humanos]] · [[Primeiros Povos]] · [[Elfos]] · [[Hobgoblins]] · [[Qareen]] · [[Felis]]
+[[Anões]] · [[Humanos]] · [[Primeiros Povos]] · [[Elfos]] · [[Hobgoblins]] · [[Qareen]] · [[Felis]] · [[Gnomos]] · ([[Peregrinos]])
 
 ## 👤 Personagens
-- **Cronistas:** [[Dunrik Pedralume]] · [[Lysara Vellacanto]] · [[Sereth Nhal'ven]]
+- **Cronistas:** [[Dunrik Pedralume]] · [[Lysara Vellacanto]] · [[Sereth Nhal'ven]] · [[Maelis Vellacanto]]
+- **As fés:** [[Amora Borboleta]] · [[Genevieve Serafim]] · [[Astoria Ashwhisper]] · [[Edwin Gaspar]]
+- **Vozes:** [[Edran Voss]] · [[Ssarum das Águas Baixas]]
 - **Era antiga:** [[Borgra Pedralume]] · [[Orrum Duas-Águas]] · [[Dunna Ferrolho]] · [[Vhorak Dente-de-Cinza]]
 - **Império:** [[Ozar Calam]] · [[Dastan Calam]] · [[Jesamym Octaviam]] · [[Imperador de Ferro]]
 
 ## ⚔️ Facções e poderes
 - **Povos livres:** [[Conselho das Oito Vozes]] · [[Cidades Livres]]
 - **Invasores:** [[Grande Armada]]
+- **As fés:** [[Damas de Wynna]] · [[Cavaleiros do Arsenal]]
 - **Império:** [[Liga da Vigília]] · [[Império de Ferro]] · [[Conclave de Ferro]] · [[Coalizão Alash]] · [[Herdeiros de Ferro]]
 - **Casas imperiais:** [[Casa Calam]] · [[Casa Octaviam]] · [[Casa Pluma]] · [[Casa Navarrel]] · [[Casa Alashamar]]
 
@@ -80,11 +84,14 @@ tags:
 
 Momentos-chave: [[Pacto da Sétima Voz]] · [[Juramento de Vhorak]] · [[Guerra Civil Imperial]] · [[Noite das Forjas]]
 
+## 🗝️ Relíquias
+[[Espada do Clamor]] · [[Grimório das Altíssimas]]
+
 ## 🐉 Bestiário — o que ainda ronda
 [[Dragões Rubros]] · [[Serpes Esmeralda]] · [[Autômatos de Ferro]] · [[Fogos-de-Cinza]]
 
 ## 📚 Fontes e trabalho do grupo
-- [[Codex de Karn-Velum]] (Artur) · [[Crônicas de Ferro]] (Guilherme) · [[O Céu que nos Trouxe]] (Breno) · [[Panteão de Opertum]] (Breno) — PDFs inclusos
+- [[Codex de Karn-Velum]] (Artur) · [[Crônicas de Ferro]] (Guilherme) · [[O Céu que nos Trouxe]] (Breno) · [[Panteão de Opertum]] (Breno) · [[Sob a Macieira e sob a Espada]] (Guilherme) — PDFs inclusos
 - [[Conflitos entre Fontes]] — **decisões pendentes do grupo**
 - [[Pontas Soltas]] — perguntas em aberto
 - Modelos para novas notas: pasta `Modelos`
