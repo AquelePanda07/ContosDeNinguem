@@ -1,13 +1,13 @@
 ---
 tipo: divindade
 subtipo: arauto
-conceito: "A Determinação"
-corrente: "O Lar"
+conceito: A Determinação
+corrente: O Lar
 tags:
   - divindade
   - arauto
-fonte: "Panteão de Opertum"
-up: "[[Panteão]]"
+fonte: Panteão de Opertum
+up: "[[00 Panteão]]"
 ---
 
 # Thayatis
@@ -27,4 +27,4 @@ LIST FROM "" WHERE contains(divindade, this.file.link)
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
 
-Ver: [[Panteão]]
+Ver: [[00 Panteão]]

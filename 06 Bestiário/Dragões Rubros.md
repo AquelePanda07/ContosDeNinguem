@@ -17,4 +17,4 @@ Mais velhos que os [[Anões]] nesta terra. **Não tomaram partido em nenhuma gue
 Os arquivos registram apenas **três conversas** com eles; as três terminaram *com um vale a menos*.
 
 ## Fé
-Segue [[Kallyadranoch]]. Ver [[Panteão]].
+Segue [[Kallyadranoch]]. Ver [[00 Panteão]].

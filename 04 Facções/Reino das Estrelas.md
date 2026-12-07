@@ -35,4 +35,4 @@ O Rei vê o reino como **um porto de passagem, não uma conquista**: não deseja
 Voltar para [[Aeltharis]].
 
 ## Fé
-Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[Panteão]].
+Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[00 Panteão]].

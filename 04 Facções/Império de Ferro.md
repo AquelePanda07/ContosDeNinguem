@@ -67,4 +67,4 @@ Da [[Liga da Vigília]] (860 AR), criada a partir de uma ameaça hobgoblin — r
 - Os [[Herdeiros de Ferro]].
 
 ## Fé
-Segue [[Arsenal]]. Ver [[Panteão]].
+Segue [[Arsenal]]. Ver [[00 Panteão]].

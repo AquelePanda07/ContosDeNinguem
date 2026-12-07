@@ -25,7 +25,7 @@ fonte: "Decisão do Breno (30/11/2026)"
 > O calendário também está no plugin **TTRPG Tools – Time** (abra pelo ícone de calendário na barra lateral ou pela paleta de comandos).
 
 ## Os meses
-Cada mês leva o nome de um dos vinte arautos do [[Panteão]]. A ordem segue as correntes: o ano começa com os **Guardiões**, passa pelo **Lar**, pelos **Livres** e pelos **Famintos**, e termina com os dois **sem corrente**.
+Cada mês leva o nome de um dos vinte arautos do [[00 Panteão]]. A ordem segue as correntes: o ano começa com os **Guardiões**, passa pelo **Lar**, pelos **Livres** e pelos **Famintos**, e termina com os dois **sem corrente**.
 
 | # | Mês | Arauto | Corrente | Estação |
 |---|---|---|---|---|

@@ -40,11 +40,11 @@ tags:
 - [x] ~~O nome do rei do Breu~~ → **[[Avarún]]** (de *avarus*, "avarento" em latim).
 - [x] ~~Ythrax ainda vive?~~ → **Sim**: devora planetas até adormecer de novo ([[Ythrax, o Adormecido]]).
 - [ ] Onde foi parar o **pedaço** de Ythrax arrancado por Aelindra?
-- [x] ~~O Véu de Aster pode voar de novo?~~ → **Não**: um deus proíbe o conhecimento da peça, porque os deuses têm planos para os elfos ([[Véu de Aster]], [[Panteão]]).
-- [ ] **Qual dos vinte arautos** esconde esse conhecimento, **que planos** o Panteão tem para os elfos, e ele age com o voto do Salão ou **quebrando o Pacto do Véu**? ([[Panteão]])
+- [x] ~~O Véu de Aster pode voar de novo?~~ → **Não**: um deus proíbe o conhecimento da peça, porque os deuses têm planos para os elfos ([[Véu de Aster]], [[00 Panteão]]).
+- [ ] **Qual dos vinte arautos** esconde esse conhecimento, **que planos** o Panteão tem para os elfos, e ele age com o voto do Salão ou **quebrando o Pacto do Véu**? ([[00 Panteão]])
 - [x] ~~O caminho entre as estrelas existe?~~ → **Sim**, mas foi pouco explorado.
 - [ ] O **nome certo** da estrela, do conto da [[Deusa Criança]]. *(A resposta "deuses gregos" foi retirada da nota pelo Breno — reaberta.)*
-- [x] ~~Quem são a Guerra e a Vida?~~ → deuses deste mundo; cada cultura cultua uma divindade com vários domínios ([[Panteão]]). **Detalhes dos deuses: o Breno vai trazer depois.**
+- [x] ~~Quem são a Guerra e a Vida?~~ → deuses deste mundo; cada cultura cultua uma divindade com vários domínios ([[00 Panteão]]). **Detalhes dos deuses: o Breno vai trazer depois.**
 - [x] ~~As outras seis ilhas~~ → Nhaleth, Corvanna, Mirelle, Ithyra, Sorvhal e Lunessa, cada uma com um líder ([[Faroleiros]]).
 - [x] ~~De onde veio o arquivista anão?~~ → provavelmente da [[Biblioteca-Fortaleza de Karn-Velum]], talvez o próprio Dunrik (hipótese).
 - [ ] Por que o rei do Breu se chama "avarento"?

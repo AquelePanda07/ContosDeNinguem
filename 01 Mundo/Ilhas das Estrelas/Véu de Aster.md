@@ -22,5 +22,5 @@ O maior navio já construído, capaz de viajar **entre as estrelas**. Levou os s
 Os astrônomos acham que sim, mas **faltam peças que ninguém sabe forjar neste mundo**. Outros acreditam que o navio nem é necessário: haveria um caminho entre as estrelas que se abre em certas noites.
 
 > [!tip] Verdade do mestre
-> - **O navio não pode voar de novo.** Um dos deuses está **proibindo o conhecimento** de construir a peça que falta, porque os deuses têm **planos de usar os elfos** no futuro. Ver [[Panteão]].
+> - **O navio não pode voar de novo.** Um dos deuses está **proibindo o conhecimento** de construir a peça que falta, porque os deuses têm **planos de usar os elfos** no futuro. Ver [[00 Panteão]].
 > - **O caminho entre as estrelas existe**, mas quase ninguém o explorou.

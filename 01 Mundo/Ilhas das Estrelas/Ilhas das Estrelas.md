@@ -47,4 +47,4 @@ Em todo o resto do mundo as nuvens vêm e vão. Aqui, **toda noite**, desde que 
 Os portões da Cidade Alta estão **fechados** desde a [[Morte do Príncipe Elarion]].
 
 ## Fé
-Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[Panteão]].
+Segue [[Deusa Criança]] (Lena, a Inocência). Ver [[00 Panteão]].

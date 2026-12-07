@@ -46,4 +46,4 @@ Não falam com a boca: falam pelo **micélio**, uma rede de fios finíssimos sob
 > Apaguei o cachimbo ao entrar na mata dos Fungi. Recomendo ao leitor o mesmo — e que não o reacenda antes de sair dela.
 
 ## Fé
-Segue [[Allihana]]. Ver [[Panteão]].
+Segue [[Allihana]]. Ver [[00 Panteão]].

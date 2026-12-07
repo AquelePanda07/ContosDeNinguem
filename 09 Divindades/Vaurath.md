@@ -7,8 +7,8 @@ aliases:
   - Aquele que Cobra
 tags:
   - divindade
-fonte: "O Céu que nos Trouxe, Prefácio, Livros VI, VII; Panteão de Opertum"
-up: "[[Panteão]]"
+fonte: O Céu que nos Trouxe, Prefácio, Livros VI, VII; Panteão de Opertum
+up: "[[00 Panteão]]"
 ---
 
 # Vaurath
@@ -27,5 +27,5 @@ A [[Deusa Criança]]: *se Vaurath cobra dívidas, ela é quem as perdoa. E os de
 
 ## A cadeira vazia (Panteão de Opertum)
 Vaurath é **a Morte e a cobrança das dívidas**, e é o **único conceito que nunca escolheu um arauto**: *a Morte não precisa de rosto, porque visita todo mundo de qualquer jeito*.
-- **Não tem cadeira** no Salão das Horas, **nunca jurou o Pacto do Véu** e **não responde ao [[Panteão]]**.
+- **Não tem cadeira** no Salão das Horas, **nunca jurou o Pacto do Véu** e **não responde ao [[00 Panteão]]**.
 - Os seus clérigos vestem cinza e agem sozinhos. **Os vinte nunca sabem ao certo** quando um deles cumpre a vontade da Morte ou a de outra pessoa.

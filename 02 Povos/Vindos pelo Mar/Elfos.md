@@ -41,4 +41,4 @@ Chegaram cansados, com orgulho ferido e nada a perder. **Lembram de tudo, como o
 > Quando um elfo e um arquivo discordam, o elfo geralmente estava lá. Isso me irrita profundamente.
 
 ## Fé
-Segue [[Marah]]. Ver [[Panteão]].
+Segue [[Marah]]. Ver [[00 Panteão]].

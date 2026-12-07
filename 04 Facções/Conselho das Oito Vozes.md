@@ -29,4 +29,4 @@ Conselho entre os povos do continente.
 Quer **o Pacto de volta** ([[Dias de Agora]]).
 
 ## Fé
-Segue [[Khalmyr]]. Ver [[Panteão]].
+Segue [[Khalmyr]]. Ver [[00 Panteão]].

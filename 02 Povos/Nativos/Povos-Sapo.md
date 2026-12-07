@@ -46,4 +46,4 @@ Vivem em aldeias sobre palafitas e folhas gigantes e conhecem cada canal seguro 
 > Num pântano, o chão que parece firme é o que mais mente. Siga o guia, não os próprios olhos.
 
 ## Fé
-Segue [[Oceano]]. Ver [[Panteão]].
+Segue [[Oceano]]. Ver [[00 Panteão]].

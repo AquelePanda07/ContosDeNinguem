@@ -39,4 +39,4 @@ No navio, eram os que tiravam das profundezas a magia que o movia. Nas ilhas, **
 [[Nhyra Vel'tharn]] · [[Vaelor Vel'tharn]] · [[Sereth Nhal'ven]] · [[Bri'kan Caelum]] (meio)
 
 ## Fé
-Segue [[Tenebra]]. Ver [[Panteão]].
+Segue [[Tenebra]]. Ver [[00 Panteão]].

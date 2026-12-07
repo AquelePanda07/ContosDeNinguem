@@ -1,13 +1,13 @@
 ---
 tipo: divindade
 subtipo: arauto
-conceito: "A Ordem do mar"
-corrente: "Os Guardiões"
+conceito: A Ordem do mar
+corrente: Os Guardiões
 tags:
   - divindade
   - arauto
-fonte: "Panteão de Opertum"
-up: "[[Panteão]]"
+fonte: Panteão de Opertum
+up: "[[00 Panteão]]"
 ---
 
 # Oceano
@@ -31,4 +31,4 @@ LIST FROM "" WHERE contains(divindade, this.file.link)
 > [!info] Em construção
 > Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
 
-Ver: [[Panteão]]
+Ver: [[00 Panteão]]

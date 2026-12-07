@@ -43,4 +43,4 @@ Os clãs guardam **a memória das distâncias**: sabem quantos dias se leva de q
 > Pergunte a um centauro a distância de algum lugar e ele responderá em dias e em estrelas. As duas respostas estarão certas.
 
 ## Fé
-Segue [[Lin-wu]]. Ver [[Panteão]].
+Segue [[Lin-wu]]. Ver [[00 Panteão]].

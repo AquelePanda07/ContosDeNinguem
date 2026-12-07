@@ -49,4 +49,4 @@ A [[Grande Armada]] marchou sobre as estradas deles. Há uma galeria em [[Biblio
 > Toda placa em Karn-Velum tem duas assinaturas: quem escreveu e quem conferiu. Nenhum anão confia na própria memória sozinho.
 
 ## Fé
-Segue [[Tanna-Toh]], o Conhecimento. O **calendário dos anões** é de [[Noxus]], o Tempo. Ver [[Panteão]].
+Segue [[Tanna-Toh]], o Conhecimento. O **calendário dos anões** é de [[Noxus]], o Tempo. Ver [[00 Panteão]].

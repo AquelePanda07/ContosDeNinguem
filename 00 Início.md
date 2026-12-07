@@ -38,7 +38,7 @@ tags:
 - **Criatura:** [[Ythrax, o Adormecido]]
 
 ## ✨ Divindades — o Panteão de Opertum
-- [[Panteão]] — arautos, Salão das Horas, Pacto do Véu, correntes
+- [[00 Panteão]] — arautos, Salão das Horas, Pacto do Véu, correntes
 - **Os Guardiões:** [[Noxus]] · [[Khalmyr]] · [[Tanna-Toh]] · [[Oceano]] · [[Lin-wu]]
 - **O Lar:** [[Marah]] · [[Deusa Criança|Lena]] · [[Azgher]] · [[Valkaria]] · [[Thayatis]]
 - **Os Livres:** [[Wynna]] · [[Nimb]] · [[Hyninn]] · [[Tenebra]]

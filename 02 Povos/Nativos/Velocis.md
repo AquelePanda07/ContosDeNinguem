@@ -45,4 +45,4 @@ Os clãs brigam entre si por território, e uma paz entre dois clãs Velocis val
 > Se um Velocis te segue há três dias, ele já decidiu o que fazer contigo. Se ainda estás vivo, decidiu a teu favor.
 
 ## Fé
-Segue [[Megalokk]]. Ver [[Panteão]].
+Segue [[Megalokk]]. Ver [[00 Panteão]].

@@ -10,8 +10,8 @@ aliases:
   - A Inocência
 tags:
   - divindade
-fonte: "O Céu que nos Trouxe, Livro VII e Conto; Decisão do Breno (25/11/2026); Panteão de Opertum"
-up: "[[Panteão]]"
+fonte: O Céu que nos Trouxe, Livro VII e Conto; Decisão do Breno (25/11/2026); Panteão de Opertum
+up: "[[00 Panteão]]"
 ---
 
 # Deusa Criança
@@ -42,7 +42,7 @@ Uma deusa tão nova que ainda não sabia do que era deusa gostava de olhar as es
 As canções dizem que foi o céu aberto dela que guiou o [[Véu de Aster]]: *as ilhas sempre foram dela; nós apenas viemos morar na casa.*
 
 ## No Panteão de Opertum
-Para os sábios, a Deusa Criança é **Lena**, a arauto da **Inocência**, uma das vinte vozes do [[Panteão]], na corrente do **Lar**. O povo das ilhas não faz essa distinção.
+Para os sábios, a Deusa Criança é **Lena**, a arauto da **Inocência**, uma das vinte vozes do [[00 Panteão]], na corrente do **Lar**. O povo das ilhas não faz essa distinção.
 - **Rival:** [[Vaurath]] — *ela perdoa as dívidas que ele cobra*; a [[Morte do Príncipe Elarion]] foi vista como um recado entre os dois.
 
 ## Quem segue (automático)

@@ -43,4 +43,4 @@ Lentos para falar e mais lentos ainda para esquecer. O [[Vale de Ithren]] é pas
 > O Vale de Ithren é pastagem deles há quase mil anos. Isto está gravado. Ninguém mais precisa brigar por ele.
 
 ## Fé
-Segue [[Thayatis]]. Ver [[Panteão]].
+Segue [[Thayatis]]. Ver [[00 Panteão]].

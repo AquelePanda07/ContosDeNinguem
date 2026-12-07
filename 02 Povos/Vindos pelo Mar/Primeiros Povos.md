@@ -20,4 +20,4 @@ Nome dado aos primeiros [[Humanos]] que chegaram (310 AR) e *aprenderam rápido 
 - Não confundir com os humanos da [[A Grande Primavera|Grande Primavera]], que fundaram as [[Cidades Livres]].
 
 ## Fé
-Segue [[Valkaria]]. Ver [[Panteão]].
+Segue [[Valkaria]]. Ver [[00 Panteão]].

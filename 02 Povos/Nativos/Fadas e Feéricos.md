@@ -49,4 +49,4 @@ Cobram favores com memória melhor que a dos anões. Quem lhes deve algo descobr
 > Nunca agradeça uma fada. Agradecer é admitir dívida. Diga apenas: "Vejo o que fizeste."
 
 ## Fé
-Segue [[Hyninn]]. Ver [[Panteão]].
+Segue [[Hyninn]]. Ver [[00 Panteão]].
