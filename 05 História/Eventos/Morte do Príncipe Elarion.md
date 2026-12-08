@@ -6,6 +6,10 @@ tags:
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Prefácio, Livros V, VI, VII"
 up: "[[Ilhas das Estrelas]]"
+fc-title: "Morte do Príncipe Elarion (c. 1160)"
+fc-date: "1160-1-1"
+fc-description: "Os portões da Cidade Alta se fecham."
+fc-color: "#b38be0"
 ---
 
 # Morte do Príncipe Elarion

@@ -7,6 +7,10 @@ tags:
   - personagem
 fonte: "Crônicas de Ferro, Livro II"
 up: "[[Casa Calam]]"
+fc-title: "Coroação de Dastan Calam"
+fc-date: "902-1-1"
+fc-description: "O primeiro Imperador de Ferro."
+fc-color: "#e2b35d"
 ---
 
 # Dastan Calam

@@ -6,6 +6,10 @@ tags:
   - ilhas-das-estrelas
 fonte: "Decisão do Breno (25/11/2026)"
 up: "[[Ilhas das Estrelas]]"
+fc-title: "A Vigília Noturna aniquila as Ilhas Rasas (c. 883)"
+fc-date: "883-1-1"
+fc-description: "Terceiro ano do reinado de Bri'kan (data aproximada)."
+fc-color: "#b38be0"
 ---
 
 # Faroleiros

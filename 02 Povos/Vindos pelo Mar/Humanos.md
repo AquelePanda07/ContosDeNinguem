@@ -7,6 +7,10 @@ tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folhas 10, 15; Crônicas de Ferro, Livros I, VIII; Sob a Macieira e sob a Espada"
 up: "[[Karn-Velum]]"
+fc-title: "Chegada dos Humanos"
+fc-date: "310-1-1"
+fc-description: "Pela costa noroeste."
+fc-color: "#7fa8d8"
 ---
 
 # Humanos

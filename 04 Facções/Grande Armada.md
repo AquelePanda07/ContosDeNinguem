@@ -7,6 +7,10 @@ tags:
   - invasores
 fonte: "Codex de Karn-Velum, Folhas 12, 14"
 up: "[[Karn-Velum]]"
+fc-title: "A Grande Armada desembarca"
+fc-date: "588-1-1"
+fc-description: "Primavera de 588 AR, costa oeste."
+fc-color: "#7fa8d8"
 ---
 
 # Grande Armada

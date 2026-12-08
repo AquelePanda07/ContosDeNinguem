@@ -7,6 +7,11 @@ fonte: "Codex de Karn-Velum, Folha 13"
 up: "[[Linha do Tempo]]"
 prev: "[[Era dos Registros]]"
 next: "[[Guerra das 100 Cinzas]]"
+fc-title: "Era dos Primeiros Povos"
+fc-date: "310-1-1"
+fc-end: "588-1-1"
+fc-description: "Humanos e elfos; as Oito Vozes."
+fc-color: "#7fa8d8"
 ---
 
 # Era dos Primeiros Povos

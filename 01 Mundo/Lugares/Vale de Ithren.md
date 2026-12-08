@@ -5,6 +5,10 @@ tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 6, 11, 13"
 up: "[[Karn-Velum]]"
+fc-title: "Disputa do Vale de Ithren"
+fc-date: "351-1-1"
+fc-description: "Dunna Ferrolho resolve a disputa; nasce o Conselho das Oito Vozes."
+fc-color: "#7fa8d8"
 ---
 
 # Vale de Ithren

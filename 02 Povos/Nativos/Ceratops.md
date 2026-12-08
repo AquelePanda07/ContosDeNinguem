@@ -7,6 +7,10 @@ tags:
   - povo/nativo
 fonte: "Codex de Karn-Velum, Folha 6; Crônicas de Ferro, Livros IV, VIII; Panteão de Opertum; Sob a Macieira e sob a Espada"
 up: "[[Karn-Velum]]"
+fc-title: "A Prancha IV é arrancada"
+fc-date: "1004-1-1"
+fc-description: "Um oficial de Calamesh leva a prancha dos Ceratops durante a requisição dos arquivos."
+fc-color: "#7fa8d8"
 ---
 
 # Ceratops

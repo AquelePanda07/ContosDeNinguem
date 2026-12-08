@@ -9,6 +9,11 @@ fonte: "Codex de Karn-Velum, Folhas 8, 10, 15; Crônicas de Ferro, Livro I"
 up: "[[Linha do Tempo]]"
 prev: "[[O Longo Silêncio]]"
 next: "[[Império de Ferro]]"
+fc-title: "A Grande Primavera"
+fc-date: "712-1-1"
+fc-end: "860-1-1"
+fc-description: "Os navios de além-mar vêm aos milhares."
+fc-color: "#7fa8d8"
 ---
 
 # A Grande Primavera

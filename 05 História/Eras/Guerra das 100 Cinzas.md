@@ -11,6 +11,11 @@ fonte: "Codex de Karn-Velum, Folhas 12, 14"
 up: "[[Linha do Tempo]]"
 prev: "[[Era dos Primeiros Povos]]"
 next: "[[O Longo Silêncio]]"
+fc-title: "Guerra das 100 Cinzas"
+fc-date: "588-1-1"
+fc-end: "600-1-1"
+fc-description: "A Grande Armada queima cem lugares."
+fc-color: "#7fa8d8"
 ---
 
 # Guerra das 100 Cinzas

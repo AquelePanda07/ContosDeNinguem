@@ -8,6 +8,11 @@ tags:
 fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI, Epílogo; Sob a Macieira e sob a Espada"
 up: "[[Linha do Tempo]]"
 prev: "[[Império de Ferro]]"
+fc-title: "Dias de Agora"
+fc-date: "1141-1-1"
+fc-end: "1167-1-1"
+fc-description: "Um continente sem dono."
+fc-color: "#7fa8d8"
 ---
 
 # Dias de Agora

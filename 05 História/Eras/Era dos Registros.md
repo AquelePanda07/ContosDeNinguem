@@ -6,6 +6,11 @@ tags:
 fonte: "Codex de Karn-Velum, Folha 13"
 up: "[[Linha do Tempo]]"
 next: "[[Era dos Primeiros Povos]]"
+fc-title: "Era dos Registros"
+fc-date: "0-1-1"
+fc-end: "310-1-1"
+fc-description: "Estradas de Pedra, Bibliotecas-Fortalezas e o Pacto da Sétima Voz."
+fc-color: "#7fa8d8"
 ---
 
 # Era dos Registros

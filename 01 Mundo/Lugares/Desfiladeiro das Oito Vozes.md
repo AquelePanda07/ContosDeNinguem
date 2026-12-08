@@ -6,6 +6,10 @@ tags:
 data: 600 AR
 fonte: "Codex de Karn-Velum, Folhas 6, 10, 14"
 up: "[[Karn-Velum]]"
+fc-title: "Batalha do Desfiladeiro das Oito Vozes"
+fc-date: "600-1-1"
+fc-description: "Todos os povos lutam juntos; a Armada quebra ao meio-dia."
+fc-color: "#7fa8d8"
 ---
 
 # Desfiladeiro das Oito Vozes

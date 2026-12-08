@@ -8,6 +8,10 @@ tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folha 11; Crônicas de Ferro, Livro V; Panteão de Opertum"
 up: "[[Karn-Velum]]"
+fc-title: "Chegada dos Elfos"
+fc-date: "340-1-1"
+fc-description: "Refugiados de um reino caído além-mar."
+fc-color: "#7fa8d8"
 ---
 
 # Elfos

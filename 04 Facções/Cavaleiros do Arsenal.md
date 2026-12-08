@@ -12,6 +12,10 @@ tags:
   - faccao
   - fe
 fonte: "Sob a Macieira e sob a Espada"
+fc-title: "Os Castros voltam a se reunir (c. 1151)"
+fc-date: "1151-1-1"
+fc-description: "Dez anos depois da queda."
+fc-color: "#d98859"
 ---
 
 # Cavaleiros do Arsenal

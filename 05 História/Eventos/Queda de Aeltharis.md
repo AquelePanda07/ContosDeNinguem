@@ -8,6 +8,10 @@ tags:
   - ilhas-das-estrelas
 fonte: "O Céu que nos Trouxe, Livros I, II"
 up: "[[Ilhas das Estrelas]]"
+fc-title: "O Véu de Aster cai nas Ilhas das Estrelas"
+fc-date: "880-1-1"
+fc-description: "Chegam os Elfos das Estrelas e os Elfos do Breu."
+fc-color: "#b38be0"
 ---
 
 # Queda de Aeltharis

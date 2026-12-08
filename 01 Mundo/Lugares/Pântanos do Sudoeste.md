@@ -7,6 +7,10 @@ tags:
   - lugar
 fonte: "Codex de Karn-Velum, Folhas 2, 5"
 up: "[[Karn-Velum]]"
+fc-title: "Incêndio de Lodo-Fundo"
+fc-date: "594-1-1"
+fc-description: "Perde-se a Prancha III."
+fc-color: "#7fa8d8"
 ---
 
 # Pântanos do Sudoeste

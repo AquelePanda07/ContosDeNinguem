@@ -6,6 +6,10 @@ tags:
   - fonte
 responsavel: Artur
 up: "[[00 Início]]"
+fc-title: "Dunrik compila o Codex de Karn-Velum"
+fc-date: "1167-1-1"
+fc-description: "O presente do Codex."
+fc-color: "#7fa8d8"
 ---
 
 # Codex de Karn-Velum

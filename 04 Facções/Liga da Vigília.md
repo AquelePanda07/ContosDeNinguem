@@ -5,6 +5,10 @@ tags:
   - faccao
 fonte: "Codex de Karn-Velum, Folha 15; Crônicas de Ferro, Livro II"
 up: "[[Império de Ferro]]"
+fc-title: "Criação da Liga da Vigília"
+fc-date: "860-1-1"
+fc-description: "Ozar Calam cria a Liga (segundo as Crônicas, com uma ameaça inventada)."
+fc-color: "#e2b35d"
 ---
 
 # Liga da Vigília

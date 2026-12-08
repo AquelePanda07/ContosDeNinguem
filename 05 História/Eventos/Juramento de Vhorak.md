@@ -7,6 +7,10 @@ tags:
   - evento
 fonte: "Codex de Karn-Velum, Folhas 12, 15, 19"
 up: "[[Guerra das 100 Cinzas]]"
+fc-title: "Juramento de Vhorak"
+fc-date: "600-1-1"
+fc-description: "\"Voltaremos quando esta terra esquecer o nosso nome.\""
+fc-color: "#7fa8d8"
 ---
 
 # Juramento de Vhorak

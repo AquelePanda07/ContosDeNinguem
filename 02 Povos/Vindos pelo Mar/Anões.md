@@ -7,6 +7,10 @@ tags:
   - povo/vindo-pelo-mar
 fonte: "Codex de Karn-Velum, Folha 9; Crônicas de Ferro, Livros III, VIII; Panteão de Opertum"
 up: "[[Karn-Velum]]"
+fc-title: "Chegada dos Anões"
+fc-date: "0-1-1"
+fc-description: "Três navios, liderados por Borgra Pedralume. Começa a contagem AR."
+fc-color: "#7fa8d8"
 ---
 
 # Anões

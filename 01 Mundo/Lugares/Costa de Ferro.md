@@ -6,6 +6,10 @@ tags:
   - regiao
 fonte: "Crônicas de Ferro, Livro I; Sob a Macieira e sob a Espada"
 up: "[[Karn-Velum]]"
+fc-title: "O êxodo chega a Karn-Velum (c. 700)"
+fc-date: "700-1-1"
+fc-description: "Os Peregrinos fundam Naramel e Calamesh (data aproximada)."
+fc-color: "#e2b35d"
 ---
 
 # Costa de Ferro

@@ -13,6 +13,11 @@ fonte: "Codex de Karn-Velum, Folhas 15, 16; Crônicas de Ferro; Panteão de Oper
 up: "[[Linha do Tempo]]"
 prev: "[[A Grande Primavera]]"
 next: "[[Dias de Agora]]"
+fc-title: "Império de Ferro"
+fc-date: "860-1-1"
+fc-end: "1141-1-1"
+fc-description: "Da Liga da Vigília à Noite das Forjas (datas do Codex; em disputa)."
+fc-color: "#e2b35d"
 ---
 
 # Império de Ferro

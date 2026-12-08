@@ -1,5 +1,15 @@
 {
   "dataFolder": "TTRPG/Time",
   "activeCalendarId": "calendario-de-noxus",
-  "dayViewDateFormat": "D-M-YYYY"
+  "dayViewDateFormat": "D-M-YYYY",
+  "frontmatterImport": {
+    "enabled": true,
+    "titleProperty": "fc-title",
+    "startDateProperty": "fc-date",
+    "endDateProperty": "fc-end",
+    "descriptionProperty": "fc-description",
+    "colorProperty": "fc-color",
+    "fallbackTitleToFilename": true,
+    "colorMappings": []
+  }
 }

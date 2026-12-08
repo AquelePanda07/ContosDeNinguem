@@ -5,6 +5,10 @@ tags:
   - evento
 fonte: "Codex de Karn-Velum, Folhas 16, 17; Crônicas de Ferro, Livro XI; Panteão de Opertum; Sob a Macieira e sob a Espada"
 up: "[[Império de Ferro]]"
+fc-title: "Noite das Forjas"
+fc-date: "1141-1-1"
+fc-description: "Calamesh cai; o Imperador morre soterrado (data do Codex)."
+fc-color: "#7fa8d8"
 ---
 
 # Noite das Forjas

@@ -7,6 +7,10 @@ up: "[[Cavaleiros do Arsenal]]"
 tags:
   - personagem
 fonte: "Sob a Macieira e sob a Espada"
+fc-title: "Edwin Gaspar eleito Alto Condestável (c. 1156)"
+fc-date: "1156-1-1"
+fc-description: "Nasce o Solar da Aurora."
+fc-color: "#d98859"
 ---
 
 # Edwin Gaspar
