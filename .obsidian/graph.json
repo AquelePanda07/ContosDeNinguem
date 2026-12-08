@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "path:\"01 Mundo\"",
@@ -25,7 +25,7 @@
       "query": "path:\"02 Povos\"",
       "color": {
         "a": 1,
-        "rgb": 14263361
+        "rgb": 6838848
       }
     },
     {
@@ -71,7 +71,7 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": true,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1.01875,
@@ -81,6 +81,6 @@
   "repelStrength": 8.7609756097561,
   "linkStrength": 0.950048780487805,
   "linkDistance": 102,
-  "scale": 0.5087618855792574,
+  "scale": 0.3628873693012108,
   "close": false
 }
