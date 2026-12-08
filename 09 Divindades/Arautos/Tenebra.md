@@ -8,15 +8,25 @@ tags:
   - arauto
 fonte: Panteão de Opertum
 up: "[[00 Panteão]]"
+dominios:
+  - Noite
+  - segredos
+  - estrelas
+simbolo: "Uma lanterna apagada"
 ---
 
 # Tenebra
-*arauto da Noite que vê*
+*Os olhos da noite — arauto da Noite que vê*
 
 | | |
 |---|---|
 | **Conceito** | A Noite que vê |
-| **Quem segue** | [[Elfos do Breu]] e vigias |
+| **Domínios** | Noite, segredos e estrelas |
+| **Quem era** | Acendedora de lampiões cega de uma vila sem nome |
+| **Aparência** | Olhos brancos, pele salpicada de luz e uma lanterna apagada |
+| **Símbolo** | Uma lanterna apagada |
+| **Seguidores** | Vigias, astrônomos, coveiros e ladrões |
+| **Em Karn-Velum** | As [[Ilhas das Estrelas]], os [[Elfos do Breu|elfos do Breu]] e a morte do príncipe Elarion |
 | **Corrente no Salão** | Os Livres |
 
 ## Laços e rivalidades
@@ -27,7 +37,5 @@ up: "[[00 Panteão]]"
 LIST FROM "" WHERE contains(divindade, this.file.link)
 ```
 
-> [!info] Em construção
-> Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
 
 Ver: [[00 Panteão]]

@@ -8,15 +8,26 @@ tags:
   - arauto
 fonte: Panteão de Opertum
 up: "[[00 Panteão]]"
+dominios:
+  - Esperança
+  - luz
+  - sol
+  - recomeços
+simbolo: "O sol nascendo no horizonte"
 ---
 
 # Azgher
-*arauto da Esperança (o Sol)*
+*A Esperança do Sol — arauto da Esperança (o Sol)*
 
 | | |
 |---|---|
-| **Conceito** | A Esperança (o Sol) |
-| **Quem segue** | Viajantes e agricultores |
+| **Conceito** | A Esperança |
+| **Domínios** | Esperança, luz, sol e recomeços |
+| **Quem era** | Um velho pastor que esperava o sol toda noite |
+| **Aparência** | Pele queimada de sol, olhos de quem não dorme e um sorriso teimoso |
+| **Símbolo** | O sol nascendo no horizonte |
+| **Seguidores** | Viajantes, agricultores e quem atravessa tempos difíceis |
+| **Em Karn-Velum** | O meio-dia do [[Desfiladeiro das Oito Vozes]]; o conselho duplo do [[Reino das Estrelas]] |
 | **Corrente no Salão** | O Lar |
 
 ## Laços e rivalidades
@@ -28,7 +39,5 @@ up: "[[00 Panteão]]"
 LIST FROM "" WHERE contains(divindade, this.file.link)
 ```
 
-> [!info] Em construção
-> Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
 
 Ver: [[00 Panteão]]

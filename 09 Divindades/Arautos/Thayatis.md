@@ -8,15 +8,25 @@ tags:
   - arauto
 fonte: Panteão de Opertum
 up: "[[00 Panteão]]"
+dominios:
+  - Determinação
+  - persistência
+  - esforço
+simbolo: "Um degrau de pedra"
 ---
 
 # Thayatis
-*arauto da Determinação*
+*O deus da determinação — arauto da Determinação*
 
 | | |
 |---|---|
 | **Conceito** | A Determinação |
-| **Quem segue** | [[Ceratops]] |
+| **Domínios** | Determinação, persistência e esforço |
+| **Quem era** | Carregador de pedras ao pé do Monte do Último Degrau |
+| **Aparência** | Ainda carrega nas costas a mesma pedra |
+| **Símbolo** | Um degrau de pedra |
+| **Seguidores** | Atletas, peregrinos, doentes, estudantes e trabalhadores |
+| **Em Karn-Velum** | Deus dos [[Ceratops]]; a linha de nove no [[Desfiladeiro das Oito Vozes]] |
 | **Corrente no Salão** | O Lar |
 
 ## Quem segue (automático)
@@ -24,7 +34,5 @@ up: "[[00 Panteão]]"
 LIST FROM "" WHERE contains(divindade, this.file.link)
 ```
 
-> [!info] Em construção
-> Resumo tirado do [[Panteão de Opertum]]. Detalhes do arauto (aparência, história, como foi escolhido) ainda não foram trazidos.
 
 Ver: [[00 Panteão]]
