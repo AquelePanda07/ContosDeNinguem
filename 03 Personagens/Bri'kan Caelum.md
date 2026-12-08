@@ -1,6 +1,7 @@
 ---
 tipo: personagem
-povo: "[[Elfos das Estrelas]] e [[Elfos do Breu]]"
+povo: "[[Elfos das Estrelas]]"
+"": "[[Elfos do Breu]]"
 titulo: Rei do Reino das Estrelas
 epoca: 880 AR – presente
 aliases:
@@ -8,7 +9,7 @@ aliases:
   - Bri'kan
 tags:
   - personagem
-fonte: "O Céu que nos Trouxe, Livros II, IV, V, VI"
+fonte: O Céu que nos Trouxe, Livros II, IV, V, VI
 up: "[[Reino das Estrelas]]"
 ---
 
