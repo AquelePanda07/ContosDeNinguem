@@ -1,1511 +1,171 @@
 {
-	"nodes": [
-		{
-			"id": "d3e7529843c002b1",
-			"type": "group",
-			"label": "9 · Trabalho do grupo",
-			"x": 7010,
-			"y": -30,
-			"width": 780,
-			"height": 1070,
-			"color": "1"
-		},
-		{
-			"id": "75ca53c6a39f06cc",
-			"type": "group",
-			"label": "8 · Os deuses ⚜️",
-			"x": 6130,
-			"y": -30,
-			"width": 780,
-			"height": 1700,
-			"color": "2"
-		},
-		{
-			"id": "d6252ecb2024cf5a",
-			"type": "group",
-			"label": "7 · As Ilhas das Estrelas 🌟",
-			"x": 5250,
-			"y": -30,
-			"width": 780,
-			"height": 950,
-			"color": "6"
-		},
-		{
-			"id": "fd65abd1b47ab76c",
-			"type": "group",
-			"label": "6 · Sob a Macieira e sob a Espada 🍎",
-			"x": 4370,
-			"y": -30,
-			"width": 780,
-			"height": 1490,
-			"color": "4"
-		},
-		{
-			"id": "6b9005de3d64d3c0",
-			"type": "group",
-			"label": "5 · Poderes e casas",
-			"x": 3490,
-			"y": -30,
-			"width": 780,
-			"height": 1410,
-			"color": "1"
-		},
-		{
-			"id": "71b277051d8e3141",
-			"type": "group",
-			"label": "4 · Os povos",
-			"x": 2610,
-			"y": -30,
-			"width": 780,
-			"height": 1090,
-			"color": "3"
-		},
-		{
-			"id": "3e7b4c1979eb29f8",
-			"type": "group",
-			"label": "3 · A história, era por era",
-			"x": 1730,
-			"y": -30,
-			"width": 780,
-			"height": 1240,
-			"color": "5"
-		},
-		{
-			"id": "67ca918c6da0b119",
-			"type": "group",
-			"label": "2 · Os livros do mundo",
-			"x": 850,
-			"y": -30,
-			"width": 780,
-			"height": 930,
-			"color": "2"
-		},
-		{
-			"id": "dfb301248929c8fd",
-			"type": "group",
-			"label": "1 · Comece aqui",
-			"x": -30,
-			"y": -30,
-			"width": 780,
-			"height": 1110,
-			"color": "4"
-		},
-		{
-			"id": "2f588d407a21322c",
-			"type": "text",
-			"text": "# 📖 Ordem de leitura de Karn-Velum\nSiga as etapas da **esquerda para a direita** e, dentro de cada uma, **de cima para baixo**.\nClique duas vezes num cartão para abrir a nota. Fontes: 📜 Codex · 📘 Crônicas · 🌟 Céu · 🍎 Macieira · ⚜️ Panteão.",
-			"x": 0,
-			"y": -330,
-			"width": 2600,
-			"height": 200,
-			"color": "6"
-		},
-		{
-			"id": "dd505a8b6d5d90be",
-			"type": "text",
-			"text": "### 1 · Comece aqui\nVisão geral do mundo, o mapa e as ilustrações.",
-			"x": 0,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "4"
-		},
-		{
-			"id": "eccae94ab9c9ec3c",
-			"type": "file",
-			"file": "00 Início.md",
-			"x": 0,
-			"y": 180,
-			"width": 720,
-			"height": 300
-		},
-		{
-			"id": "533421a244ff2750",
-			"type": "file",
-			"file": "01 Mundo/Karn-Velum.md",
-			"x": 0,
-			"y": 500,
-			"width": 720,
-			"height": 300
-		},
-		{
-			"id": "9cbc36222ef68991",
-			"type": "file",
-			"file": "11 Pranchas/Galeria das Pranchas.md",
-			"x": 0,
-			"y": 840,
-			"width": 720,
-			"height": 200
-		},
-		{
-			"id": "080a7ad6bfd52ab4",
-			"type": "text",
-			"text": "### 2 · Os livros do mundo\nAs cinco fontes do grupo, na ordem em que foram escritas. O PDF abre dentro de cada nota.",
-			"x": 880,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "2"
-		},
-		{
-			"id": "cf901537496f7979",
-			"type": "file",
-			"file": "07 Fontes/Codex de Karn-Velum.md",
-			"x": 880,
-			"y": 180,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "29538d1262494404",
-			"type": "file",
-			"file": "07 Fontes/Crônicas de Ferro.md",
-			"x": 880,
-			"y": 320,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "2dd00cfdefd75a87",
-			"type": "file",
-			"file": "07 Fontes/O Céu que nos Trouxe.md",
-			"x": 880,
-			"y": 460,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "3bdd0d0aeff68861",
-			"type": "file",
-			"file": "07 Fontes/Panteão de Opertum.md",
-			"x": 880,
-			"y": 600,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "f796787e87dd8764",
-			"type": "file",
-			"file": "07 Fontes/Sob a Macieira e sob a Espada.md",
-			"x": 880,
-			"y": 740,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "1118795a9d93f234",
-			"type": "text",
-			"text": "### 3 · A história, era por era\nA linha do tempo, o calendário e as sete eras em ordem.",
-			"x": 1760,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "5"
-		},
-		{
-			"id": "ff27a0f3e15dccc0",
-			"type": "file",
-			"file": "05 História/Linha do Tempo.md",
-			"x": 1760,
-			"y": 180,
-			"width": 720,
-			"height": 80
-		},
-		{
-			"id": "dde020b6e9dbd4d4",
-			"type": "file",
-			"file": "Linha do Tempo.canvas",
-			"x": 1760,
-			"y": 280,
-			"width": 720,
-			"height": 80
-		},
-		{
-			"id": "edb732b23348172a",
-			"type": "file",
-			"file": "05 História/Calendário de Noxus.md",
-			"x": 1760,
-			"y": 380,
-			"width": 720,
-			"height": 80
-		},
-		{
-			"id": "4c3ce348c0cfc650",
-			"type": "text",
-			"text": "**As eras**",
-			"x": 1760,
-			"y": 500,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "e32a4a70f821ed51",
-			"type": "file",
-			"file": "05 História/Eras/Era dos Registros.md",
-			"x": 1760,
-			"y": 560,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "e510ceee19d8390c",
-			"type": "file",
-			"file": "05 História/Eras/Era dos Primeiros Povos.md",
-			"x": 1760,
-			"y": 650,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "29be72f365c95128",
-			"type": "file",
-			"file": "05 História/Eras/Guerra das 100 Cinzas.md",
-			"x": 1760,
-			"y": 740,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "aa2f636e36bb30b5",
-			"type": "file",
-			"file": "05 História/Eras/O Longo Silêncio.md",
-			"x": 1760,
-			"y": 830,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "08a753c50baf0f05",
-			"type": "file",
-			"file": "05 História/Eras/A Grande Primavera.md",
-			"x": 1760,
-			"y": 920,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "4de4bfff6849c1ca",
-			"type": "file",
-			"file": "04 Facções/Império de Ferro.md",
-			"x": 1760,
-			"y": 1010,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "7a3603b6de87f9e6",
-			"type": "file",
-			"file": "05 História/Eras/Dias de Agora.md",
-			"x": 1760,
-			"y": 1100,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "e56fc463b9197d49",
-			"type": "text",
-			"text": "### 4 · Os povos\nPrimeiro os nativos, depois os que vieram pelo mar e os que vieram das estrelas.",
-			"x": 2640,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "3"
-		},
-		{
-			"id": "d7398a14aa541626",
-			"type": "text",
-			"text": "**🌿 Nativos**",
-			"x": 2640,
-			"y": 180,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "428984746b877e81",
-			"type": "file",
-			"file": "02 Povos/Nativos/Fadas e Feéricos.md",
-			"x": 2640,
-			"y": 240,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "841f6272a728bd0b",
-			"type": "file",
-			"file": "02 Povos/Nativos/Fungi.md",
-			"x": 3010,
-			"y": 240,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "966822fb572e0032",
-			"type": "file",
-			"file": "02 Povos/Nativos/Povos-Sapo.md",
-			"x": 2640,
-			"y": 320,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "409cd4c6c3a1ec34",
-			"type": "file",
-			"file": "02 Povos/Nativos/Ceratops.md",
-			"x": 3010,
-			"y": 320,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "631042c62b2fba12",
-			"type": "file",
-			"file": "02 Povos/Nativos/Velocis.md",
-			"x": 2640,
-			"y": 400,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "0f802df34578e896",
-			"type": "file",
-			"file": "02 Povos/Nativos/Centauros.md",
-			"x": 3010,
-			"y": 400,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "efe46ddd2dd8341f",
-			"type": "text",
-			"text": "**⛵ Vindos pelo mar**",
-			"x": 2640,
-			"y": 500,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "2b0d80307f869461",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Anões.md",
-			"x": 2640,
-			"y": 560,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "43a53f94c736aeb5",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Humanos.md",
-			"x": 3010,
-			"y": 560,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "1f658493942d8ac6",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Elfos.md",
-			"x": 2640,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "c454ecca6fc5a86f",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Hobgoblins.md",
-			"x": 3010,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "15f5ea5c59bd345f",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Qareen.md",
-			"x": 2640,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "58d5b098d92634c0",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Felis.md",
-			"x": 3010,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "ef048275dbd2a41b",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Peregrinos.md",
-			"x": 2640,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "ac231c5e118699a1",
-			"type": "file",
-			"file": "02 Povos/Vindos pelo Mar/Gnomos.md",
-			"x": 3010,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "91444baf80ad1813",
-			"type": "text",
-			"text": "**✨ Vindos das estrelas**",
-			"x": 2640,
-			"y": 900,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "4703dc935ab650c9",
-			"type": "file",
-			"file": "02 Povos/Vindos das Estrelas/Elfos das Estrelas.md",
-			"x": 2640,
-			"y": 960,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "d0ee6cc691e06517",
-			"type": "file",
-			"file": "02 Povos/Vindos das Estrelas/Elfos do Breu.md",
-			"x": 3010,
-			"y": 960,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "65a23ecc3c0bd2e6",
-			"type": "text",
-			"text": "### 5 · Poderes e casas\nQuem manda, quem mandou e quem quer mandar, do Conselho à queda do Império.",
-			"x": 3520,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "1"
-		},
-		{
-			"id": "2f70c33d5a379bdd",
-			"type": "text",
-			"text": "**Antes do Império**",
-			"x": 3520,
-			"y": 180,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "a28ae7e77c84554c",
-			"type": "file",
-			"file": "04 Facções/Conselho das Oito Vozes.md",
-			"x": 3520,
-			"y": 240,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "6bb62837e923d1f9",
-			"type": "file",
-			"file": "04 Facções/Grande Armada.md",
-			"x": 3520,
-			"y": 320,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "f625a578c07e081d",
-			"type": "file",
-			"file": "04 Facções/Liga da Vigília.md",
-			"x": 3520,
-			"y": 400,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "ddcde5d082be4199",
-			"type": "file",
-			"file": "04 Facções/Conclave de Ferro.md",
-			"x": 3520,
-			"y": 480,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "d21753a19afc2fb6",
-			"type": "text",
-			"text": "**As casas imperiais**",
-			"x": 3520,
-			"y": 580,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "b16fa36bf4bf4ee1",
-			"type": "file",
-			"file": "04 Facções/Casas Imperiais/Casa Calam.md",
-			"x": 3520,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "6635432705f0f30b",
-			"type": "file",
-			"file": "04 Facções/Casas Imperiais/Casa Octaviam.md",
-			"x": 3890,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "5eb284273e860cc9",
-			"type": "file",
-			"file": "04 Facções/Casas Imperiais/Casa Pluma.md",
-			"x": 3520,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "6fa2b310604e877e",
-			"type": "file",
-			"file": "04 Facções/Casas Imperiais/Casa Navarrel.md",
-			"x": 3890,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "576a858db12b7990",
-			"type": "file",
-			"file": "04 Facções/Coalizão Alash.md",
-			"x": 3520,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "58ab4d1c88402184",
-			"type": "file",
-			"file": "04 Facções/Casas Imperiais/Casa Alashamar.md",
-			"x": 3890,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "4c9ac0c5853c2e31",
-			"type": "text",
-			"text": "**Como o Império funcionava**",
-			"x": 3520,
-			"y": 900,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "c56c3aa5cfe2abb9",
-			"type": "file",
-			"file": "08 Instituições/Hierarquia Imperial.md",
-			"x": 3520,
-			"y": 960,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "93f51d5dab403d20",
-			"type": "file",
-			"file": "08 Instituições/Magia no Império.md",
-			"x": 3520,
-			"y": 1040,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "07097f3f5248453b",
-			"type": "file",
-			"file": "08 Instituições/Economia e Infraestrutura Imperial.md",
-			"x": 3520,
-			"y": 1120,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "3d57e1dd35e87121",
-			"type": "text",
-			"text": "**Depois da queda**",
-			"x": 3520,
-			"y": 1220,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "0f5a9acf0fd3d69b",
-			"type": "file",
-			"file": "04 Facções/Cidades Livres.md",
-			"x": 3520,
-			"y": 1280,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "18d823dcd9c06033",
-			"type": "file",
-			"file": "04 Facções/Herdeiros de Ferro.md",
-			"x": 3890,
-			"y": 1280,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "5f543a0ecbc42e77",
-			"type": "text",
-			"text": "### 6 · Sob a Macieira e sob a Espada 🍎\nA história do Gui: as Damas de Wynna, os Cavaleiros do Arsenal e o Solar da Aurora.",
-			"x": 4400,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "4"
-		},
-		{
-			"id": "ace6348803043b29",
-			"type": "text",
-			"text": "**As ordens**",
-			"x": 4400,
-			"y": 180,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "1434762708d35fc1",
-			"type": "file",
-			"file": "04 Facções/Damas de Wynna.md",
-			"x": 4400,
-			"y": 240,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "f3bb2c328cc7ba7b",
-			"type": "file",
-			"file": "04 Facções/Cavaleiros do Arsenal.md",
-			"x": 4770,
-			"y": 240,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "77602393e5039e9d",
-			"type": "text",
-			"text": "**O que aconteceu**",
-			"x": 4400,
-			"y": 340,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "89a3d60d27235c85",
-			"type": "file",
-			"file": "05 História/Eventos/Prova do Trigo.md",
-			"x": 4400,
-			"y": 400,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "c0fb8f966c290c61",
-			"type": "file",
-			"file": "05 História/Eventos/Batalha de Elaria.md",
-			"x": 4400,
-			"y": 480,
-			"width": 720,
-			"height": 60
-		},
-		{
-			"id": "31a3426a7dc5d4f9",
-			"type": "text",
-			"text": "**Gente**",
-			"x": 4400,
-			"y": 580,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "c1e16424afb93f89",
-			"type": "file",
-			"file": "03 Personagens/Amora Borboleta.md",
-			"x": 4400,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "5bcbd904a3262419",
-			"type": "file",
-			"file": "03 Personagens/Edwin Gaspar.md",
-			"x": 4770,
-			"y": 640,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "f8afc44277cc08b1",
-			"type": "file",
-			"file": "03 Personagens/Genevieve Serafim.md",
-			"x": 4400,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "9e78f4be4b6701d3",
-			"type": "file",
-			"file": "03 Personagens/Astoria Ashwhisper.md",
-			"x": 4770,
-			"y": 720,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "a3364349c4100770",
-			"type": "file",
-			"file": "03 Personagens/Lysara Vellacanto.md",
-			"x": 4400,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "472368a5f591c181",
-			"type": "file",
-			"file": "03 Personagens/Maelis Vellacanto.md",
-			"x": 4770,
-			"y": 800,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "c552f31b5780f782",
-			"type": "file",
-			"file": "03 Personagens/Edran Voss.md",
-			"x": 4400,
-			"y": 880,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "6960ab248e3ad26f",
-			"type": "file",
-			"file": "03 Personagens/Ssarum das Águas Baixas.md",
-			"x": 4770,
-			"y": 880,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "c2b83cd3b616632d",
-			"type": "text",
-			"text": "**Lugares**",
-			"x": 4400,
-			"y": 980,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "16248f7f42c0a849",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Solar da Aurora.md",
-			"x": 4400,
-			"y": 1040,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "1f4d6d940a946a53",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Elaria.md",
-			"x": 4770,
-			"y": 1040,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "25fcb4be4b90d3b4",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Zigurate de Jade.md",
-			"x": 4400,
-			"y": 1120,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "35abbf41d0fd03cd",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Zigurate do Fluxo.md",
-			"x": 4770,
-			"y": 1120,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "90dca85949ce1a5a",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Cidadela.md",
-			"x": 4400,
-			"y": 1200,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "e4e5aded6e09cfc8",
-			"type": "file",
-			"file": "01 Mundo/Lugares/Gatópolis.md",
-			"x": 4770,
-			"y": 1200,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "a6a987985a17eba7",
-			"type": "text",
-			"text": "**Relíquias**",
-			"x": 4400,
-			"y": 1300,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "f4caaaf1fbaea63d",
-			"type": "file",
-			"file": "12 Relíquias/Espada do Clamor.md",
-			"x": 4400,
-			"y": 1360,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "223e0586b4a06dfe",
-			"type": "file",
-			"file": "12 Relíquias/Grimório das Altíssimas.md",
-			"x": 4770,
-			"y": 1360,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "ce6ccc0fc5a61795",
-			"type": "text",
-			"text": "### 7 · As Ilhas das Estrelas 🌟\nO reino vizinho: de onde vieram, como vivem e o mistério do príncipe.",
-			"x": 5280,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "6"
-		},
-		{
-			"id": "773ac8ef73e556c0",
-			"type": "file",
-			"file": "01 Mundo/Ilhas das Estrelas/Ilhas das Estrelas.md",
-			"x": 5280,
-			"y": 180,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "a18c49b2197b5839",
-			"type": "file",
-			"file": "01 Mundo/Aeltharis.md",
-			"x": 5280,
-			"y": 270,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "e3805478de1cf984",
-			"type": "file",
-			"file": "05 História/Eventos/Queda de Aeltharis.md",
-			"x": 5280,
-			"y": 360,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "28fda30db5fddb02",
-			"type": "file",
-			"file": "01 Mundo/Ilhas das Estrelas/Véu de Aster.md",
-			"x": 5280,
-			"y": 450,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "57ada49e482b83dc",
-			"type": "file",
-			"file": "04 Facções/Reino das Estrelas.md",
-			"x": 5280,
-			"y": 540,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "efd642f16bdbb02b",
-			"type": "file",
-			"file": "03 Personagens/Bri'kan Caelum.md",
-			"x": 5280,
-			"y": 630,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "fa75d913bda01a66",
-			"type": "file",
-			"file": "04 Facções/Faroleiros.md",
-			"x": 5280,
-			"y": 720,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "6bff8d80bd9be62b",
-			"type": "file",
-			"file": "05 História/Eventos/Morte do Príncipe Elarion.md",
-			"x": 5280,
-			"y": 810,
-			"width": 720,
-			"height": 70
-		},
-		{
-			"id": "e3da82a1ea82dbea",
-			"type": "text",
-			"text": "### 8 · Os deuses ⚜️\nO Panteão de Opertum. Leia o Panteão primeiro; depois os arautos, corrente por corrente, em qualquer ordem.",
-			"x": 6160,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "2"
-		},
-		{
-			"id": "e35fe18c32293c8d",
-			"type": "file",
-			"file": "09 Divindades/00 Panteão.md",
-			"x": 6160,
-			"y": 180,
-			"width": 720,
-			"height": 120
-		},
-		{
-			"id": "4b2fd4b513f203f5",
-			"type": "file",
-			"file": "09 Divindades/Deusa Criança.md",
-			"x": 6160,
-			"y": 340,
-			"width": 350,
-			"height": 90
-		},
-		{
-			"id": "96ac36c15228d99a",
-			"type": "file",
-			"file": "09 Divindades/Vaurath.md",
-			"x": 6530,
-			"y": 340,
-			"width": 350,
-			"height": 90
-		},
-		{
-			"id": "204943dbdacd9a9f",
-			"type": "text",
-			"text": "**🛡️ Os Guardiões**",
-			"x": 6160,
-			"y": 470,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "2e226c8b1fee0ec7",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Noxus.md",
-			"x": 6160,
-			"y": 530,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "af475c0858e329f3",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Khalmyr.md",
-			"x": 6530,
-			"y": 530,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "dd3f7de3d21c7a3c",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Tanna-Toh.md",
-			"x": 6160,
-			"y": 610,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "7082a713f2f9fe45",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Oceano.md",
-			"x": 6530,
-			"y": 610,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "9ce7822cdb340235",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Lin-wu.md",
-			"x": 6160,
-			"y": 690,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "249784ceef7f7c68",
-			"type": "text",
-			"text": "**🏠 O Lar (+ Lena, a Deusa Criança)**",
-			"x": 6160,
-			"y": 790,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "89cb96e107e752c7",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Marah.md",
-			"x": 6160,
-			"y": 850,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "8375f53d8861c408",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Azgher.md",
-			"x": 6530,
-			"y": 850,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "f5d6c050d31fa7b5",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Valkaria.md",
-			"x": 6160,
-			"y": 930,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "f541c5c132a7318a",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Thayatis.md",
-			"x": 6530,
-			"y": 930,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "8bcdf31b815e1b5d",
-			"type": "text",
-			"text": "**🎲 Os Livres**",
-			"x": 6160,
-			"y": 1030,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "ca4426bee2cda826",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Wynna.md",
-			"x": 6160,
-			"y": 1090,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "6ab40723cc2c2177",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Nimb.md",
-			"x": 6530,
-			"y": 1090,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "929c4209ff7a2db0",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Hyninn.md",
-			"x": 6160,
-			"y": 1170,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "0526cfab6cd02814",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Tenebra.md",
-			"x": 6530,
-			"y": 1170,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "d455bcd7c173c4e2",
-			"type": "text",
-			"text": "**🔥 Os Famintos**",
-			"x": 6160,
-			"y": 1270,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "8311434f9b503f83",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Arsenal.md",
-			"x": 6160,
-			"y": 1330,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "b887853cefa6d5bd",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Kallyadranoch.md",
-			"x": 6530,
-			"y": 1330,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "89ddf5a4e2293748",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Sszzaas.md",
-			"x": 6160,
-			"y": 1410,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "1557ffbbc8714691",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Megalokk.md",
-			"x": 6530,
-			"y": 1410,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "67294bb4a72fbf72",
-			"type": "text",
-			"text": "**⚖️ Sem corrente**",
-			"x": 6160,
-			"y": 1510,
-			"width": 720,
-			"height": 50
-		},
-		{
-			"id": "b8c6303c8d444a87",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Allihana.md",
-			"x": 6160,
-			"y": 1570,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "a5be4a09d03d0887",
-			"type": "file",
-			"file": "09 Divindades/Arautos/Thwor.md",
-			"x": 6530,
-			"y": 1570,
-			"width": 350,
-			"height": 60
-		},
-		{
-			"id": "065aba7c11b81c25",
-			"type": "text",
-			"text": "### 9 · Trabalho do grupo\nO que falta decidir e o que ainda está em aberto. Para ler juntos.",
-			"x": 7040,
-			"y": 0,
-			"width": 720,
-			"height": 150,
-			"color": "1"
-		},
-		{
-			"id": "2064c8a82bb58974",
-			"type": "file",
-			"file": "Conflitos entre Fontes.md",
-			"x": 7040,
-			"y": 180,
-			"width": 720,
-			"height": 260
-		},
-		{
-			"id": "045cf919b1b23593",
-			"type": "file",
-			"file": "Pontas Soltas.md",
-			"x": 7040,
-			"y": 460,
-			"width": 720,
-			"height": 260
-		},
-		{
-			"id": "10ef001bd4a02e7b",
-			"type": "file",
-			"file": "10 Painéis/Painel do Mundo.md",
-			"x": 7040,
-			"y": 740,
-			"width": 720,
-			"height": 260
-		},
-		{
-			"id": "c8a5315847919063",
-			"type": "text",
-			"text": "### 🔎 Para consultar quando precisar\nLugares, personagens e bestiário não precisam ser lidos em ordem: abra pelo [[00 Início]] ou pelos links dentro das notas.",
-			"x": 0,
-			"y": 1300,
-			"width": 720,
-			"height": 160,
-			"color": "4"
-		}
+	"nodes":[
+		{"id":"d3e7529843c002b1","type":"group","label":"9 · Trabalho do grupo","x":7010,"y":-30,"width":780,"height":1070,"color":"1"},
+		{"id":"75ca53c6a39f06cc","type":"group","label":"8 · Os deuses ⚜️","x":6130,"y":-30,"width":780,"height":1700,"color":"2"},
+		{"id":"d6252ecb2024cf5a","type":"group","label":"7 · As Ilhas das Estrelas 🌟","x":5250,"y":-30,"width":780,"height":950,"color":"6"},
+		{"id":"fd65abd1b47ab76c","type":"group","label":"6 · Sob a Macieira e sob a Espada 🍎","x":4370,"y":-30,"width":780,"height":1490,"color":"4"},
+		{"id":"6b9005de3d64d3c0","type":"group","label":"5 · Poderes e casas","x":3490,"y":-30,"width":780,"height":1410,"color":"1"},
+		{"id":"71b277051d8e3141","type":"group","label":"4 · Os povos","x":2610,"y":-30,"width":780,"height":1090,"color":"3"},
+		{"id":"3e7b4c1979eb29f8","type":"group","label":"3 · A história, era por era","x":1730,"y":-30,"width":780,"height":1240,"color":"5"},
+		{"id":"67ca918c6da0b119","type":"group","label":"2 · Os livros do mundo","x":850,"y":-30,"width":780,"height":930,"color":"2"},
+		{"id":"dfb301248929c8fd","type":"group","label":"1 · Comece aqui","x":-30,"y":-30,"width":780,"height":1110,"color":"4"},
+		{"id":"2f588d407a21322c","type":"text","text":"# 📖 Ordem de leitura de Karn-Velum\nSiga as etapas da **esquerda para a direita** e, dentro de cada uma, **de cima para baixo**.\nClique duas vezes num cartão para abrir a nota. Fontes: 📜 Codex · 📘 Crônicas · 🌟 Céu · 🍎 Macieira · ⚜️ Panteão.","x":0,"y":-330,"width":2600,"height":200,"color":"6"},
+		{"id":"dd505a8b6d5d90be","type":"text","text":"### 1 · Comece aqui\nVisão geral do mundo, o mapa e as ilustrações.","x":0,"y":0,"width":720,"height":150,"color":"4"},
+		{"id":"eccae94ab9c9ec3c","type":"file","file":"00 Início.md","x":0,"y":180,"width":720,"height":300},
+		{"id":"533421a244ff2750","type":"file","file":"01 Mundo/Karn-Velum.md","x":0,"y":500,"width":720,"height":300},
+		{"id":"9cbc36222ef68991","type":"file","file":"11 Pranchas/Galeria das Pranchas.md","x":0,"y":840,"width":720,"height":200},
+		{"id":"080a7ad6bfd52ab4","type":"text","text":"### 2 · Os livros do mundo\nAs cinco fontes do grupo, na ordem em que foram escritas. O PDF abre dentro de cada nota.","x":880,"y":0,"width":720,"height":150,"color":"2"},
+		{"id":"cf901537496f7979","type":"file","file":"07 Fontes/Codex de Karn-Velum.md","x":880,"y":180,"width":720,"height":120},
+		{"id":"29538d1262494404","type":"file","file":"07 Fontes/Crônicas de Ferro.md","x":880,"y":320,"width":720,"height":120},
+		{"id":"2dd00cfdefd75a87","type":"file","file":"07 Fontes/O Céu que nos Trouxe.md","x":880,"y":460,"width":720,"height":120},
+		{"id":"3bdd0d0aeff68861","type":"file","file":"07 Fontes/Panteão de Opertum.md","x":880,"y":600,"width":720,"height":120},
+		{"id":"f796787e87dd8764","type":"file","file":"07 Fontes/Sob a Macieira e sob a Espada.md","x":880,"y":740,"width":720,"height":120},
+		{"id":"1118795a9d93f234","type":"text","text":"### 3 · A história, era por era\nA linha do tempo, o calendário e as sete eras em ordem.","x":1760,"y":0,"width":720,"height":150,"color":"5"},
+		{"id":"ff27a0f3e15dccc0","type":"file","file":"05 História/Linha do Tempo.md","x":1760,"y":180,"width":720,"height":80},
+		{"id":"dde020b6e9dbd4d4","type":"file","file":"Linha do Tempo.canvas","x":1760,"y":280,"width":720,"height":80},
+		{"id":"edb732b23348172a","type":"file","file":"05 História/Calendário de Noxus.md","x":1760,"y":380,"width":720,"height":80},
+		{"id":"4c3ce348c0cfc650","type":"text","text":"**As eras**","x":1760,"y":500,"width":720,"height":50},
+		{"id":"e32a4a70f821ed51","type":"file","file":"05 História/Eras/Era dos Registros.md","x":1760,"y":560,"width":720,"height":70},
+		{"id":"e510ceee19d8390c","type":"file","file":"05 História/Eras/Era dos Primeiros Povos.md","x":1760,"y":650,"width":720,"height":70},
+		{"id":"29be72f365c95128","type":"file","file":"05 História/Eras/Guerra das 100 Cinzas.md","x":1760,"y":740,"width":720,"height":70},
+		{"id":"aa2f636e36bb30b5","type":"file","file":"05 História/Eras/O Longo Silêncio.md","x":1760,"y":830,"width":720,"height":70},
+		{"id":"08a753c50baf0f05","type":"file","file":"05 História/Eras/A Grande Primavera.md","x":1760,"y":920,"width":720,"height":70},
+		{"id":"4de4bfff6849c1ca","type":"file","file":"04 Facções/Império de Ferro.md","x":1760,"y":1010,"width":720,"height":70},
+		{"id":"7a3603b6de87f9e6","type":"file","file":"05 História/Eras/Dias de Agora.md","x":1760,"y":1100,"width":720,"height":70},
+		{"id":"e56fc463b9197d49","type":"text","text":"### 4 · Os povos\nPrimeiro os nativos, depois os que vieram pelo mar e os que vieram das estrelas.","x":2640,"y":0,"width":720,"height":150,"color":"3"},
+		{"id":"d7398a14aa541626","type":"text","text":"**🌿 Nativos**","x":2640,"y":180,"width":720,"height":50},
+		{"id":"428984746b877e81","type":"file","file":"02 Povos/Nativos/Fadas e Feéricos.md","x":2640,"y":240,"width":350,"height":60},
+		{"id":"841f6272a728bd0b","type":"file","file":"02 Povos/Nativos/Fungi.md","x":3010,"y":240,"width":350,"height":60},
+		{"id":"966822fb572e0032","type":"file","file":"02 Povos/Nativos/Povos-Sapo.md","x":2640,"y":320,"width":350,"height":60},
+		{"id":"409cd4c6c3a1ec34","type":"file","file":"02 Povos/Nativos/Ceratops.md","x":3010,"y":320,"width":350,"height":60},
+		{"id":"631042c62b2fba12","type":"file","file":"02 Povos/Nativos/Velocis.md","x":2640,"y":400,"width":350,"height":60},
+		{"id":"0f802df34578e896","type":"file","file":"02 Povos/Nativos/Centauros.md","x":3010,"y":400,"width":350,"height":60},
+		{"id":"efe46ddd2dd8341f","type":"text","text":"**⛵ Vindos pelo mar**","x":2640,"y":500,"width":720,"height":50},
+		{"id":"2b0d80307f869461","type":"file","file":"02 Povos/Vindos pelo Mar/Anões.md","x":2640,"y":560,"width":350,"height":60},
+		{"id":"43a53f94c736aeb5","type":"file","file":"02 Povos/Vindos pelo Mar/Humanos.md","x":3010,"y":560,"width":350,"height":60},
+		{"id":"1f658493942d8ac6","type":"file","file":"02 Povos/Vindos pelo Mar/Elfos.md","x":2640,"y":640,"width":350,"height":60},
+		{"id":"c454ecca6fc5a86f","type":"file","file":"02 Povos/Vindos pelo Mar/Hobgoblins.md","x":3010,"y":640,"width":350,"height":60},
+		{"id":"15f5ea5c59bd345f","type":"file","file":"02 Povos/Vindos pelo Mar/Qareen.md","x":2640,"y":720,"width":350,"height":60},
+		{"id":"58d5b098d92634c0","type":"file","file":"02 Povos/Vindos pelo Mar/Felis.md","x":3010,"y":720,"width":350,"height":60},
+		{"id":"ef048275dbd2a41b","type":"file","file":"02 Povos/Vindos pelo Mar/Peregrinos.md","x":2640,"y":800,"width":350,"height":60},
+		{"id":"ac231c5e118699a1","type":"file","file":"02 Povos/Vindos pelo Mar/Gnomos.md","x":3010,"y":800,"width":350,"height":60},
+		{"id":"91444baf80ad1813","type":"text","text":"**✨ Vindos das estrelas**","x":2640,"y":900,"width":720,"height":50},
+		{"id":"4703dc935ab650c9","type":"file","file":"02 Povos/Vindos das Estrelas/Elfos das Estrelas.md","x":2640,"y":960,"width":350,"height":60},
+		{"id":"d0ee6cc691e06517","type":"file","file":"02 Povos/Vindos das Estrelas/Elfos do Breu.md","x":3010,"y":960,"width":350,"height":60},
+		{"id":"65a23ecc3c0bd2e6","type":"text","text":"### 5 · Poderes e casas\nQuem manda, quem mandou e quem quer mandar, do Conselho à queda do Império.","x":3520,"y":0,"width":720,"height":150,"color":"1"},
+		{"id":"2f70c33d5a379bdd","type":"text","text":"**Antes do Império**","x":3520,"y":180,"width":720,"height":50},
+		{"id":"a28ae7e77c84554c","type":"file","file":"04 Facções/Conselho das Oito Vozes.md","x":3520,"y":240,"width":720,"height":60},
+		{"id":"6bb62837e923d1f9","type":"file","file":"04 Facções/Grande Armada.md","x":3520,"y":320,"width":720,"height":60},
+		{"id":"f625a578c07e081d","type":"file","file":"04 Facções/Liga da Vigília.md","x":3520,"y":400,"width":720,"height":60},
+		{"id":"ddcde5d082be4199","type":"file","file":"04 Facções/Conclave de Ferro.md","x":3520,"y":480,"width":720,"height":60},
+		{"id":"d21753a19afc2fb6","type":"text","text":"**As casas imperiais**","x":3520,"y":580,"width":720,"height":50},
+		{"id":"b16fa36bf4bf4ee1","type":"file","file":"04 Facções/Casas Imperiais/Casa Calam.md","x":3520,"y":640,"width":350,"height":60},
+		{"id":"6635432705f0f30b","type":"file","file":"04 Facções/Casas Imperiais/Casa Octaviam.md","x":3890,"y":640,"width":350,"height":60},
+		{"id":"5eb284273e860cc9","type":"file","file":"04 Facções/Casas Imperiais/Casa Pluma.md","x":3520,"y":720,"width":350,"height":60},
+		{"id":"6fa2b310604e877e","type":"file","file":"04 Facções/Casas Imperiais/Casa Navarrel.md","x":3890,"y":720,"width":350,"height":60},
+		{"id":"576a858db12b7990","type":"file","file":"04 Facções/Coalizão Alash.md","x":3520,"y":800,"width":350,"height":60},
+		{"id":"58ab4d1c88402184","type":"file","file":"04 Facções/Casas Imperiais/Casa Alashamar.md","x":3890,"y":800,"width":350,"height":60},
+		{"id":"4c9ac0c5853c2e31","type":"text","text":"**Como o Império funcionava**","x":3520,"y":900,"width":720,"height":50},
+		{"id":"c56c3aa5cfe2abb9","type":"file","file":"08 Instituições/Hierarquia Imperial.md","x":3520,"y":960,"width":720,"height":60},
+		{"id":"93f51d5dab403d20","type":"file","file":"08 Instituições/Magia no Império.md","x":3520,"y":1040,"width":720,"height":60},
+		{"id":"07097f3f5248453b","type":"file","file":"08 Instituições/Economia e Infraestrutura Imperial.md","x":3520,"y":1120,"width":720,"height":60},
+		{"id":"3d57e1dd35e87121","type":"text","text":"**Depois da queda**","x":3520,"y":1220,"width":720,"height":50},
+		{"id":"0f5a9acf0fd3d69b","type":"file","file":"04 Facções/Cidades Livres.md","x":3520,"y":1280,"width":350,"height":60},
+		{"id":"18d823dcd9c06033","type":"file","file":"04 Facções/Herdeiros de Ferro.md","x":3890,"y":1280,"width":350,"height":60},
+		{"id":"5f543a0ecbc42e77","type":"text","text":"### 6 · Sob a Macieira e sob a Espada 🍎\nA história do Gui: as Damas de Wynna, os Cavaleiros do Arsenal e o Solar da Aurora.","x":4400,"y":0,"width":720,"height":150,"color":"4"},
+		{"id":"ace6348803043b29","type":"text","text":"**As ordens**","x":4400,"y":180,"width":720,"height":50},
+		{"id":"1434762708d35fc1","type":"file","file":"04 Facções/Damas de Wynna.md","x":4400,"y":240,"width":350,"height":60},
+		{"id":"f3bb2c328cc7ba7b","type":"file","file":"04 Facções/Cavaleiros do Arsenal.md","x":4770,"y":240,"width":350,"height":60},
+		{"id":"77602393e5039e9d","type":"text","text":"**O que aconteceu**","x":4400,"y":340,"width":720,"height":50},
+		{"id":"89a3d60d27235c85","type":"file","file":"05 História/Eventos/Prova do Trigo.md","x":4400,"y":400,"width":720,"height":60},
+		{"id":"c0fb8f966c290c61","type":"file","file":"05 História/Eventos/Batalha de Elaria.md","x":4400,"y":480,"width":720,"height":60},
+		{"id":"31a3426a7dc5d4f9","type":"text","text":"**Gente**","x":4400,"y":580,"width":720,"height":50},
+		{"id":"c1e16424afb93f89","type":"file","file":"03 Personagens/Amora Borboleta.md","x":4400,"y":640,"width":350,"height":60},
+		{"id":"5bcbd904a3262419","type":"file","file":"03 Personagens/Edwin Gaspar.md","x":4770,"y":640,"width":350,"height":60},
+		{"id":"f8afc44277cc08b1","type":"file","file":"03 Personagens/Genevieve Serafim.md","x":4400,"y":720,"width":350,"height":60},
+		{"id":"9e78f4be4b6701d3","type":"file","file":"03 Personagens/Astoria Ashwhisper.md","x":4770,"y":720,"width":350,"height":60},
+		{"id":"a3364349c4100770","type":"file","file":"03 Personagens/Lysara Vellacanto.md","x":4400,"y":800,"width":350,"height":60},
+		{"id":"472368a5f591c181","type":"file","file":"03 Personagens/Maelis Vellacanto.md","x":4770,"y":800,"width":350,"height":60},
+		{"id":"c552f31b5780f782","type":"file","file":"03 Personagens/Edran Voss.md","x":4400,"y":880,"width":350,"height":60},
+		{"id":"6960ab248e3ad26f","type":"file","file":"03 Personagens/Ssarum das Águas Baixas.md","x":4770,"y":880,"width":350,"height":60},
+		{"id":"c2b83cd3b616632d","type":"text","text":"**Lugares**","x":4400,"y":980,"width":720,"height":50},
+		{"id":"16248f7f42c0a849","type":"file","file":"01 Mundo/Lugares/Solar da Aurora.md","x":4400,"y":1040,"width":350,"height":60},
+		{"id":"1f4d6d940a946a53","type":"file","file":"01 Mundo/Lugares/Elaria.md","x":4770,"y":1040,"width":350,"height":60},
+		{"id":"25fcb4be4b90d3b4","type":"file","file":"01 Mundo/Lugares/Zigurate de Jade.md","x":4400,"y":1120,"width":350,"height":60},
+		{"id":"35abbf41d0fd03cd","type":"file","file":"01 Mundo/Lugares/Zigurate do Fluxo.md","x":4770,"y":1120,"width":350,"height":60},
+		{"id":"90dca85949ce1a5a","type":"file","file":"01 Mundo/Lugares/Cidadela.md","x":4400,"y":1200,"width":350,"height":60},
+		{"id":"e4e5aded6e09cfc8","type":"file","file":"01 Mundo/Lugares/Gatópolis.md","x":4770,"y":1200,"width":350,"height":60},
+		{"id":"a6a987985a17eba7","type":"text","text":"**Relíquias**","x":4400,"y":1300,"width":720,"height":50},
+		{"id":"f4caaaf1fbaea63d","type":"file","file":"12 Relíquias/Espada do Clamor.md","x":4400,"y":1360,"width":350,"height":60},
+		{"id":"223e0586b4a06dfe","type":"file","file":"12 Relíquias/Grimório das Altíssimas.md","x":4770,"y":1360,"width":350,"height":60},
+		{"id":"ce6ccc0fc5a61795","type":"text","text":"### 7 · As Ilhas das Estrelas 🌟\nO reino vizinho: de onde vieram, como vivem e o mistério do príncipe.","x":5280,"y":0,"width":720,"height":150,"color":"6"},
+		{"id":"773ac8ef73e556c0","type":"file","file":"01 Mundo/Ilhas das Estrelas/Ilhas das Estrelas.md","x":5280,"y":180,"width":720,"height":70},
+		{"id":"a18c49b2197b5839","type":"file","file":"01 Mundo/Aeltharis.md","x":5280,"y":270,"width":720,"height":70},
+		{"id":"e3805478de1cf984","type":"file","file":"05 História/Eventos/Queda de Aeltharis.md","x":5280,"y":360,"width":720,"height":70},
+		{"id":"28fda30db5fddb02","type":"file","file":"01 Mundo/Ilhas das Estrelas/Véu de Aster.md","x":5280,"y":450,"width":720,"height":70},
+		{"id":"57ada49e482b83dc","type":"file","file":"04 Facções/Reino das Estrelas.md","x":5280,"y":540,"width":720,"height":70},
+		{"id":"efd642f16bdbb02b","type":"file","file":"03 Personagens/Bri'kan Caelum.md","x":5280,"y":630,"width":720,"height":70},
+		{"id":"fa75d913bda01a66","type":"file","file":"04 Facções/Faroleiros.md","x":5280,"y":720,"width":720,"height":70},
+		{"id":"6bff8d80bd9be62b","type":"file","file":"05 História/Eventos/Morte do Príncipe Elarion.md","x":5280,"y":810,"width":720,"height":70},
+		{"id":"e3da82a1ea82dbea","type":"text","text":"### 8 · Os deuses ⚜️\nO Panteão de Opertum. Leia o Panteão primeiro; depois os arautos, corrente por corrente, em qualquer ordem.","x":6160,"y":0,"width":720,"height":150,"color":"2"},
+		{"id":"e35fe18c32293c8d","type":"file","file":"09 Divindades/00 Panteão.md","x":6160,"y":180,"width":720,"height":120},
+		{"id":"4b2fd4b513f203f5","type":"file","file":"09 Divindades/Deusa Criança.md","x":6160,"y":340,"width":350,"height":90},
+		{"id":"96ac36c15228d99a","type":"file","file":"09 Divindades/Vaurath.md","x":6530,"y":340,"width":350,"height":90},
+		{"id":"204943dbdacd9a9f","type":"text","text":"**🛡️ Os Guardiões**","x":6160,"y":470,"width":720,"height":50},
+		{"id":"2e226c8b1fee0ec7","type":"file","file":"09 Divindades/Arautos/Noxus.md","x":6160,"y":530,"width":350,"height":60},
+		{"id":"af475c0858e329f3","type":"file","file":"09 Divindades/Arautos/Khalmyr.md","x":6530,"y":530,"width":350,"height":60},
+		{"id":"dd3f7de3d21c7a3c","type":"file","file":"09 Divindades/Arautos/Tanna-Toh.md","x":6160,"y":610,"width":350,"height":60},
+		{"id":"7082a713f2f9fe45","type":"file","file":"09 Divindades/Arautos/Oceano.md","x":6530,"y":610,"width":350,"height":60},
+		{"id":"9ce7822cdb340235","type":"file","file":"09 Divindades/Arautos/Lin-wu.md","x":6160,"y":690,"width":350,"height":60},
+		{"id":"249784ceef7f7c68","type":"text","text":"**🏠 O Lar (+ Lena, a Deusa Criança)**","x":6160,"y":790,"width":720,"height":50},
+		{"id":"89cb96e107e752c7","type":"file","file":"09 Divindades/Arautos/Marah.md","x":6160,"y":850,"width":350,"height":60},
+		{"id":"8375f53d8861c408","type":"file","file":"09 Divindades/Arautos/Azgher.md","x":6530,"y":850,"width":350,"height":60},
+		{"id":"f5d6c050d31fa7b5","type":"file","file":"09 Divindades/Arautos/Valkaria.md","x":6160,"y":930,"width":350,"height":60},
+		{"id":"f541c5c132a7318a","type":"file","file":"09 Divindades/Arautos/Thayatis.md","x":6530,"y":930,"width":350,"height":60},
+		{"id":"8bcdf31b815e1b5d","type":"text","text":"**🎲 Os Livres**","x":6160,"y":1030,"width":720,"height":50},
+		{"id":"ca4426bee2cda826","type":"file","file":"09 Divindades/Arautos/Wynna.md","x":6160,"y":1090,"width":350,"height":60},
+		{"id":"6ab40723cc2c2177","type":"file","file":"09 Divindades/Arautos/Nimb.md","x":6530,"y":1090,"width":350,"height":60},
+		{"id":"929c4209ff7a2db0","type":"file","file":"09 Divindades/Arautos/Hyninn.md","x":6160,"y":1170,"width":350,"height":60},
+		{"id":"0526cfab6cd02814","type":"file","file":"09 Divindades/Arautos/Tenebra.md","x":6530,"y":1170,"width":350,"height":60},
+		{"id":"d455bcd7c173c4e2","type":"text","text":"**🔥 Os Famintos**","x":6160,"y":1270,"width":720,"height":50},
+		{"id":"8311434f9b503f83","type":"file","file":"09 Divindades/Arautos/Arsenal.md","x":6160,"y":1330,"width":350,"height":60},
+		{"id":"b887853cefa6d5bd","type":"file","file":"09 Divindades/Arautos/Kallyadranoch.md","x":6530,"y":1330,"width":350,"height":60},
+		{"id":"89ddf5a4e2293748","type":"file","file":"09 Divindades/Arautos/Sszzaas.md","x":6160,"y":1410,"width":350,"height":60},
+		{"id":"1557ffbbc8714691","type":"file","file":"09 Divindades/Arautos/Megalokk.md","x":6530,"y":1410,"width":350,"height":60},
+		{"id":"67294bb4a72fbf72","type":"text","text":"**⚖️ Sem corrente**","x":6160,"y":1510,"width":720,"height":50},
+		{"id":"b8c6303c8d444a87","type":"file","file":"09 Divindades/Arautos/Allihana.md","x":6160,"y":1570,"width":350,"height":60},
+		{"id":"a5be4a09d03d0887","type":"file","file":"09 Divindades/Arautos/Thwor.md","x":6530,"y":1570,"width":350,"height":60},
+		{"id":"065aba7c11b81c25","type":"text","text":"### 9 · Trabalho do grupo\nO que falta decidir e o que ainda está em aberto. Para ler juntos.","x":7040,"y":0,"width":720,"height":150,"color":"1"},
+		{"id":"2064c8a82bb58974","type":"file","file":"Conflitos entre Fontes.md","x":7040,"y":180,"width":720,"height":260},
+		{"id":"045cf919b1b23593","type":"file","file":"Pontas Soltas.md","x":7040,"y":460,"width":720,"height":260},
+		{"id":"10ef001bd4a02e7b","type":"file","file":"10 Painéis/Painel do Mundo.md","x":7040,"y":740,"width":720,"height":260},
+		{"id":"c8a5315847919063","type":"text","text":"### 🔎 Para consultar quando precisar\nLugares, personagens e bestiário não precisam ser lidos em ordem: abra pelo [[00 Início]] ou pelos links dentro das notas.","x":0,"y":1300,"width":720,"height":160,"color":"4"}
 	],
-	"edges": [
-		{
-			"id": "c6694cbdda9405db",
-			"fromNode": "eccae94ab9c9ec3c",
-			"fromSide": "bottom",
-			"toNode": "533421a244ff2750",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "4"
-		},
-		{
-			"id": "50c86fcbf26dcdea",
-			"fromNode": "533421a244ff2750",
-			"fromSide": "bottom",
-			"toNode": "9cbc36222ef68991",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "4"
-		},
-		{
-			"id": "cb0a1ef9307b4d41",
-			"fromNode": "cf901537496f7979",
-			"fromSide": "bottom",
-			"toNode": "29538d1262494404",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "e6f0ecb44daf3228",
-			"fromNode": "29538d1262494404",
-			"fromSide": "bottom",
-			"toNode": "2dd00cfdefd75a87",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "ef72dd0102ed2ddc",
-			"fromNode": "2dd00cfdefd75a87",
-			"fromSide": "bottom",
-			"toNode": "3bdd0d0aeff68861",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "352fdb544537e63b",
-			"fromNode": "3bdd0d0aeff68861",
-			"fromSide": "bottom",
-			"toNode": "f796787e87dd8764",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "ae7482f2864f44a9",
-			"fromNode": "ff27a0f3e15dccc0",
-			"fromSide": "bottom",
-			"toNode": "dde020b6e9dbd4d4",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "5"
-		},
-		{
-			"id": "4bcaefaeeb205f95",
-			"fromNode": "dde020b6e9dbd4d4",
-			"fromSide": "bottom",
-			"toNode": "edb732b23348172a",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "5"
-		},
-		{
-			"id": "c4d1a7444af9ceca",
-			"fromNode": "773ac8ef73e556c0",
-			"fromSide": "bottom",
-			"toNode": "a18c49b2197b5839",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "5e0bbddf4c155579",
-			"fromNode": "a18c49b2197b5839",
-			"fromSide": "bottom",
-			"toNode": "e3805478de1cf984",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "7e68ac906eb93c3a",
-			"fromNode": "e3805478de1cf984",
-			"fromSide": "bottom",
-			"toNode": "28fda30db5fddb02",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "ab3bfbbee8898936",
-			"fromNode": "28fda30db5fddb02",
-			"fromSide": "bottom",
-			"toNode": "57ada49e482b83dc",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "0e52fe4fd125eba5",
-			"fromNode": "57ada49e482b83dc",
-			"fromSide": "bottom",
-			"toNode": "efd642f16bdbb02b",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "aee9fa658e1c1f57",
-			"fromNode": "efd642f16bdbb02b",
-			"fromSide": "bottom",
-			"toNode": "fa75d913bda01a66",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "28162759e20a1454",
-			"fromNode": "fa75d913bda01a66",
-			"fromSide": "bottom",
-			"toNode": "6bff8d80bd9be62b",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "c4bfa3ab2af92559",
-			"fromNode": "2064c8a82bb58974",
-			"fromSide": "bottom",
-			"toNode": "045cf919b1b23593",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "1"
-		},
-		{
-			"id": "da6a47ab937ccfa5",
-			"fromNode": "045cf919b1b23593",
-			"fromSide": "bottom",
-			"toNode": "10ef001bd4a02e7b",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"color": "1"
-		},
-		{
-			"id": "083e2714391cbd9e",
-			"fromNode": "dd505a8b6d5d90be",
-			"fromSide": "right",
-			"toNode": "080a7ad6bfd52ab4",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "22cd5faf34451fb4",
-			"fromNode": "080a7ad6bfd52ab4",
-			"fromSide": "right",
-			"toNode": "1118795a9d93f234",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "5386035742847e3d",
-			"fromNode": "1118795a9d93f234",
-			"fromSide": "right",
-			"toNode": "e56fc463b9197d49",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "e0841df26850e4d7",
-			"fromNode": "e56fc463b9197d49",
-			"fromSide": "right",
-			"toNode": "65a23ecc3c0bd2e6",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "8f830da79d3991be",
-			"fromNode": "65a23ecc3c0bd2e6",
-			"fromSide": "right",
-			"toNode": "5f543a0ecbc42e77",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "bc26ae6ba058cc72",
-			"fromNode": "5f543a0ecbc42e77",
-			"fromSide": "right",
-			"toNode": "ce6ccc0fc5a61795",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "dff455e053f35104",
-			"fromNode": "ce6ccc0fc5a61795",
-			"fromSide": "right",
-			"toNode": "e3da82a1ea82dbea",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		},
-		{
-			"id": "104a557115cda7ad",
-			"fromNode": "e3da82a1ea82dbea",
-			"fromSide": "right",
-			"toNode": "065aba7c11b81c25",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "6"
-		}
+	"edges":[
+		{"id":"c6694cbdda9405db","fromNode":"eccae94ab9c9ec3c","fromSide":"bottom","toNode":"533421a244ff2750","toSide":"top","toEnd":"arrow","color":"4"},
+		{"id":"50c86fcbf26dcdea","fromNode":"533421a244ff2750","fromSide":"bottom","toNode":"9cbc36222ef68991","toSide":"top","toEnd":"arrow","color":"4"},
+		{"id":"cb0a1ef9307b4d41","fromNode":"cf901537496f7979","fromSide":"bottom","toNode":"29538d1262494404","toSide":"top","toEnd":"arrow","color":"2"},
+		{"id":"e6f0ecb44daf3228","fromNode":"29538d1262494404","fromSide":"bottom","toNode":"2dd00cfdefd75a87","toSide":"top","toEnd":"arrow","color":"2"},
+		{"id":"ef72dd0102ed2ddc","fromNode":"2dd00cfdefd75a87","fromSide":"bottom","toNode":"3bdd0d0aeff68861","toSide":"top","toEnd":"arrow","color":"2"},
+		{"id":"352fdb544537e63b","fromNode":"3bdd0d0aeff68861","fromSide":"bottom","toNode":"f796787e87dd8764","toSide":"top","toEnd":"arrow","color":"2"},
+		{"id":"ae7482f2864f44a9","fromNode":"ff27a0f3e15dccc0","fromSide":"bottom","toNode":"dde020b6e9dbd4d4","toSide":"top","toEnd":"arrow","color":"5"},
+		{"id":"4bcaefaeeb205f95","fromNode":"dde020b6e9dbd4d4","fromSide":"bottom","toNode":"edb732b23348172a","toSide":"top","toEnd":"arrow","color":"5"},
+		{"id":"c4d1a7444af9ceca","fromNode":"773ac8ef73e556c0","fromSide":"bottom","toNode":"a18c49b2197b5839","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"5e0bbddf4c155579","fromNode":"a18c49b2197b5839","fromSide":"bottom","toNode":"e3805478de1cf984","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"7e68ac906eb93c3a","fromNode":"e3805478de1cf984","fromSide":"bottom","toNode":"28fda30db5fddb02","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"ab3bfbbee8898936","fromNode":"28fda30db5fddb02","fromSide":"bottom","toNode":"57ada49e482b83dc","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"0e52fe4fd125eba5","fromNode":"57ada49e482b83dc","fromSide":"bottom","toNode":"efd642f16bdbb02b","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"aee9fa658e1c1f57","fromNode":"efd642f16bdbb02b","fromSide":"bottom","toNode":"fa75d913bda01a66","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"28162759e20a1454","fromNode":"fa75d913bda01a66","fromSide":"bottom","toNode":"6bff8d80bd9be62b","toSide":"top","toEnd":"arrow","color":"6"},
+		{"id":"c4bfa3ab2af92559","fromNode":"2064c8a82bb58974","fromSide":"bottom","toNode":"045cf919b1b23593","toSide":"top","toEnd":"arrow","color":"1"},
+		{"id":"da6a47ab937ccfa5","fromNode":"045cf919b1b23593","fromSide":"bottom","toNode":"10ef001bd4a02e7b","toSide":"top","toEnd":"arrow","color":"1"},
+		{"id":"083e2714391cbd9e","fromNode":"dd505a8b6d5d90be","fromSide":"right","toNode":"080a7ad6bfd52ab4","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"22cd5faf34451fb4","fromNode":"080a7ad6bfd52ab4","fromSide":"right","toNode":"1118795a9d93f234","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"5386035742847e3d","fromNode":"1118795a9d93f234","fromSide":"right","toNode":"e56fc463b9197d49","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"e0841df26850e4d7","fromNode":"e56fc463b9197d49","fromSide":"right","toNode":"65a23ecc3c0bd2e6","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"8f830da79d3991be","fromNode":"65a23ecc3c0bd2e6","fromSide":"right","toNode":"5f543a0ecbc42e77","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"bc26ae6ba058cc72","fromNode":"5f543a0ecbc42e77","fromSide":"right","toNode":"ce6ccc0fc5a61795","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"dff455e053f35104","fromNode":"ce6ccc0fc5a61795","fromSide":"right","toNode":"e3da82a1ea82dbea","toSide":"left","toEnd":"arrow","color":"6"},
+		{"id":"104a557115cda7ad","fromNode":"e3da82a1ea82dbea","fromSide":"right","toNode":"065aba7c11b81c25","toSide":"left","toEnd":"arrow","color":"6"}
 	]
 }

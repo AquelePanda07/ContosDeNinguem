@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-path:Modelos -path:\"07 Fontes\" -path:\"10 Painéis\" -file:\"00 Início\" -file:\"00 Panteão\" -file:\"Pontas Soltas\" -file:\"Conflitos entre Fontes\" -file:\"Linha do Tempo\" -file:\"Galeria das Pranchas\" -file:\"Calendário de Noxus\"",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -81,6 +81,6 @@
   "repelStrength": 8.7609756097561,
   "linkStrength": 0.950048780487805,
   "linkDistance": 102,
-  "scale": 0.3628873693012108,
+  "scale": 0.508761885579257,
   "close": false
 }
