@@ -1,7 +1,87 @@
 {
 	"nodes": [
 		{
-			"id": "t001",
+			"id": "fcc82cc46b3d924d",
+			"type": "group",
+			"label": "⚜️ Antes da contagem (mitos do Panteão, sem data)",
+			"x": -1530,
+			"y": 0,
+			"width": 1080,
+			"height": 1900,
+			"color": "2"
+		},
+		{
+			"id": "b74545b7c5e31c22",
+			"type": "group",
+			"label": "Dias de Agora (1141 AR – hoje)",
+			"x": 5248,
+			"y": 0,
+			"width": 226,
+			"height": 1900,
+			"color": "6"
+		},
+		{
+			"id": "9f93e2bad7be0b8c",
+			"type": "group",
+			"label": "Império de Ferro (860–1141 AR)",
+			"x": 3955,
+			"y": 0,
+			"width": 1293,
+			"height": 1900,
+			"color": "2"
+		},
+		{
+			"id": "944b85b1ce787708",
+			"type": "group",
+			"label": "A Grande Primavera (712–860 AR)",
+			"x": 3275,
+			"y": 0,
+			"width": 680,
+			"height": 1900,
+			"color": "4"
+		},
+		{
+			"id": "e9e548d6a8bf5511",
+			"type": "group",
+			"label": "O Longo Silêncio (600–712 AR)",
+			"x": 2760,
+			"y": 0,
+			"width": 515,
+			"height": 1900,
+			"color": "5"
+		},
+		{
+			"id": "b4d1648e04360f27",
+			"type": "group",
+			"label": "Guerra das 100 Cinzas (588–600 AR)",
+			"x": 2704,
+			"y": 0,
+			"width": 60,
+			"height": 1900,
+			"color": "1"
+		},
+		{
+			"id": "0a5f120e722d5b26",
+			"type": "group",
+			"label": "Era dos Primeiros Povos (310–588 AR)",
+			"x": 1426,
+			"y": 0,
+			"width": 1278,
+			"height": 1900,
+			"color": "3"
+		},
+		{
+			"id": "752c93065fe92b45",
+			"type": "group",
+			"label": "Era dos Registros (0–310 AR)",
+			"x": 0,
+			"y": 0,
+			"width": 1426,
+			"height": 1900,
+			"color": "4"
+		},
+		{
+			"id": "c26c584e34cafcba",
 			"type": "text",
 			"text": "# ⏳ Linha do Tempo de Karn-Velum\nDa chegada dos anões (0 AR) ao presente (1167 AR). Cada faixa colorida é uma era.\n**Faixa de cima:** Karn-Velum (📜 Codex, com 📘 e 🍎) · **meio:** as dinastias do Império (📘 Crônicas, sem datas) · **baixo:** Ilhas das Estrelas (🌟).\nVeja também [[Linha do Tempo]] e [[Calendário de Noxus]].",
 			"x": 0,
@@ -11,77 +91,7 @@
 			"color": "6"
 		},
 		{
-			"id": "g002",
-			"type": "group",
-			"label": "Era dos Registros (0–310 AR)",
-			"x": 0,
-			"y": 0,
-			"width": 1426,
-			"height": 1700,
-			"color": "4"
-		},
-		{
-			"id": "g003",
-			"type": "group",
-			"label": "Era dos Primeiros Povos (310–588 AR)",
-			"x": 1426,
-			"y": 0,
-			"width": 1278,
-			"height": 1700,
-			"color": "3"
-		},
-		{
-			"id": "g004",
-			"type": "group",
-			"label": "Guerra das 100 Cinzas (588–600 AR)",
-			"x": 2704,
-			"y": 0,
-			"width": 60,
-			"height": 1700,
-			"color": "1"
-		},
-		{
-			"id": "g005",
-			"type": "group",
-			"label": "O Longo Silêncio (600–712 AR)",
-			"x": 2760,
-			"y": 0,
-			"width": 515,
-			"height": 1700,
-			"color": "5"
-		},
-		{
-			"id": "g006",
-			"type": "group",
-			"label": "A Grande Primavera (712–860 AR)",
-			"x": 3275,
-			"y": 0,
-			"width": 680,
-			"height": 1700,
-			"color": "4"
-		},
-		{
-			"id": "g007",
-			"type": "group",
-			"label": "Império de Ferro (860–1141 AR)",
-			"x": 3955,
-			"y": 0,
-			"width": 1293,
-			"height": 1700,
-			"color": "2"
-		},
-		{
-			"id": "g008",
-			"type": "group",
-			"label": "Dias de Agora (1141 AR – hoje)",
-			"x": 5248,
-			"y": 0,
-			"width": 226,
-			"height": 1700,
-			"color": "6"
-		},
-		{
-			"id": "t009",
+			"id": "48e3d796982eb3bd",
 			"type": "text",
 			"text": "**0 AR**",
 			"x": -40,
@@ -90,7 +100,7 @@
 			"height": 60
 		},
 		{
-			"id": "t010",
+			"id": "a0a6c1eb83e53ff3",
 			"type": "text",
 			"text": "**100 AR**",
 			"x": 419,
@@ -99,7 +109,7 @@
 			"height": 60
 		},
 		{
-			"id": "t011",
+			"id": "6f7a9f8995983917",
 			"type": "text",
 			"text": "**200 AR**",
 			"x": 879,
@@ -108,7 +118,7 @@
 			"height": 60
 		},
 		{
-			"id": "t012",
+			"id": "8798a87676d35953",
 			"type": "text",
 			"text": "**300 AR**",
 			"x": 1340,
@@ -117,7 +127,7 @@
 			"height": 60
 		},
 		{
-			"id": "t013",
+			"id": "81ae54952ecc403d",
 			"type": "text",
 			"text": "**400 AR**",
 			"x": 1799,
@@ -126,7 +136,7 @@
 			"height": 60
 		},
 		{
-			"id": "t014",
+			"id": "4e7e61de72434915",
 			"type": "text",
 			"text": "**500 AR**",
 			"x": 2260,
@@ -135,7 +145,7 @@
 			"height": 60
 		},
 		{
-			"id": "t015",
+			"id": "ad884a625e1dccfd",
 			"type": "text",
 			"text": "**600 AR**",
 			"x": 2720,
@@ -144,7 +154,7 @@
 			"height": 60
 		},
 		{
-			"id": "t016",
+			"id": "9bfe0543bafb8ddc",
 			"type": "text",
 			"text": "**700 AR**",
 			"x": 3179,
@@ -153,7 +163,7 @@
 			"height": 60
 		},
 		{
-			"id": "t017",
+			"id": "3096ba1e43d2a96b",
 			"type": "text",
 			"text": "**800 AR**",
 			"x": 3639,
@@ -162,7 +172,7 @@
 			"height": 60
 		},
 		{
-			"id": "t018",
+			"id": "009004ea6f4dff17",
 			"type": "text",
 			"text": "**900 AR**",
 			"x": 4100,
@@ -171,7 +181,7 @@
 			"height": 60
 		},
 		{
-			"id": "t019",
+			"id": "4d14783badddd64f",
 			"type": "text",
 			"text": "**1000 AR**",
 			"x": 4560,
@@ -180,7 +190,7 @@
 			"height": 60
 		},
 		{
-			"id": "t020",
+			"id": "6870ba7614c6d645",
 			"type": "text",
 			"text": "**1100 AR**",
 			"x": 5020,
@@ -189,7 +199,7 @@
 			"height": 60
 		},
 		{
-			"id": "t021",
+			"id": "34fbfc922fa4a1c0",
 			"type": "text",
 			"text": "**1200 AR**",
 			"x": 5480,
@@ -198,7 +208,7 @@
 			"height": 60
 		},
 		{
-			"id": "t022",
+			"id": "4223f6aa1a7341a7",
 			"type": "text",
 			"text": "## 📜 Karn-Velum",
 			"x": -420,
@@ -208,27 +218,27 @@
 			"color": "4"
 		},
 		{
-			"id": "t023",
+			"id": "9bbdf023d18d1807",
 			"type": "text",
 			"text": "## 📘 Dinastias do Império\n*(sem datas nas Crônicas)*",
 			"x": -420,
-			"y": 760,
+			"y": 900,
 			"width": 380,
 			"height": 120,
 			"color": "2"
 		},
 		{
-			"id": "t024",
+			"id": "5807e8daba1a2c18",
 			"type": "text",
 			"text": "## 🌟 Ilhas das Estrelas",
 			"x": -420,
-			"y": 1260,
+			"y": 1420,
 			"width": 380,
 			"height": 90,
 			"color": "6"
 		},
 		{
-			"id": "t025",
+			"id": "c5437ac8426d0f6a",
 			"type": "text",
 			"text": "**0 AR**\nOs [[Anões]] chegam em três navios, liderados por [[Borgra Pedralume]]",
 			"x": -20,
@@ -238,7 +248,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t026",
+			"id": "e9cfa2c8566de7be",
 			"type": "text",
 			"text": "**0–310 AR**\n[[Estradas de Pedra]], [[Bibliotecas-Fortalezas]] e o [[Pacto da Sétima Voz]]",
 			"x": 670,
@@ -247,7 +257,7 @@
 			"height": 130
 		},
 		{
-			"id": "t027",
+			"id": "2753d49a14b27570",
 			"type": "text",
 			"text": "**310 AR**\nChegam os [[Humanos]] pela costa noroeste",
 			"x": 1406,
@@ -257,7 +267,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t028",
+			"id": "06bb406f869b1719",
 			"type": "text",
 			"text": "**340 AR**\nChegam os [[Elfos]], refugiados",
 			"x": 1543,
@@ -267,7 +277,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t029",
+			"id": "c6c5986657e35c8c",
 			"type": "text",
 			"text": "**351 AR**\nDisputa do [[Vale de Ithren]]; nasce o [[Conselho das Oito Vozes]]",
 			"x": 1594,
@@ -277,7 +287,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t030",
+			"id": "913186b857a05596",
 			"type": "text",
 			"text": "**588 AR**\nA [[Grande Armada]] desembarca no oeste",
 			"x": 2684,
@@ -287,27 +297,37 @@
 			"color": "1"
 		},
 		{
-			"id": "t031",
+			"id": "dfa73c53e428f62e",
 			"type": "text",
-			"text": "**594 AR**\nIncêndio de Lodo-Fundo; perde-se a Prancha III",
-			"x": 2712,
+			"text": "**588–600 AR** ⚜️\nAs [[Fadas e Feéricos|Fadas]] fazem a Armada marchar em círculos; [[Oceano]] abre as comportas; [[Thwor]] apodrece os acampamentos",
+			"x": 2703,
 			"y": 230,
 			"width": 280,
 			"height": 130,
 			"color": "1"
 		},
 		{
-			"id": "t032",
+			"id": "ffd2809e6460d73f",
 			"type": "text",
-			"text": "**600 AR**\n[[Desfiladeiro das Oito Vozes]] e [[Juramento de Vhorak]]",
-			"x": 2740,
+			"text": "**594 AR**\nIncêndio de Lodo-Fundo; perde-se a Prancha III",
+			"x": 2712,
 			"y": 380,
 			"width": 280,
 			"height": 130,
 			"color": "1"
 		},
 		{
-			"id": "t033",
+			"id": "a2afe5117f3e06e5",
+			"type": "text",
+			"text": "**600 AR**\n[[Desfiladeiro das Oito Vozes]] e [[Juramento de Vhorak]]",
+			"x": 2740,
+			"y": 530,
+			"width": 280,
+			"height": 130,
+			"color": "1"
+		},
+		{
+			"id": "3174369c73fb8a5c",
 			"type": "text",
 			"text": "**c. 700 AR** 📘\nO êxodo chega à [[Costa de Ferro]]; nascem [[Naramel]] e [[Calamesh]]",
 			"x": 3199,
@@ -317,7 +337,17 @@
 			"color": "2"
 		},
 		{
-			"id": "t034",
+			"id": "f4cd16232613a7e5",
+			"type": "text",
+			"text": "**600–712 AR** ⚜️\n[[Allihana]] espalha micélio sobre as cinzas por um século: é o [[O Longo Silêncio|Longo Silêncio]]",
+			"x": 2924,
+			"y": 680,
+			"width": 280,
+			"height": 130,
+			"color": "5"
+		},
+		{
+			"id": "5fa2bb718371b713",
 			"type": "text",
 			"text": "**712 AR**\nComeça [[A Grande Primavera]]",
 			"x": 3255,
@@ -327,7 +357,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t035",
+			"id": "28f4784d3e19428f",
 			"type": "text",
 			"text": "**860 AR**\n[[Ozar Calam]] cria a [[Liga da Vigília]] (📘 ameaça inventada)",
 			"x": 3935,
@@ -337,7 +367,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t036",
+			"id": "03ab1348f75bc502",
 			"type": "text",
 			"text": "**902 AR**\n[[Dastan Calam]], primeiro [[Imperador de Ferro]]",
 			"x": 4129,
@@ -347,7 +377,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t037",
+			"id": "2074772cd1e5607e",
 			"type": "text",
 			"text": "**1004 AR**\nOficial de Calamesh arranca a Prancha IV",
 			"x": 4598,
@@ -357,7 +387,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t038",
+			"id": "64006da2c6c31321",
 			"type": "text",
 			"text": "**1141 AR**\n[[Noite das Forjas]]: cai [[Calamesh]] ⚠️",
 			"x": 5228,
@@ -367,16 +397,16 @@
 			"color": "1"
 		},
 		{
-			"id": "t039",
+			"id": "057dcb1ce4a7fde4",
 			"type": "text",
-			"text": "**depois de 1141**\nSurgem as [[Serpes Esmeralda]]",
+			"text": "**depois de 1141**\nSurgem as [[Serpes Esmeralda]] — a *nova ninhada* de [[Kallyadranoch]] ⚜️",
 			"x": 5270,
 			"y": 230,
 			"width": 280,
 			"height": 130
 		},
 		{
-			"id": "t040",
+			"id": "9164649178ec7b9a",
 			"type": "text",
 			"text": "**c. 1151 AR** 🍎\nOs Castros dos [[Cavaleiros do Arsenal]] voltam a se reunir",
 			"x": 5274,
@@ -386,7 +416,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t041",
+			"id": "4c4b9d6989992fb4",
 			"type": "text",
 			"text": "**c. 1156 AR** 🍎\n[[Edwin Gaspar]] eleito; nasce o [[Solar da Aurora]]",
 			"x": 5297,
@@ -396,335 +426,489 @@
 			"color": "2"
 		},
 		{
-			"id": "t042",
+			"id": "dbf5c97821935768",
 			"type": "text",
 			"text": "**1167 AR — hoje**\n[[Dunrik Pedralume]] compila o [[Codex de Karn-Velum]]",
 			"x": 5348,
-			"y": 530,
+			"y": 680,
 			"width": 280,
 			"height": 130,
 			"color": "6"
 		},
 		{
-			"id": "t060",
+			"id": "3f5c2f8b5dc8cf96",
 			"type": "text",
 			"text": "**O Punhal**\n[[Casa Calam]] — expansão, guerra contra as Fadas",
 			"x": 4149,
-			"y": 760,
+			"y": 900,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t061",
+			"id": "d4c99d6ea7ec2d63",
 			"type": "text",
 			"text": "**A Lança**\n[[Casa Octaviam]] — tratado com as Fadas; [[Jesamym Octaviam]]",
 			"x": 4449,
-			"y": 910,
+			"y": 1050,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t062",
+			"id": "44813fe04ba330e3",
 			"type": "text",
 			"text": "**A Balança**\nCasas instáveis; [[Casa Pluma]] escraviza os Ceratops",
 			"x": 4749,
-			"y": 760,
+			"y": 900,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t063",
+			"id": "2600037c0be707b4",
 			"type": "text",
 			"text": "🍎 **[[Prova do Trigo]]**\n[[Amora Borboleta]] vira Altíssima e ajuda a eleger os Pluma",
 			"x": 5049,
-			"y": 910,
+			"y": 1050,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t064",
+			"id": "ca153cb936765024",
 			"type": "text",
 			"text": "**A Coroa Partida**\n[[Casa Navarrel]]; [[Guerra Civil Imperial]]",
 			"x": 5349,
-			"y": 760,
+			"y": 900,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t065",
+			"id": "7af1cba1b1bf8d27",
 			"type": "text",
 			"text": "🍎 **[[Batalha de Elaria]]**\nUm Senescal gnomo tira o Arsenal da guerra",
 			"x": 5649,
-			"y": 910,
+			"y": 1050,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t066",
+			"id": "fce1edf16e890ba0",
 			"type": "text",
 			"text": "**A Coalizão**\n[[Coalizão Alash]] toma Calamesh",
 			"x": 5949,
-			"y": 760,
+			"y": 900,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t067",
+			"id": "6c9c67b8e33688ce",
 			"type": "text",
 			"text": "**A Nova Ordem**\n[[Casa Alashamar]] — *quase mil anos* ⚠️",
 			"x": 6249,
-			"y": 910,
+			"y": 1050,
 			"width": 280,
 			"height": 130,
 			"color": "2"
 		},
 		{
-			"id": "t075",
+			"id": "b5e93d67d81aa659",
 			"type": "text",
 			"text": "⚠️ **Cronologia em disputa**\nPelas Crônicas, a Nova Ordem sozinha durou quase mil anos, o que não cabe entre 902 e 1141 AR.\n→ [[Conflitos entre Fontes]]",
 			"x": 4149,
-			"y": 1090,
+			"y": 1230,
 			"width": 560,
 			"height": 150,
 			"color": "1"
 		},
 		{
-			"id": "t077",
+			"id": "2b634ebe2ad30810",
 			"type": "text",
 			"text": "**880 AR**\nO [[Véu de Aster]] cai nas [[Ilhas das Estrelas]] ([[Queda de Aeltharis]])",
 			"x": 4027,
-			"y": 1260,
+			"y": 1420,
 			"width": 280,
 			"height": 130,
 			"color": "6"
 		},
 		{
-			"id": "t078",
+			"id": "57cef5d3f9f3c614",
 			"type": "text",
 			"text": "**c. 883 AR**\n[[Bri'kan Caelum]] aniquila a frota das Ilhas Rasas",
 			"x": 4041,
-			"y": 1410,
+			"y": 1570,
 			"width": 280,
 			"height": 130,
 			"color": "6"
 		},
 		{
-			"id": "t079",
+			"id": "c264efc37cc0b6b6",
 			"type": "text",
 			"text": "**c. 1160 AR**\n[[Morte do Príncipe Elarion]]; [[Sereth Nhal'ven]] escreve",
 			"x": 5316,
-			"y": 1260,
+			"y": 1420,
 			"width": 280,
 			"height": 130,
 			"color": "6"
+		},
+		{
+			"id": "9d42e303a9aa523b",
+			"type": "text",
+			"text": "**A Era Sem Horas**\nO tempo corre embaraçado. [[Noxus]] risca a torre até o tempo obedecer: o primeiro arauto.",
+			"x": -1500,
+			"y": 80,
+			"width": 480,
+			"height": 200
+		},
+		{
+			"id": "2d1170f7c7009331",
+			"type": "text",
+			"text": "**O sol que volta**\n[[Azgher]] espera acordado e faz o pacto: haverá manhã enquanto alguém esperar.",
+			"x": -980,
+			"y": 80,
+			"width": 480,
+			"height": 200
+		},
+		{
+			"id": "ecb0d7b815e069da",
+			"type": "text",
+			"text": "**Os irmãos dragões**\n[[Kallyadranoch]] e [[Lin-wu]] nascem no [[Vulcão Central]], antes de qualquer povo.",
+			"x": -1500,
+			"y": 340,
+			"width": 480,
+			"height": 200
+		},
+		{
+			"id": "e5bac01f97d79ab3",
+			"type": "text",
+			"text": "**Os três reinos**\nCaçam os filhotes; a Fúria queima três reinos. A luta dos irmãos racha os Dentes Partidos da [[Grande Cordilheira]].",
+			"x": -980,
+			"y": 340,
+			"width": 480,
+			"height": 200,
+			"color": "1"
+		},
+		{
+			"id": "2225dd562d7c4a0c",
+			"type": "text",
+			"text": "**O Pacto do Véu**\nDepois de Kallyadranoch e de Saltaria afogada por [[Oceano]], os arautos juram o Pacto. Ver [[00 Panteão|Panteão]].",
+			"x": -1500,
+			"y": 600,
+			"width": 480,
+			"height": 200,
+			"color": "2"
+		},
+		{
+			"id": "294e5abb4dd63698",
+			"type": "text",
+			"text": "**Além-mar**\n[[Arsenal]] em Durnaque, [[Khalmyr]] em Valtor, [[Hyninn]] na corte de Ardomir, [[Deusa Criança|Lena]] na Guerra dos Dois Rios…",
+			"x": -980,
+			"y": 600,
+			"width": 480,
+			"height": 200
 		}
 	],
 	"edges": [
 		{
-			"id": "e043",
-			"fromNode": "t025",
+			"id": "15330f53ae582006",
+			"fromNode": "c5437ac8426d0f6a",
 			"fromSide": "right",
-			"toNode": "t026",
-			"toSide": "left"
-		},
-		{
-			"id": "e044",
-			"fromNode": "t026",
-			"fromSide": "right",
-			"toNode": "t027",
-			"toSide": "left"
-		},
-		{
-			"id": "e045",
-			"fromNode": "t027",
-			"fromSide": "right",
-			"toNode": "t028",
-			"toSide": "left"
-		},
-		{
-			"id": "e046",
-			"fromNode": "t028",
-			"fromSide": "right",
-			"toNode": "t029",
-			"toSide": "left"
-		},
-		{
-			"id": "e047",
-			"fromNode": "t029",
-			"fromSide": "right",
-			"toNode": "t030",
-			"toSide": "left"
-		},
-		{
-			"id": "e048",
-			"fromNode": "t030",
-			"fromSide": "right",
-			"toNode": "t031",
-			"toSide": "left"
-		},
-		{
-			"id": "e049",
-			"fromNode": "t031",
-			"fromSide": "right",
-			"toNode": "t032",
-			"toSide": "left"
-		},
-		{
-			"id": "e050",
-			"fromNode": "t032",
-			"fromSide": "right",
-			"toNode": "t033",
-			"toSide": "left"
-		},
-		{
-			"id": "e051",
-			"fromNode": "t033",
-			"fromSide": "right",
-			"toNode": "t034",
-			"toSide": "left"
-		},
-		{
-			"id": "e052",
-			"fromNode": "t034",
-			"fromSide": "right",
-			"toNode": "t035",
-			"toSide": "left"
-		},
-		{
-			"id": "e053",
-			"fromNode": "t035",
-			"fromSide": "right",
-			"toNode": "t036",
-			"toSide": "left"
-		},
-		{
-			"id": "e054",
-			"fromNode": "t036",
-			"fromSide": "right",
-			"toNode": "t037",
-			"toSide": "left"
-		},
-		{
-			"id": "e055",
-			"fromNode": "t037",
-			"fromSide": "right",
-			"toNode": "t038",
-			"toSide": "left"
-		},
-		{
-			"id": "e056",
-			"fromNode": "t038",
-			"fromSide": "right",
-			"toNode": "t039",
-			"toSide": "left"
-		},
-		{
-			"id": "e057",
-			"fromNode": "t039",
-			"fromSide": "right",
-			"toNode": "t040",
-			"toSide": "left"
-		},
-		{
-			"id": "e058",
-			"fromNode": "t040",
-			"fromSide": "right",
-			"toNode": "t041",
-			"toSide": "left"
-		},
-		{
-			"id": "e059",
-			"fromNode": "t041",
-			"fromSide": "right",
-			"toNode": "t042",
-			"toSide": "left"
-		},
-		{
-			"id": "e068",
-			"fromNode": "t060",
-			"fromSide": "right",
-			"toNode": "t061",
+			"toNode": "e9cfa2c8566de7be",
 			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ead6718f1ad4f6fb",
+			"fromNode": "e9cfa2c8566de7be",
+			"fromSide": "right",
+			"toNode": "2753d49a14b27570",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "97eea7537590896a",
+			"fromNode": "2753d49a14b27570",
+			"fromSide": "right",
+			"toNode": "06bb406f869b1719",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "8b5720233f020540",
+			"fromNode": "06bb406f869b1719",
+			"fromSide": "right",
+			"toNode": "c6c5986657e35c8c",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ba577251d78e7a63",
+			"fromNode": "c6c5986657e35c8c",
+			"fromSide": "right",
+			"toNode": "913186b857a05596",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "07de737ed847eeab",
+			"fromNode": "913186b857a05596",
+			"fromSide": "right",
+			"toNode": "dfa73c53e428f62e",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ba681a1e801350d3",
+			"fromNode": "dfa73c53e428f62e",
+			"fromSide": "right",
+			"toNode": "ffd2809e6460d73f",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "2bbf490dc419d0f6",
+			"fromNode": "ffd2809e6460d73f",
+			"fromSide": "right",
+			"toNode": "a2afe5117f3e06e5",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ca8703824a8d084b",
+			"fromNode": "a2afe5117f3e06e5",
+			"fromSide": "right",
+			"toNode": "3174369c73fb8a5c",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ce13d0b65f5dbf5c",
+			"fromNode": "3174369c73fb8a5c",
+			"fromSide": "right",
+			"toNode": "f4cd16232613a7e5",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "6e2ad40f43b1835e",
+			"fromNode": "f4cd16232613a7e5",
+			"fromSide": "right",
+			"toNode": "5fa2bb718371b713",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "bc1cb21023230098",
+			"fromNode": "5fa2bb718371b713",
+			"fromSide": "right",
+			"toNode": "28f4784d3e19428f",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "f62c002b62a30fc3",
+			"fromNode": "28f4784d3e19428f",
+			"fromSide": "right",
+			"toNode": "03ab1348f75bc502",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "4d112db665aa8a29",
+			"fromNode": "03ab1348f75bc502",
+			"fromSide": "right",
+			"toNode": "2074772cd1e5607e",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "f4270de7fb90f5ec",
+			"fromNode": "2074772cd1e5607e",
+			"fromSide": "right",
+			"toNode": "64006da2c6c31321",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "4c8e09d239f5474c",
+			"fromNode": "64006da2c6c31321",
+			"fromSide": "right",
+			"toNode": "057dcb1ce4a7fde4",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "457b8405348ee54a",
+			"fromNode": "057dcb1ce4a7fde4",
+			"fromSide": "right",
+			"toNode": "9164649178ec7b9a",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "4e14c433bb50477b",
+			"fromNode": "9164649178ec7b9a",
+			"fromSide": "right",
+			"toNode": "4c4b9d6989992fb4",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "37e4dce9850ae642",
+			"fromNode": "4c4b9d6989992fb4",
+			"fromSide": "right",
+			"toNode": "dbf5c97821935768",
+			"toSide": "left",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "63a149add98c3971",
+			"fromNode": "3f5c2f8b5dc8cf96",
+			"fromSide": "right",
+			"toNode": "d4c99d6ea7ec2d63",
+			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e069",
-			"fromNode": "t061",
+			"id": "2099079b319fc923",
+			"fromNode": "d4c99d6ea7ec2d63",
 			"fromSide": "right",
-			"toNode": "t062",
+			"toNode": "44813fe04ba330e3",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e070",
-			"fromNode": "t062",
+			"id": "6479eb623b46f47c",
+			"fromNode": "44813fe04ba330e3",
 			"fromSide": "right",
-			"toNode": "t063",
+			"toNode": "2600037c0be707b4",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e071",
-			"fromNode": "t063",
+			"id": "9158e07920f56f61",
+			"fromNode": "2600037c0be707b4",
 			"fromSide": "right",
-			"toNode": "t064",
+			"toNode": "ca153cb936765024",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e072",
-			"fromNode": "t064",
+			"id": "1c8401d4d7ad02a5",
+			"fromNode": "ca153cb936765024",
 			"fromSide": "right",
-			"toNode": "t065",
+			"toNode": "7af1cba1b1bf8d27",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e073",
-			"fromNode": "t065",
+			"id": "0120cbfaa90d5853",
+			"fromNode": "7af1cba1b1bf8d27",
 			"fromSide": "right",
-			"toNode": "t066",
+			"toNode": "fce1edf16e890ba0",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e074",
-			"fromNode": "t066",
+			"id": "8a8bc4f63fd0d176",
+			"fromNode": "fce1edf16e890ba0",
 			"fromSide": "right",
-			"toNode": "t067",
+			"toNode": "6c9c67b8e33688ce",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e076",
-			"fromNode": "t067",
+			"id": "30f778e4d15177a0",
+			"fromNode": "6c9c67b8e33688ce",
 			"fromSide": "bottom",
-			"toNode": "t075",
+			"toNode": "b5e93d67d81aa659",
 			"toSide": "top",
+			"toEnd": "arrow",
 			"color": "1"
 		},
 		{
-			"id": "e080",
-			"fromNode": "t077",
+			"id": "de8666c5d91064e2",
+			"fromNode": "2b634ebe2ad30810",
 			"fromSide": "right",
-			"toNode": "t078",
+			"toNode": "57cef5d3f9f3c614",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "6"
 		},
 		{
-			"id": "e081",
-			"fromNode": "t078",
+			"id": "0f18996623fd42da",
+			"fromNode": "57cef5d3f9f3c614",
 			"fromSide": "right",
-			"toNode": "t079",
+			"toNode": "c264efc37cc0b6b6",
 			"toSide": "left",
+			"toEnd": "arrow",
 			"color": "6"
+		},
+		{
+			"id": "c780d4b2b5d6510d",
+			"fromNode": "9d42e303a9aa523b",
+			"fromSide": "bottom",
+			"toNode": "2d1170f7c7009331",
+			"toSide": "top",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "8f38316405e69bb7",
+			"fromNode": "2d1170f7c7009331",
+			"fromSide": "bottom",
+			"toNode": "ecb0d7b815e069da",
+			"toSide": "top",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "32edfb82bce74216",
+			"fromNode": "ecb0d7b815e069da",
+			"fromSide": "bottom",
+			"toNode": "e5bac01f97d79ab3",
+			"toSide": "top",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "9386b0bf5b5e9f58",
+			"fromNode": "e5bac01f97d79ab3",
+			"fromSide": "bottom",
+			"toNode": "2225dd562d7c4a0c",
+			"toSide": "top",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "8751819ef31ffe1c",
+			"fromNode": "2225dd562d7c4a0c",
+			"fromSide": "bottom",
+			"toNode": "294e5abb4dd63698",
+			"toSide": "top",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "6c5e0d1b554d8b5c",
+			"fromNode": "294e5abb4dd63698",
+			"fromSide": "right",
+			"toNode": "c5437ac8426d0f6a",
+			"toSide": "left",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "os anões desembarcam"
 		}
 	]
 }
